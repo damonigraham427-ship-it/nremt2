@@ -9,21 +9,275 @@ body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padd
 a{color:#0969da;}
 ul{list-style:none;padding:0;}
 li{margin:0.6em 0;}
+.missed{margin:.5em 0 1.4em;padding:.9em 1em;border:1px solid #ddd;border-radius:8px;background:#f9fafb;}
+.missed h2{font-size:1.05rem;margin:0 0 .5em;}
+.missed-status{margin:.3em 0;color:#555;}
+.question{border:1px solid #ddd;border-radius:8px;padding:14px 16px;margin:0 0 14px;background:#fff;}
+.question p{margin:6px 0;}
+.stem{font-weight:700;}
+.label{font-weight:700;}
+.choices{margin:6px 0;}
+.choice{display:block;width:100%;text-align:left;padding:10px 12px;margin:6px 0;border:1px solid #bbb;border-radius:6px;background:#fff;cursor:pointer;font:inherit;line-height:1.45;}
+.choice:hover:not(:disabled){border-color:#222;background:#f5f5f5;}
+.choice.selected{background:#dbeafe;border-color:#2563eb;}
+.choice.correct{background:#d1e7dd;border-color:#198754;color:#0f5132;}
+.choice.wrong{background:#f8d7da;border-color:#dc3545;color:#842029;}
+.choice.missed{border:2px solid #198754;background:#fff;}
+.choice:disabled{cursor:default;}
+.check-btn{margin-top:8px;padding:8px 14px;cursor:pointer;font:inherit;border:1px solid #222;border-radius:6px;background:#222;color:#fff;}
+.check-btn:disabled{cursor:default;opacity:.6;}
+.point{margin-top:10px;}
+.sync-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 auto .5rem;padding:.5rem .75rem;border:1px solid #ddd;border-radius:8px;background:#f9fafb;font-size:.9rem;}
+.sync-bar button{cursor:pointer;padding:.35rem .75rem;border:1px solid #222;border-radius:6px;background:#222;color:#fff;}
 </style>
 </head>
 <body>
 <p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a></p>
 <h1>NREMT #2</h1>
 <ul>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-scene-size-up/">Scene Size-up and Safety &mdash; 295</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-primary-assessment/">Primary Assessment &mdash; 489</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-secondary-assessment/">Secondary Assessment &mdash; 420</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-airway/">Airway, Respiration &amp; Ventilation &mdash; 139</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-cardiology/">Cardiology &amp; Resuscitation &mdash; 153</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-medical-emergencies/">Medical Emergencies &mdash; 134</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-trauma/">Trauma &mdash; 102</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-obgyn-peds/">Obstetrics/Gynecology, Pediatrics, Special Populations &mdash; 139</a></li>
-<li><a href="https://damonigraham427-ship-it.github.io/nremt2-operations/">Operations &mdash; 294</a></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-scene-size-up/">Scene Size-up and Safety &mdash; 295</a>
+<section class="missed" id="missed-1" aria-label="1. Missed questions"><h2>1. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-primary-assessment/">Primary Assessment &mdash; 489</a>
+<section class="missed" id="missed-2" aria-label="2. Missed questions"><h2>2. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-secondary-assessment/">Secondary Assessment &mdash; 420</a>
+<section class="missed" id="missed-3" aria-label="3. Missed questions"><h2>3. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-airway/">Airway, Respiration &amp; Ventilation &mdash; 139</a>
+<section class="missed" id="missed-4" aria-label="4. Missed questions"><h2>4. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-cardiology/">Cardiology &amp; Resuscitation &mdash; 153</a>
+<section class="missed" id="missed-5" aria-label="5. Missed questions"><h2>5. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-medical-emergencies/">Medical Emergencies &mdash; 134</a>
+<section class="missed" id="missed-6" aria-label="6. Missed questions"><h2>6. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-trauma/">Trauma &mdash; 102</a>
+<section class="missed" id="missed-7" aria-label="7. Missed questions"><h2>7. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-obgyn-peds/">Obstetrics/Gynecology, Pediatrics, Special Populations &mdash; 139</a>
+<section class="missed" id="missed-8" aria-label="8. Missed questions"><h2>8. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
+<li><a href="https://damonigraham427-ship-it.github.io/nremt2-operations/">Operations &mdash; 294</a>
+<section class="missed" id="missed-9" aria-label="9. Missed questions"><h2>9. Missed questions</h2><p class="missed-status">Loading missed questions&hellip;</p><div class="missed-list"></div></section></li>
 </ul>
+<script src="sync.js?v=1"></script>
+<script>
+(function(){
+'use strict';
+// NREMT #2 hub: per-subject "Missed questions" sections (1-9), one directly
+// underneath each subject door. Each section reads that subject's own
+// per-subject state (local key, merged with its cloud copy by sync.js),
+// renders every question judged wrong as a fresh retryable copy, and
+// writes redos back through the same save path the subject portals use
+// (local key + cloud push via sync.js). Picks are stored as choice
+// letters (A-E), exactly as the subject portals store them.
+var SUBJECTS=[
+ {n:1,slug:'scene-size-up',localKey:'nremt2-state-v2-scene-size-up',cloudKey:'nremt2:scene-size-up',url:'https://damonigraham427-ship-it.github.io/nremt2-scene-size-up/questions.md'},
+ {n:2,slug:'primary-assessment',localKey:'nremt2-state-v2-primary-assessment',cloudKey:'nremt2:primary-assessment',url:'https://damonigraham427-ship-it.github.io/nremt2-primary-assessment/questions.md'},
+ {n:3,slug:'secondary-assessment',localKey:'nremt2-state-v2-secondary-assessment',cloudKey:'nremt2:secondary-assessment',url:'https://damonigraham427-ship-it.github.io/nremt2-secondary-assessment/questions.md'},
+ {n:4,slug:'airway',localKey:'nremt2-state-v2-airway',cloudKey:'nremt2:airway',url:'https://damonigraham427-ship-it.github.io/nremt2-airway/questions.md'},
+ {n:5,slug:'cardiology',localKey:'nremt2-state-v2-cardiology',cloudKey:'nremt2:cardiology',url:'https://damonigraham427-ship-it.github.io/nremt2-cardiology/questions.md'},
+ {n:6,slug:'medical-emergencies',localKey:'nremt2-state-v2-medical-emergencies',cloudKey:'nremt2:medical-emergencies',url:'https://damonigraham427-ship-it.github.io/nremt2-medical-emergencies/questions.md'},
+ {n:7,slug:'trauma',localKey:'nremt2-state-v2-trauma',cloudKey:'nremt2:trauma',url:'https://damonigraham427-ship-it.github.io/nremt2-trauma/questions.md'},
+ {n:8,slug:'obgyn-peds',localKey:'nremt2-state-v2-obgyn-peds',cloudKey:'nremt2:obgyn-peds',url:'https://damonigraham427-ship-it.github.io/nremt2-obgyn-peds/questions.md'},
+ {n:9,slug:'operations',localKey:'nremt2-state-v2-operations',cloudKey:'nremt2:operations',url:'https://damonigraham427-ship-it.github.io/nremt2-operations/questions.md'}
+];
+var states={};
+var pending={}; // subject number -> feedback timers running (skip re-render)
+function readStored(subj){
+ try{var s=JSON.parse(localStorage.getItem(subj.localKey)||'null'); if(s&&typeof s==='object'){ if(!s.questions||typeof s.questions!=='object'){s.questions={};} return s; }}catch(e){}
+ return {questions:{}};
+}
+SUBJECTS.forEach(function(subj){ states[subj.n]=readStored(subj); });
+function betterQuestion(mine,theirs){
+ if(!theirs){return mine;}
+ if(!mine){return theirs;}
+ if(theirs.judged&&!mine.judged){return theirs;}
+ return mine;
+}
+// Same merge rule as the subject portals: a judged answer always wins
+// over an unjudged one; between two judged answers the in-memory one wins.
+function saveSubject(subj){
+ var stored=readStored(subj);
+ var st=states[subj.n];
+ var merged={questions:{}};
+ var keys={};
+ Object.keys(st.questions||{}).forEach(function(k){keys[k]=true;});
+ Object.keys(stored.questions||{}).forEach(function(k){keys[k]=true;});
+ Object.keys(keys).forEach(function(k){ merged.questions[k]=betterQuestion(st.questions[k],stored.questions[k]); });
+ if(stored&&typeof stored.scrollY==='number'){ merged.scrollY=stored.scrollY; }
+ else if(typeof st.scrollY==='number'){ merged.scrollY=st.scrollY; }
+ st.questions=merged.questions;
+ st.scrollY=merged.scrollY;
+ localStorage.setItem(subj.localKey,JSON.stringify(merged)); // intercepted by sync.js -> cloud push
+}
+function recordAnswer(subj,num,picked,judged,correct){
+ var st=states[subj.n]; if(!st){return;}
+ st.questions[String(num)]={picked:picked,judged:judged,correct:correct};
+ saveSubject(subj);
+}
+function parseQuestions(text){
+ var questions=[];
+ text.split(/\n\s*\n/).forEach(function(block){
+  var lines=block.split('\n').map(function(l){return l.trim();}).filter(Boolean);
+  if(!lines.length){return;}
+  var m=lines[0].match(/^Q(\d+)\.\s*(.*)$/);
+  if(!m){return;}
+  var stem=m[2]; var choices=[]; var ans=[]; var point='';
+  lines.slice(1).forEach(function(line){
+   var cm=line.match(/^([A-E])\.\s*(.*)$/);
+   if(cm){choices.push({letter:cm[1],text:cm[2]}); return;}
+   var am=line.match(/^Answer:\s*(.+)$/);
+   if(am){ans=am[1].split(',').map(function(s){return s.trim();}).filter(Boolean); return;}
+   var pm=line.match(/^Point:\s*(.*)$/);
+   if(pm){point=pm[1];}
+  });
+  if(!choices.length||!ans.length){return;}
+  questions.push({num:+m[1],stem:stem,choices:choices,answer:ans,point:point,multi:ans.length>1});
+ });
+ return questions;
+}
+function sameSet(a,b){ return a.length===b.length && a.slice().sort().join()===b.slice().sort().join(); }
+function updateStatus(subj){
+ var sec=document.getElementById('missed-'+subj.n); if(!sec){return;}
+ var list=sec.querySelector('.missed-list');
+ var status=sec.querySelector('.missed-status');
+ if(!list.children.length){ status.textContent='No missed questions yet.'; }
+ else { var c=list.children.length; status.textContent=c+(c===1?' missed question':' missed questions'); }
+}
+function afterJudge(subj,article,q,correct){
+ var n=subj.n;
+ pending[n]=(pending[n]||0)+1;
+ setTimeout(function(){
+  pending[n]--;
+  if(correct){
+   if(article.parentNode){ article.parentNode.removeChild(article); }
+   updateStatus(subj);
+  } else if(article.parentNode){
+   // Wrong redo: the entry stays as a fresh retryable copy.
+   article.parentNode.replaceChild(buildQuestion(subj,q),article);
+  }
+ }, correct?1100:1600);
+}
+function buildQuestion(subj,q){
+ var rec={picked:[],judged:false,correct:false};
+ var art=document.createElement('article');
+ art.className='question';
+ art.setAttribute('data-question',String(q.num));
+ var stem=document.createElement('p');
+ stem.className='stem';
+ stem.textContent='Q'+q.num+'. '+q.stem;
+ art.appendChild(stem);
+ var box=document.createElement('div');
+ box.className='choices';
+ art.appendChild(box);
+ var pointEl=document.createElement('p');
+ pointEl.className='point';
+ pointEl.hidden=true;
+ pointEl.textContent='Point: '+q.point;
+ art.appendChild(pointEl);
+ var checkBtn=null;
+ if(q.multi){
+  var lab=document.createElement('p');
+  lab.className='label';
+  lab.textContent='Select all that apply.';
+  box.appendChild(lab);
+ }
+ function applyJudged(){
+  var btns=box.querySelectorAll('.choice');
+  btns.forEach(function(b){
+   var letter=b.getAttribute('data-letter');
+   b.disabled=true;
+   b.classList.remove('selected');
+   if(rec.correct&&rec.picked.indexOf(letter)>=0){ b.classList.add('correct'); }
+   else if(rec.picked.indexOf(letter)>=0){ b.classList.add('wrong'); }
+   else if(q.answer.indexOf(letter)>=0){ b.classList.add('missed'); }
+  });
+  pointEl.hidden=false;
+  if(checkBtn){ checkBtn.disabled=true; }
+ }
+ function judge(){
+  rec.judged=true;
+  rec.correct=sameSet(rec.picked,q.answer);
+  recordAnswer(subj,q.num,rec.picked.slice(),true,rec.correct);
+  applyJudged();
+  afterJudge(subj,art,q,rec.correct);
+ }
+ q.choices.forEach(function(ch){
+  var b=document.createElement('button');
+  b.type='button';
+  b.className='choice';
+  b.setAttribute('data-letter',ch.letter);
+  b.textContent=ch.letter+'. '+ch.text;
+  b.addEventListener('click',function(){
+   if(rec.judged){ return; }
+   if(q.multi){
+    var i=rec.picked.indexOf(ch.letter);
+    if(i>=0){ rec.picked.splice(i,1); b.classList.remove('selected'); }
+    else { rec.picked.push(ch.letter); b.classList.add('selected'); }
+    recordAnswer(subj,q.num,rec.picked.slice(),false,false);
+   } else {
+    rec.picked=[ch.letter];
+    judge();
+   }
+  });
+  box.appendChild(b);
+ });
+ if(q.multi){
+  checkBtn=document.createElement('button');
+  checkBtn.type='button';
+  checkBtn.className='check-btn';
+  checkBtn.textContent='Check answer';
+  checkBtn.addEventListener('click',function(){ if(!rec.judged){ judge(); } });
+  art.appendChild(checkBtn);
+ }
+ return art;
+}
+function renderSubject(subj){
+ var sec=document.getElementById('missed-'+subj.n); if(!sec){return;}
+ var list=sec.querySelector('.missed-list');
+ var status=sec.querySelector('.missed-status');
+ if(subj.loadError){ status.textContent='Could not load questions for this subject.'; list.innerHTML=''; return; }
+ if(!subj.loaded){ status.textContent='Loading missed questions\u2026'; return; }
+ var recs=(states[subj.n]&&states[subj.n].questions)||{};
+ var missed=[];
+ subj.questions.forEach(function(q){
+  var r=recs[String(q.num)];
+  if(r&&r.judged&&!r.correct){ missed.push(q); }
+ });
+ list.innerHTML='';
+ if(!missed.length){ status.textContent='No missed questions yet.'; return; }
+ status.textContent=missed.length+(missed.length===1?' missed question':' missed questions');
+ missed.forEach(function(q){ list.appendChild(buildQuestion(subj,q)); });
+}
+// Cloud pull (sync.js): re-read the merged local state and re-render any
+// subject whose questions are loaded and which is not mid-feedback.
+window.__hubMissedOnSync=function(mergedByCloudKey){
+ if(!mergedByCloudKey){ return; }
+ SUBJECTS.forEach(function(subj){
+  if(pending[subj.n]){ return; }
+  if(!(subj.cloudKey in mergedByCloudKey)){ return; }
+  states[subj.n]=readStored(subj);
+  if(subj.loaded){ renderSubject(subj); }
+ });
+};
+if(window.__hubSyncPending){
+ var pendingSync=window.__hubSyncPending;
+ window.__hubSyncPending=null;
+ window.__hubMissedOnSync(pendingSync);
+}
+// If a subject portal (another tab) changes a subject's state, re-render it.
+window.addEventListener('storage',function(e){
+ if(!e||!e.key){ return; }
+ SUBJECTS.forEach(function(subj){
+  if(subj.localKey===e.key&&!pending[subj.n]){
+   states[subj.n]=readStored(subj);
+   if(subj.loaded){ renderSubject(subj); }
+  }
+ });
+});
+SUBJECTS.forEach(function(subj){
+ fetch(subj.url).then(function(r){ if(!r.ok){ throw new Error('HTTP '+r.status); } return r.text(); }).then(function(text){
+  subj.questions=parseQuestions(text);
+  subj.loaded=true;
+  renderSubject(subj);
+ }).catch(function(){ subj.loadError=true; renderSubject(subj); });
+});
+})();
+</script>
 </body>
 </html>
