@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Prep</title>
+<style>
+  body{margin:0;background:#0b1622;color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 16px 48px}
+  header{margin-bottom:18px}
+  h1{font-size:28px;margin:0 0 6px}
+  .sub{color:#9fb3c8;font-size:15px;line-height:1.5}
+  .back{display:inline-block;margin:0 0 16px;color:#e8b64c;text-decoration:none;font-weight:600}
+  .back:hover{text-decoration:underline}
+  .sync-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#12233a;border:1px solid #1e3a5f;border-radius:10px;padding:10px 14px;margin-bottom:16px;font-size:14px}
+  .sync-bar button{background:#e8b64c;color:#0b1622;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+  .card{background:#12233a;border:1px solid #1e3a5f;border-radius:12px;padding:20px}
+  .card h2{margin:0 0 4px;font-size:19px;color:#e8b64c}
+  .note{color:#9fb3c8;font-size:13.5px;line-height:1.55;margin:0 0 14px}
+  #tier1-status{color:#9fb3c8;font-size:13.5px;margin:0 0 14px}
+  section.subject{border-top:1px solid #1e3a5f;padding:16px 0 6px}
+  section.subject:first-of-type{border-top:0;padding-top:4px}
+  section.subject h2{font-size:19px}
+  section.subject h3{font-size:15px;color:#9fb3c8;margin:16px 0 2px}
+  .count{color:#9fb3c8;font-size:13px;font-weight:400}
+  .empty{color:#9fb3c8;font-style:italic;margin:6px 0 10px}
+  .q{margin:12px 0}
+  .qhead{font-weight:700;font-size:15px}
+  .qhead .page{color:#9fb3c8;font-weight:400;font-size:13px}
+  .q ul{margin:6px 0 0;padding-left:22px}
+  .q li{margin:3px 0;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Pocket Prep</h1>
+    <p class="sub">Tier 1 &mdash; All bullets. Every &ldquo;Words / items to review&rdquo; bullet from every Pocket Prep section, collected in one place.</p>
+  </header>
+  <a class="back" href="page3.html">&larr; Page 3</a>
+  <div class="sync-bar"><span id="sync-status">Sync: off &mdash; showing bullets saved on this device only</span><button id="sync-btn" type="button">Sign in to sync</button></div>
+  <main class="card">
+    <h2>Tier 1 &mdash; All bullets</h2>
+    <p class="note">Read-only collection: bullets stay in their original comment boxes too. Tier 1 never edits, moves, or deletes anything. Bullets entered on another device appear here once you are signed in.</p>
+    <p id="tier1-status">Loading bullets saved on this device&hellip;</p>
+    <div id="tier1"></div>
+  </main>
+</div>
+<script>
+(function () {
+  'use strict';
+  /* Tier 1 is READ-ONLY. It reads the saved comment keys from localStorage
+     and from Firestore, merges them in memory (larger ts wins per entry,
+     same rule as the subject sites' sync.js), and renders them. It never
+     writes localStorage and never calls Firestore set/update/delete. */
+  var SUBJECTS = [
+    { name: 'Scene Size-up', groups: [
+      { label: '', slug: 'scene-size-up', localKey: 'nremt2-comments-scene-size-up', cloudKey: 'nremt2:scene-size-up-comments' },
+      { label: 'Science', slug: 'scene-size-up-science', localKey: 'nremt2-comments-scene-size-up-science', cloudKey: 'nremt2:scene-size-up-science-comments' },
+      { label: 'Base', slug: 'scene-size-up-base', localKey: 'nremt2-comments-scene-size-up-base', cloudKey: 'nremt2:scene-size-up-base-comments' }
+    ] },
+    { name: 'Primary Assessment', groups: [
+      { label: '', slug: 'primary-assessment', localKey: 'nremt2-comments-primary-assessment', cloudKey: 'nremt2:primary-assessment-comments' }
+    ] },
+    { name: 'Secondary Assessment', groups: [
+      { label: '', slug: 'secondary-assessment', localKey: 'nremt2-comments-secondary-assessment', cloudKey: 'nremt2:secondary-assessment-comments' }
+    ] },
+    { name: 'Airway', groups: [
+      { label: '', slug: 'airway', localKey: 'nremt2-comments-airway', cloudKey: 'nremt2:airway-comments' }
+    ] },
+    { name: 'Cardiology', groups: [
+      { label: '', slug: 'cardiology', localKey: 'nremt2-comments-cardiology', cloudKey: 'nremt2:cardiology-comments' }
+    ] },
+    { name: 'Medical Emergencies', groups: [
+      { label: '', slug: 'medical-emergencies', localKey: 'nremt2-comments-medical-emergencies', cloudKey: 'nremt2:medical-emergencies-comments' }
+    ] },
+    { name: 'Trauma', groups: [
+      { label: '', slug: 'trauma', localKey: 'nremt2-comments-trauma', cloudKey: 'nremt2:trauma-comments' }
+    ] },
+    { name: 'Obstetrics/Peds', groups: [
+      { label: '', slug: 'obgyn-peds', localKey: 'nremt2-comments-obgyn-peds', cloudKey: 'nremt2:obgyn-peds-comments' }
+    ] },
+    { name: 'Operations', groups: [
+      { label: '', slug: 'operations', localKey: 'nremt2-comments-operations', cloudKey: 'nremt2:operations-comments' }
+    ] }
+  ];
+  var PAGE_LABELS = { index: 'Test', missed: 'Missed', correct: 'Correct' };
+  var PAGE_ORDER = { index: 0, missed: 1, correct: 2 };
+  var SKIP_PHRASES = ['BEACON TEST', 'zz test'];
+
+  function readLocalComments(localKey) {
+    try {
+      var raw = localStorage.getItem(localKey);
+      var parsed = raw ? JSON.parse(raw) : null;
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+    } catch (e) {}
+    return {};
+  }
+  function entryText(entry) {
+    if (typeof entry === 'string') return entry;
+    if (entry && typeof entry === 'object' && typeof entry.text === 'string') return entry.text;
+    return '';
+  }
+  function entryTs(entry) {
+    var ts = (entry && typeof entry === 'object') ? Number(entry.ts) : NaN;
+    return isFinite(ts) ? ts : 0;
+  }
+  /* Normalize a stored comments object into a flat map keyed "page:qnum".
+     Handles the flat shape { "missed:6": { text, ts } } and the nested
+     shape { "missed": { "6": { text, ts } } }. */
+  function listFrom(map) {
+    var out = {};
+    if (!map || typeof map !== 'object' || Array.isArray(map)) return out;
+    Object.keys(map).forEach(function (key) {
+      var value = map[key];
+      if (value && typeof value === 'object' && !Array.isArray(value) && typeof value.text !== 'string') {
+        Object.keys(value).forEach(function (q) {
+          out[key + ':' + q] = { page: key, qnum: q, text: entryText(value[q]), ts: entryTs(value[q]) };
+        });
+        return;
+      }
+      var idx = key.indexOf(':');
+      if (idx === -1) {
+        out['index:' + key] = { page: 'index', qnum: key, text: entryText(value), ts: entryTs(value) };
+        return;
+      }
+      out[key] = { page: key.slice(0, idx), qnum: key.slice(idx + 1), text: entryText(value), ts: entryTs(value) };
+    });
+    return out;
+  }
+  function mergeLists(a, b) {
+    var out = {};
+    Object.keys(a).forEach(function (k) { out[k] = a[k]; });
+    Object.keys(b).forEach(function (k) {
+      if (!out[k] || b[k].ts > out[k].ts) out[k] = b[k];
+    });
+    return out;
+  }
+  /* A cloud value only counts as a comments map when it actually holds
+     comment text (guards against the plain nremt2:<slug> state key, whose
+     value is { questions, scrollY }). */
+  function looksLikeComments(value) {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
+    if (value.questions) return false;
+    var list = listFrom(value);
+    return Object.keys(list).some(function (k) { return list[k].text && list[k].text.trim(); });
+  }
+  function isSkipped(text) {
+    var upper = text.toUpperCase();
+    for (var i = 0; i < SKIP_PHRASES.length; i++) {
+      if (upper.indexOf(SKIP_PHRASES[i].toUpperCase()) !== -1) return true;
+    }
+    return false;
+  }
+  function bulletLines(text) {
+    return text.split(/\r?\n/).map(function (line) {
+      return line.replace(/^\s*[\u2022\-\*\u2013\u2014]\s*/, '').trim();
+    }).filter(function (line) { return line.length > 0; });
+  }
+  function pageOrder(page) {
+    return PAGE_ORDER.hasOwnProperty(page) ? PAGE_ORDER[page] : 9;
+  }
+  function collectGroup(group, cloudState) {
+    var merged = listFrom(readLocalComments(group.localKey));
+    if (cloudState) {
+      var remote = listFrom(cloudState[group.cloudKey]);
+      var plain = cloudState['nremt2:' + group.slug];
+      if (looksLikeComments(plain)) remote = mergeLists(remote, listFrom(plain));
+      merged = mergeLists(merged, remote);
+    }
+    var items = [];
+    Object.keys(merged).forEach(function (key) {
+      var item = merged[key];
+      var text = item.text || '';
+      if (!text.trim()) return;
+      if (isSkipped(text)) return;
+      var lines = bulletLines(text);
+      if (!lines.length) return;
+      var qnum = parseInt(item.qnum, 10);
+      items.push({ page: item.page, qnum: isFinite(qnum) ? qnum : 0, qnumLabel: item.qnum, lines: lines });
+    });
+    items.sort(function (a, b) {
+      return (a.qnum - b.qnum) || (pageOrder(a.page) - pageOrder(b.page));
+    });
+    return items;
+  }
+
+  var container = document.getElementById('tier1');
+  var statusLine = document.getElementById('tier1-status');
+  var cloudState = null;
+  var cloudLoaded = false;
+
+  function render() {
+    container.textContent = '';
+    var totalQ = 0, totalB = 0;
+    SUBJECTS.forEach(function (subject) {
+      var section = document.createElement('section');
+      section.className = 'subject';
+      var h2 = document.createElement('h2');
+      h2.textContent = subject.name;
+      section.appendChild(h2);
+      var subjectQ = 0, subjectB = 0;
+      subject.groups.forEach(function (group) {
+        var items = collectGroup(group, cloudState);
+        if (group.label && items.length) {
+          var h3 = document.createElement('h3');
+          h3.textContent = group.label;
+          section.appendChild(h3);
+        }
+        items.forEach(function (item) {
+          subjectQ++; totalQ++;
+          subjectB += item.lines.length; totalB += item.lines.length;
+          var div = document.createElement('div');
+          div.className = 'q';
+          var head = document.createElement('div');
+          head.className = 'qhead';
+          head.textContent = 'Q' + item.qnumLabel + ' ';
+          var span = document.createElement('span');
+          span.className = 'page';
+          span.textContent = '\u00b7 ' + (PAGE_LABELS[item.page] || item.page) + ' page';
+          head.appendChild(span);
+          div.appendChild(head);
+          var ul = document.createElement('ul');
+          item.lines.forEach(function (line) {
+            var li = document.createElement('li');
+            li.textContent = line;
+            ul.appendChild(li);
+          });
+          div.appendChild(ul);
+          section.appendChild(div);
+        });
+      });
+      var count = document.createElement('span');
+      count.className = 'count';
+      if (subjectQ) {
+        count.textContent = ' \u2014 ' + subjectQ + (subjectQ === 1 ? ' question \u00b7 ' : ' questions \u00b7 ') + subjectB + (subjectB === 1 ? ' bullet' : ' bullets');
+      }
+      h2.appendChild(count);
+      if (!subjectQ) {
+        var p = document.createElement('p');
+        p.className = 'empty';
+        p.textContent = 'No bullets yet.';
+        section.appendChild(p);
+      }
+      container.appendChild(section);
+    });
+    statusLine.textContent = cloudLoaded
+      ? 'Showing ' + totalQ + (totalQ === 1 ? ' question' : ' questions') + ' with bullets (' + totalB + ' bullets) from this device and the cloud.'
+      : 'Showing bullets saved on this device. Sign in to sync bullets from other devices.';
+  }
+
+  /* ---- Cloud sync (read-only): same Firebase project and sign-in flow as
+     the subject sites' sync.js (nremt2-scene-size-up). Only reads the
+     users/{uid} document; it never writes. ---- */
+  var FIREBASE_CONFIG = { apiKey: 'AIzaSyBzbTvEvQqGYWPMu8EPQr4SPk_rWZhvsEA', authDomain: 'exams-sync.firebaseapp.com', projectId: 'exams-sync', storageBucket: 'exams-sync.firebasestorage.app', messagingSenderId: '534075148283', appId: '1:534075148283:web:8d7d1110bbd561dcc0ed5e' };
+  var SDK_VERSION = '10.12.2';
+  var db = null, auth = null, user = null;
+  var statusEl = document.getElementById('sync-status');
+  var btn = document.getElementById('sync-btn');
+
+  function setStatus(text) { statusEl.textContent = text; }
+  function syncedLabel() { return 'Synced \u2713 \u00b7 ' + (user && user.email ? user.email : 'signed in'); }
+
+  function pullCloud() {
+    if (!user || !db) return;
+    setStatus('Syncing\u2026');
+    db.collection('users').doc(user.uid).get().then(function (snap) {
+      if (snap.exists) cloudState = (snap.data() || {}).state || {};
+      cloudLoaded = true;
+      setStatus(syncedLabel());
+      render();
+    }).catch(function () {
+      setStatus('Sync error \u2014 showing bullets saved on this device');
+    });
+  }
+  function loadFirebaseScripts(done) {
+    var base = 'https://www.gstatic.com/firebasejs/' + SDK_VERSION + '/firebase-';
+    var files = ['app-compat.js', 'auth-compat.js', 'firestore-compat.js'];
+    (function next(i) {
+      if (i >= files.length) return done();
+      var s = document.createElement('script');
+      s.src = base + files[i];
+      s.onload = function () { next(i + 1); };
+      s.onerror = function () { setStatus('Sync unavailable'); };
+      document.head.appendChild(s);
+    })(0);
+  }
+  function initFirebase() {
+    try {
+      if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+      auth = firebase.auth();
+      db = firebase.firestore();
+      auth.onAuthStateChanged(function (u) {
+        user = u;
+        if (u) {
+          btn.textContent = 'Sign out';
+          pullCloud();
+        } else {
+          btn.textContent = 'Sign in to sync';
+          cloudState = null;
+          cloudLoaded = false;
+          setStatus('Sync: off \u2014 showing bullets saved on this device only');
+          render();
+        }
+      });
+    } catch (err) {
+      setStatus('Sync unavailable');
+    }
+  }
+  btn.addEventListener('click', function () {
+    if (!auth) return;
+    if (user) { auth.signOut(); return; }
+    var provider = new firebase.auth.GoogleAuthProvider();
+    auth.signInWithPopup(provider).catch(function (err) {
+      if (err && (err.code === 'auth/popup-blocked' || err.code === 'auth/popup-closed-by-user')) {
+        auth.signInWithRedirect(provider);
+      } else {
+        setStatus('Sign-in error: ' + (err && err.message ? err.message : err));
+      }
+    });
+  });
+
+  render();
+  loadFirebaseScripts(initFirebase);
+})();
+</script>
+</body>
+</html>
