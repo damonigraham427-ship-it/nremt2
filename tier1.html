@@ -58,6 +58,17 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
 .point{margin:.75rem 0 0;}
 .question.judged-correct{border-color:#198754;}
 .question.judged-wrong{border-color:#dc3545;}
+/* Comment box, identical to the subject tests. */
+.comment-box{margin-top:12px;border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#f9fafb;}
+.comment-box .comment-label{font-weight:700;display:block;margin-bottom:6px;}
+.comment-bullets{list-style:disc;margin:0 0 8px;padding-left:22px;}
+.comment-bullets li{margin:4px 0;}
+.bullet-remove{margin-left:8px;padding:0 6px;cursor:pointer;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff;color:#842029;line-height:1.4;}
+.comment-row{display:flex;gap:8px;}
+.comment-input{flex:1;min-width:0;padding:8px;border:1px solid #bbb;border-radius:6px;font:inherit;box-sizing:border-box;}
+.comment-add-btn{padding:8px 14px;cursor:pointer;font:inherit;border:1px solid #222;border-radius:6px;background:#222;color:#fff;}
+.comment-submit-btn{padding:8px 14px;cursor:pointer;font:inherit;border:1px solid #222;border-radius:6px;background:#fff;color:#222;}
+.comment-status{margin-top:8px;font-weight:700;min-height:1.2em;}
 </style>
 </head>
 <body>
@@ -89,7 +100,11 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
   /* Tier 1 is READ-ONLY. It reads the saved comment keys from localStorage
      and from Firestore, merges them in memory (larger ts wins per entry,
      same rule as the subject sites' sync.js), and renders them. It never
-     writes localStorage and never calls Firestore set/update/delete. */
+     writes localStorage and never calls Firestore set/update/delete.
+     Exception: the Tier 1 EXAM comment boxes below do write, like the
+     subject tests do - they save to 'nremt2-comments-tier1' and push
+     that key to Firestore under 'nremt2:tier1-comments'. The collection
+     itself still never writes the subject comment keys. */
   var SUBJECTS = [
     { name: 'Scene Size-up', groups: [
       { label: '', slug: 'scene-size-up', localKey: 'nremt2-comments-scene-size-up', cloudKey: 'nremt2:scene-size-up-comments' },
@@ -119,10 +134,13 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
     ] },
     { name: 'Operations', groups: [
       { label: '', slug: 'operations', localKey: 'nremt2-comments-operations', cloudKey: 'nremt2:operations-comments' }
+    ] },
+    { name: 'Tier 1 exam', groups: [
+      { label: '', slug: 'tier1', localKey: 'nremt2-comments-tier1', cloudKey: 'nremt2:tier1-comments' }
     ] }
   ];
-  var PAGE_LABELS = { index: 'Test', missed: 'Missed', correct: 'Correct' };
-  var PAGE_ORDER = { index: 0, missed: 1, correct: 2 };
+  var PAGE_LABELS = { index: 'Test', missed: 'Missed', correct: 'Correct', 'tier1-exam': 'Tier 1 exam' };
+  var PAGE_ORDER = { index: 0, missed: 1, correct: 2, 'tier1-exam': 3 };
   var SKIP_PHRASES = ['BEACON TEST', 'zz test'];
 
   function readLocalComments(localKey) {
@@ -287,7 +305,8 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
 
   /* ---- Cloud sync (read-only): same Firebase project and sign-in flow as
      the subject sites' sync.js (nremt2-scene-size-up). Only reads the
-     users/{uid} document; it never writes. ---- */
+     users/{uid} document; it never writes. Exception: Tier 1 exam
+     comments (see the exam section) do write, like the subject tests. ---- */
   var FIREBASE_CONFIG = { apiKey: 'AIzaSyBzbTvEvQqGYWPMu8EPQr4SPk_rWZhvsEA', authDomain: 'exams-sync.firebaseapp.com', projectId: 'exams-sync', storageBucket: 'exams-sync.firebasestorage.app', messagingSenderId: '534075148283', appId: '1:534075148283:web:8d7d1110bbd561dcc0ed5e' };
   var SDK_VERSION = '10.12.2';
   var db = null, auth = null, user = null;
@@ -302,6 +321,11 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
     setStatus('Syncing\u2026');
     db.collection('users').doc(user.uid).get().then(function (snap) {
       if (snap.exists) cloudState = (snap.data() || {}).state || {};
+      /* Tier 1 exam comments are synced both ways, unlike the read-only
+         collection above: merge the cloud copy with the local one (per
+         entry, larger ts wins) and reload once if that changed the
+         local comments and nothing was written yet this load. */
+      if (syncExamCommentsFromCloud()) return;
       cloudLoaded = true;
       setStatus(syncedLabel());
       render();
@@ -331,6 +355,7 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
         if (u) {
           btn.textContent = 'Sign out';
           pullCloud();
+          if (examCommentsPushPending) { examCommentsPushPending = false; scheduleExamCommentsPush(); }
         } else {
           btn.textContent = 'Sign in to sync';
           cloudState = null;
@@ -374,12 +399,228 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
      place; the teaching Point appears after answering; answered
      questions move to the bottom of their own entry subsection. The
      "Answered: X of N" count in the exam header covers all entries.
-     Exam answers are kept in memory only for this visit (in-page). ---- */
+     Exam answers are kept in memory only for this visit (in-page).
+     Each question card also has the subject tests' "Words / items to
+     review" comment box (see below). ---- */
   var examContainer = document.getElementById('exam');
   var examAnsweredEl = document.getElementById('exam-answered');
   var examEntries = [];
   var examQuestions = [];
   var examAnswered = 0;
+
+  /* ---- Tier 1 exam comments: identical to the subject tests.
+     Local storage key 'nremt2-comments-tier1', shaped like the subject
+     comment keys: { "<page>:<qnum>": { text, ts } }, page 'tier1-exam',
+     bullets joined by newlines. Unlike the read-only collection above,
+     these comments WRITE: a save (add / remove, and Submit) pushes the
+     comments to Firestore, debounced by 1200 ms, under the cloud key
+     'nremt2:tier1-comments', same document/field as the collection
+     reads. Merge rule on sign-in (pull): per entry, larger ts wins; an
+     entry present on only one side is kept; a deleted comment is pushed
+     as an absent entry, so the next push removes it from the cloud copy.
+     Submit also sends the existing Google Form beacon with Action
+     'submit' and the full bullet text. ---- */
+  var EXAM_COMMENT_KEY = 'nremt2-comments-tier1';
+  var EXAM_COMMENT_PAGE = 'tier1-exam';
+  var EXAM_COMMENTS_CLOUD_KEY = 'nremt2:tier1-comments';
+  var EXAM_BEACON_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScYrlXlf78Ba9O72MuGe3WTfD0zzgCr5krczguU8C_8BpbS9g/formResponse';
+  var examCommentsPushTimer = null;
+  var examCommentsPushPending = false;
+  var examCommentsReloadDone = false;
+  var examCommentWrites = 0;
+
+  function readExamComments() {
+    try {
+      var raw = localStorage.getItem(EXAM_COMMENT_KEY);
+      var parsed = raw ? JSON.parse(raw) : null;
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+    } catch (e) {}
+    return {};
+  }
+  function getExamCommentItems(num) {
+    var entry = readExamComments()[EXAM_COMMENT_PAGE + ':' + num];
+    var text = typeof entry === 'string' ? entry : (entry && entry.text ? entry.text : '');
+    return text.split(/\r?\n/).map(function (line) { return line.trim(); }).filter(function (line) { return line.length > 0; });
+  }
+  function saveExamComment(num, text) {
+    var all = readExamComments();
+    var k = EXAM_COMMENT_PAGE + ':' + num;
+    if (text && text.trim()) all[k] = { text: text, ts: Date.now() };
+    else delete all[k];
+    examCommentWrites++;
+    try { localStorage.setItem(EXAM_COMMENT_KEY, JSON.stringify(all)); } catch (e) {}
+    scheduleExamCommentsPush();
+    render();
+  }
+  function examCommentTs(entry) {
+    var ts = (entry && typeof entry === 'object') ? Number(entry.ts) : NaN;
+    return isFinite(ts) ? ts : 0;
+  }
+  function betterExamComment(mine, theirs) {
+    if (!theirs) return mine;
+    if (!mine) return theirs;
+    return examCommentTs(theirs) > examCommentTs(mine) ? theirs : mine;
+  }
+  function mergeExamComments(local, remote) {
+    var merged = {};
+    var keys = {};
+    Object.keys(local || {}).forEach(function (k) { keys[k] = true; });
+    Object.keys(remote || {}).forEach(function (k) { keys[k] = true; });
+    Object.keys(keys).forEach(function (k) { merged[k] = betterExamComment(local[k], remote[k]); });
+    return merged;
+  }
+  function sameExamComments(a, b) {
+    return JSON.stringify(a || null) === JSON.stringify(b || null);
+  }
+  function scheduleExamCommentsPush() {
+    if (!user || !db) { examCommentsPushPending = true; return; }
+    if (examCommentsPushTimer) clearTimeout(examCommentsPushTimer);
+    examCommentsPushTimer = setTimeout(pushExamComments, 1200);
+  }
+  function pushExamComments() {
+    if (!user || !db) return;
+    var comments = readExamComments();
+    var data = { updatedAt: Date.now(), state: {} };
+    data.state[EXAM_COMMENTS_CLOUD_KEY] = comments;
+    setStatus('Saving\u2026');
+    db.collection('users').doc(user.uid).set(data, { merge: true }).then(function () {
+      setStatus(syncedLabel());
+    }).catch(function () {
+      setStatus('Sync error \u2014 will retry');
+    });
+  }
+  function pushExamCommentsMerged(merged) {
+    if (!user || !db) return;
+    var data = { updatedAt: Date.now(), state: {} };
+    data.state[EXAM_COMMENTS_CLOUD_KEY] = merged;
+    db.collection('users').doc(user.uid).set(data, { merge: true }).then(function () {
+      setStatus(syncedLabel());
+    }).catch(function () {
+      setStatus('Sync error \u2014 will retry');
+    });
+  }
+  function syncExamCommentsFromCloud() {
+    var local = readExamComments();
+    var remote = {};
+    if (cloudState && cloudState[EXAM_COMMENTS_CLOUD_KEY] && typeof cloudState[EXAM_COMMENTS_CLOUD_KEY] === 'object' && !Array.isArray(cloudState[EXAM_COMMENTS_CLOUD_KEY])) remote = cloudState[EXAM_COMMENTS_CLOUD_KEY];
+    var merged = mergeExamComments(local, remote);
+    var changedLocal = !sameExamComments(merged, local);
+    var changedRemote = !sameExamComments(merged, remote);
+    if (changedLocal) {
+      try { localStorage.setItem(EXAM_COMMENT_KEY, JSON.stringify(merged)); } catch (e) {}
+      if (!examCommentsReloadDone && examCommentWrites === 0) {
+        examCommentsReloadDone = true;
+        location.reload();
+        return true;
+      }
+      render();
+    }
+    if (changedRemote) pushExamCommentsMerged(merged);
+    return false;
+  }
+  window.addEventListener('pagehide', function () {
+    if (user && db) { try { pushExamComments(); } catch (e) {} }
+  });
+  function beaconExamComment(num, text, card, action) {
+    var stemEl = card ? (card.querySelector('.stem') || card.querySelector('h3')) : null;
+    var stem = stemEl ? stemEl.textContent.replace(/^Q\d+\.\s*/, '') : '';
+    var p = new URLSearchParams();
+    p.set('entry.219176494', 'Tier 1');
+    p.set('entry.1287257947', EXAM_COMMENT_PAGE);
+    p.set('entry.1912735562', String(num));
+    p.set('entry.2063218730', stem);
+    p.set('entry.1152892490', text);
+    p.set('entry.1649403813', action || (text && text.trim() ? 'save' : 'delete'));
+    fetch(EXAM_BEACON_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: p.toString() }).catch(function () {});
+  }
+  function buildExamCommentBox(num) {
+    var box = document.createElement('div');
+    box.className = 'comment-box';
+    var lab = document.createElement('label');
+    lab.className = 'comment-label';
+    lab.textContent = 'Words / items to review:';
+    var list = document.createElement('ul');
+    list.className = 'comment-bullets';
+    var row = document.createElement('div');
+    row.className = 'comment-row';
+    var input = document.createElement('input');
+    input.type = 'text';
+    input.className = 'comment-input';
+    input.placeholder = 'Type a word or item you don\'t know';
+    input.setAttribute('aria-label', 'Word or item to review for Q' + num);
+    var addBtn = document.createElement('button');
+    addBtn.type = 'button';
+    addBtn.className = 'comment-add-btn';
+    addBtn.textContent = 'Add';
+    var submitBtn = document.createElement('button');
+    submitBtn.type = 'button';
+    submitBtn.className = 'comment-submit-btn';
+    submitBtn.textContent = 'Submit';
+    var status = document.createElement('div');
+    status.className = 'comment-status';
+    status.setAttribute('aria-live', 'polite');
+    var statusTimer = null;
+    function showStatus(msg) {
+      status.textContent = msg;
+      if (statusTimer) clearTimeout(statusTimer);
+      statusTimer = setTimeout(function () { status.textContent = ''; }, 4000);
+    }
+    function renderBullets() {
+      var items = getExamCommentItems(num);
+      list.textContent = '';
+      items.forEach(function (item) {
+        var li = document.createElement('li');
+        var span = document.createElement('span');
+        span.textContent = item;
+        var rem = document.createElement('button');
+        rem.type = 'button';
+        rem.className = 'bullet-remove';
+        rem.textContent = '\u2715';
+        rem.setAttribute('aria-label', 'Remove ' + item);
+        rem.addEventListener('click', function () {
+          var arr = getExamCommentItems(num);
+          var i = arr.indexOf(item);
+          if (i !== -1) arr.splice(i, 1);
+          var joined = arr.join('\n');
+          saveExamComment(num, joined);
+          beaconExamComment(num, joined, box.parentNode);
+          renderBullets();
+        });
+        li.appendChild(span);
+        li.appendChild(rem);
+        list.appendChild(li);
+      });
+    }
+    function addItem() {
+      var v = input.value.trim();
+      if (!v) return;
+      var items = getExamCommentItems(num);
+      items.push(v);
+      var joined = items.join('\n');
+      saveExamComment(num, joined);
+      beaconExamComment(num, joined, box.parentNode);
+      input.value = '';
+      renderBullets();
+    }
+    addBtn.addEventListener('click', addItem);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') addItem(); });
+    submitBtn.addEventListener('click', function () {
+      var items = getExamCommentItems(num);
+      if (!items.length) { showStatus('Add a bullet first.'); return; }
+      beaconExamComment(num, items.join('\n'), box.parentNode, 'submit');
+      scheduleExamCommentsPush();
+      showStatus('Submitted \u2713');
+    });
+    row.appendChild(input);
+    row.appendChild(addBtn);
+    row.appendChild(submitBtn);
+    box.appendChild(lab);
+    box.appendChild(list);
+    box.appendChild(row);
+    box.appendChild(status);
+    renderBullets();
+    return box;
+  }
 
   function parseExamQuestions(text) {
     var entries = [];
@@ -557,6 +798,7 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
       point.appendChild(document.createTextNode(q.point));
     }
     section.appendChild(point);
+    section.appendChild(buildExamCommentBox(q.num));
     return section;
   }
   function renderExam(entries) {
