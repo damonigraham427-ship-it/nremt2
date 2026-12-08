@@ -94,3 +94,71 @@ C. Tachypnea, then bradypnea
 D. Bradypnea, then tachypnea
 Answer: B
 Point: Apnea is the absence of breathing (a- = without). Eupnea is normal, unlabored breathing.
+
+
+
+## Entry: Hypoglycemia
+
+Q12. What is a normal fasting blood glucose for an adult?
+A. 40 to 60 mg/dL
+B. 70 to 100 mg/dL
+C. 130 to 160 mg/dL
+D. 200 to 240 mg/dL
+Answer: B
+Point: Fasting glucose normally runs about 70 to 100 mg/dL. Even after eating, a healthy level generally stays under about 140.
+
+Q13. Below what level is blood glucose counted as low?
+A. Below 100 mg/dL
+B. Below 90 mg/dL
+C. Below 70 mg/dL
+D. Below 30 mg/dL
+Answer: C
+Point: Under 70 mg/dL is hypoglycemia, the alert level where treatment starts. Under about 54 is seriously low and dangerous.
+
+Q14. A patient's glucose is in the low 60s and falling. The body releases adrenaline to fight back. Which set of signs comes from that adrenaline response?
+A. Sweating, shakiness, pale skin, fast pulse, hunger
+B. Thirst, frequent urination, fruity-smelling breath
+C. Slow pulse, dry warm skin, constipation
+D. Fever, chills, and a productive cough
+Answer: A
+Point: The early warning signs of low glucose are adrenergic: sweaty, shaky, pale, racing heart, hungry. They appear while the brain is still getting enough glucose to work.
+
+Q15. The same patient's glucose keeps falling into the 40s. The brain itself is now starved of glucose. Which set of signs shows that stage?
+A. Confusion, irritability, slurred speech, clumsy movement, behavior that looks drunk
+B. Thirst and urinating large amounts
+C. Hot, dry, flushed skin
+D. Slow, deep, relaxed breathing
+Answer: A
+Point: These are neuroglycopenic signs: the brain running out of fuel. Untreated, this stage proceeds to seizure, fainting, and unconsciousness.
+
+Q16. A diabetic man is found slumped and unresponsive, skin cool and sweaty. His glucose reads 48 mg/dL. He cannot swallow safely. What do you do about the low glucose?
+A. Pour juice into his mouth a little at a time
+B. Give him his insulin to balance the reading
+C. Nothing by mouth; give glucagon or IV dextrose as your protocol allows and transport
+D. Sit him up and have him chew glucose tablets slowly
+Answer: C
+Point: A patient who cannot protect his airway gets nothing by mouth; it can go into the lungs. Glucagon (IM) or IV dextrose raises glucose without swallowing. This is the level where patients faint.
+
+Q17. A conscious diabetic woman who can swallow has a glucose of 62 mg/dL. You give fast-acting glucose. How much, and when do you recheck?
+A. 5 grams; recheck in one hour
+B. 15 grams; recheck in 15 minutes
+C. 50 grams; recheck in 5 minutes
+D. Nothing; recheck after transport only
+Answer: B
+Point: The rule of 15: 15 grams of fast-acting carbohydrate (glucose tablets, gel, or juice), recheck in 15 minutes, repeat if still under 70.
+
+Q18. A patient's fasting glucose is 186 mg/dL, and a random reading later is 264 mg/dL with thirst and frequent urination. How do these numbers read?
+A. Both are normal
+B. Both are low
+C. Both are high: this is hyperglycemia, the opposite problem from hypoglycemia
+D. The first is low and the second is normal
+Answer: C
+Point: Fasting over about 125 and random readings over 200 with symptoms are diabetes-range highs. Hyperglycemia builds over days; hypoglycemia strikes in minutes.
+
+Q19. A teenager with type 1 diabetes has a glucose over 400 mg/dL. He is breathing deep and fast, his breath smells fruity, his belly hurts, and he is badly dehydrated. What is this picture?
+A. Mild hypoglycemia
+B. Diabetic ketoacidosis: severe hyperglycemia where the body burns fat and builds up acid
+C. A simple stomach virus
+D. An allergic reaction
+Answer: B
+Point: Without insulin the body burns fat and produces ketones, which are acids. Deep fast breathing (Kussmaul) is the body blowing off acid. This is the far end of the high-glucose scale and a true emergency.
