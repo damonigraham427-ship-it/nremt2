@@ -22,15 +22,29 @@ body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padd
 .point{margin:.75rem 0 0;}
 .question.judged-correct{border-color:#198754;}
 .question.judged-wrong{border-color:#dc3545;}
+.comment-box{margin-top:12px;border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#f9fafb;}
+.comment-box .comment-label{font-weight:700;display:block;margin-bottom:6px;}
+.comment-bullets{list-style:disc;margin:0 0 8px;padding-left:22px;}
+.comment-bullets li{margin:4px 0;}
+.bullet-remove{margin-left:8px;padding:0 6px;cursor:pointer;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff;color:#842029;line-height:1.4;}
+.comment-row{display:flex;gap:8px;}
+.comment-input{flex:1;min-width:0;padding:8px;border:1px solid #bbb;border-radius:6px;font:inherit;box-sizing:border-box;}
+.comment-add-btn{padding:8px 14px;cursor:pointer;font:inherit;border:1px solid #222;border-radius:6px;background:#222;color:#fff;}
+.comment-submit-btn{padding:8px 14px;cursor:pointer;font:inherit;border:1px solid #222;border-radius:6px;background:#fff;color:#222;}
+.comment-status{margin-top:8px;font-weight:700;min-height:1.2em;}
 </style>
 </head>
 <body>
 <h1>TEST ONLY - temporary local parser check</h1>
-<p>Not an exam page. Synthetic TEST stems only. Delete this file after verification.</p>
+<p>Not an exam page. Synthetic TEST stems only. Delete this file after verification. Comment boxes here use a TEST-only storage key and a STUBBED beacon (logged below, never sent), so no test bullets reach the live site, form, or cloud.</p>
 <p id="exam-answered" class="exam-answered" aria-live="polite" hidden>Answered: 0 of 0</p>
 <div id="exam"></div>
 <h2>Parsed entries (test output)</h2>
 <pre id="test-results">(not run)</pre>
+<h2>Stored TEST comments (raw localStorage, TEST key only)</h2>
+<pre id="stored-comments">(not run)</pre>
+<h2>Beacon calls (STUBBED - logged, never sent)</h2>
+<pre id="beacon-calls">(none)</pre>
 <script>
 (function () {
   'use strict';
@@ -39,6 +53,80 @@ body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padd
   var examEntries = [];
   var examQuestions = [];
   var examAnswered = 0;
+  /* TEST-ONLY adaptations of the live tier1.html exam comment code:
+     storage key is 'nremt2-comments-tier1-TEST' (never the live key),
+     the beacon is stubbed (logged, never fetched), and there is no
+     Firebase push in this test page. Everything else is copied from
+     tier1.html: same shape {"tier1-exam:<qnum>": {text, ts}}, same box. */
+  var EXAM_COMMENT_KEY = 'nremt2-comments-tier1-TEST';
+  var EXAM_COMMENT_PAGE = 'tier1-exam';
+  var beaconCalls = [];
+  function updateStoredDisplay() { var el = document.getElementById('stored-comments'); if (el) el.textContent = localStorage.getItem(EXAM_COMMENT_KEY) || '(none)'; }
+  function updateBeaconDisplay() { var el = document.getElementById('beacon-calls'); if (el) el.textContent = beaconCalls.length ? JSON.stringify(beaconCalls, null, 2) : '(none)'; }
+  function readExamComments() { try { var raw = localStorage.getItem(EXAM_COMMENT_KEY); var parsed = raw ? JSON.parse(raw) : null; if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed; } catch (e) {} return {}; }
+  function getExamCommentItems(num) { var entry = readExamComments()[EXAM_COMMENT_PAGE + ':' + num]; var text = typeof entry === 'string' ? entry : (entry && entry.text ? entry.text : ''); return text.split(/\r?\n/).map(function (line) { return line.trim(); }).filter(function (line) { return line.length > 0; }); }
+  function saveExamComment(num, text) { var all = readExamComments(); var k = EXAM_COMMENT_PAGE + ':' + num; if (text && text.trim()) all[k] = { text: text, ts: Date.now() }; else delete all[k]; try { localStorage.setItem(EXAM_COMMENT_KEY, JSON.stringify(all)); } catch (e) {} updateStoredDisplay(); }
+  function beaconExamComment(num, text, card, action) { var stemEl = card ? (card.querySelector('.stem') || card.querySelector('h3')) : null; var stem = stemEl ? stemEl.textContent.replace(/^Q\d+\.\s*/, '') : ''; beaconCalls.push({ subject: 'Tier 1', page: EXAM_COMMENT_PAGE, q: String(num), stem: stem, text: text, action: action || (text && text.trim() ? 'save' : 'delete') }); updateBeaconDisplay(); }
+  function buildExamCommentBox(num) {
+    var box = document.createElement('div');
+    box.className = 'comment-box';
+    var lab = document.createElement('label');
+    lab.className = 'comment-label';
+    lab.textContent = 'Words / items to review:';
+    var list = document.createElement('ul');
+    list.className = 'comment-bullets';
+    var row = document.createElement('div');
+    row.className = 'comment-row';
+    var input = document.createElement('input');
+    input.type = 'text';
+    input.className = 'comment-input';
+    input.placeholder = 'Type a word or item you don\'t know';
+    input.setAttribute('aria-label', 'Word or item to review for Q' + num);
+    var addBtn = document.createElement('button');
+    addBtn.type = 'button';
+    addBtn.className = 'comment-add-btn';
+    addBtn.textContent = 'Add';
+    var submitBtn = document.createElement('button');
+    submitBtn.type = 'button';
+    submitBtn.className = 'comment-submit-btn';
+    submitBtn.textContent = 'Submit';
+    var status = document.createElement('div');
+    status.className = 'comment-status';
+    status.setAttribute('aria-live', 'polite');
+    var statusTimer = null;
+    function showStatus(msg) { status.textContent = msg; if (statusTimer) clearTimeout(statusTimer); statusTimer = setTimeout(function () { status.textContent = ''; }, 4000); }
+    function renderBullets() {
+      var items = getExamCommentItems(num);
+      list.textContent = '';
+      items.forEach(function (item) {
+        var li = document.createElement('li');
+        var span = document.createElement('span');
+        span.textContent = item;
+        var rem = document.createElement('button');
+        rem.type = 'button';
+        rem.className = 'bullet-remove';
+        rem.textContent = '\u2715';
+        rem.setAttribute('aria-label', 'Remove ' + item);
+        rem.addEventListener('click', function () { var arr = getExamCommentItems(num); var i = arr.indexOf(item); if (i !== -1) arr.splice(i, 1); var joined = arr.join('\n'); saveExamComment(num, joined); beaconExamComment(num, joined, box.parentNode); renderBullets(); });
+        li.appendChild(span);
+        li.appendChild(rem);
+        list.appendChild(li);
+      });
+    }
+    function addItem() { var v = input.value.trim(); if (!v) return; var items = getExamCommentItems(num); items.push(v); var joined = items.join('\n'); saveExamComment(num, joined); beaconExamComment(num, joined, box.parentNode); input.value = ''; renderBullets(); }
+    addBtn.addEventListener('click', addItem);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') addItem(); });
+    submitBtn.addEventListener('click', function () { var items = getExamCommentItems(num); if (!items.length) { showStatus('Add a bullet first.'); return; } beaconExamComment(num, items.join('\n'), box.parentNode, 'submit'); showStatus('Submitted \u2713'); });
+    row.appendChild(input);
+    row.appendChild(addBtn);
+    row.appendChild(submitBtn);
+    box.appendChild(lab);
+    box.appendChild(list);
+    box.appendChild(row);
+    box.appendChild(status);
+    renderBullets();
+    return box;
+  }
   function parseExamQuestions(text) {
     var entries = [];
     var byKey = {};
@@ -176,6 +264,7 @@ body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padd
     point.hidden = true;
     if (q.point) { var strong = document.createElement('strong'); strong.textContent = 'Point: '; point.appendChild(strong); point.appendChild(document.createTextNode(q.point)); }
     section.appendChild(point);
+    section.appendChild(buildExamCommentBox(q.num));
     return section;
   }
   function renderExam(entries) {
@@ -238,6 +327,8 @@ body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padd
   entries.forEach(function (e) { total += e.questions.length; });
   document.getElementById('test-results').textContent = 'entries=' + entries.length + ' total=' + total + '\n' + JSON.stringify(entries.map(function (e) { return { label: e.label, nums: e.questions.map(function (q) { return q.num; }), stems: e.questions.map(function (q) { return q.stem; }), points: e.questions.map(function (q) { return q.point; }) }; }), null, 2);
   renderExam(entries);
+  updateStoredDisplay();
+  updateBeaconDisplay();
 })();
 </script>
 </body>
