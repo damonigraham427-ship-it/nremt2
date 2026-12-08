@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TEST ONLY - Tier 1 exam parser check</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padding:0 1em;color:#222;line-height:1.5;}
+.emt-tab{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:0.9rem 0;}
+.emt-tab>summary{cursor:pointer;font-weight:700;list-style:none;}
+.emt-tab>summary::-webkit-details-marker{display:none;}
+.emt-tab>summary .plus{display:inline-block;width:1.25rem;font-weight:700;}
+.question{border:1px solid #ddd;border-radius:8px;padding:1em;margin:1em 0;background:#fff;}
+.choices{list-style:none;padding:0;margin:0;}
+.choices li{margin:.5rem 0;}
+.choice{display:block;width:100%;text-align:left;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:.55rem .75rem;font:inherit;cursor:pointer;color:#222;}
+.choice.correct{background:#d1e7dd;border-color:#198754;}
+.choice.wrong{background:#f8d7da;border-color:#dc3545;}
+.choice.missed{background:#d1e7dd;border:2px dashed #198754;}
+.feedback{font-weight:700;margin:.5rem 0 0;}
+.feedback.correct{color:#198754;}
+.feedback.wrong{color:#dc3545;}
+.point{margin:.75rem 0 0;}
+.question.judged-correct{border-color:#198754;}
+.question.judged-wrong{border-color:#dc3545;}
+</style>
+</head>
+<body>
+<h1>TEST ONLY - temporary local parser check</h1>
+<p>Not an exam page. Synthetic TEST stems only. Delete this file after verification.</p>
+<p id="exam-answered" class="exam-answered" aria-live="polite" hidden>Answered: 0 of 0</p>
+<div id="exam"></div>
+<h2>Parsed entries (test output)</h2>
+<pre id="test-results">(not run)</pre>
+<script>
+(function () {
+  'use strict';
+  var examContainer = document.getElementById('exam');
+  var examAnsweredEl = document.getElementById('exam-answered');
+  var examEntries = [];
+  var examQuestions = [];
+  var examAnswered = 0;
+  function parseExamQuestions(text) {
+    var entries = [];
+    var byKey = {};
+    var currentEntry = null;
+    var current = null;
+    var inPoint = false;
+    function entryFor(label) {
+      var key = String(label).trim().toLowerCase();
+      if (byKey.hasOwnProperty(key)) return byKey[key];
+      var entry = { label: String(label).trim(), key: key, questions: [] };
+      byKey[key] = entry;
+      entries.push(entry);
+      return entry;
+    }
+    (text || '').split(/\r?\n/).forEach(function (rawLine) {
+      var line = rawLine.trim();
+      var em = line.match(/^##\s+Entry:\s*(.+?)\s*$/);
+      if (em) {
+        if (!em[1].trim()) return;
+        currentEntry = entryFor(em[1]);
+        current = null;
+        inPoint = false;
+        return;
+      }
+      if (line.indexOf('<!--') === 0 || line === '-->') return;
+      if (line.charAt(0) === '#') return;
+      var qm = line.match(/^Q(\d+)\.\s*(.*)$/);
+      if (qm) {
+        if (!currentEntry) currentEntry = entryFor('General');
+        current = { num: parseInt(qm[1], 10), numLabel: qm[1], stem: qm[2], options: [], answer: [], point: '' };
+        currentEntry.questions.push(current);
+        inPoint = false;
+        return;
+      }
+      if (!current) return;
+      var om = line.match(/^([A-E])\.\s*(.*)$/);
+      if (om) { current.options.push({ letter: om[1], text: om[2] }); inPoint = false; return; }
+      if (/^Answer:/i.test(line)) {
+        var letters = line.replace(/^Answer:/i, '').toUpperCase().replace(/[^A-E]/g, '').split('');
+        current.answer = letters.filter(function (l, i, arr) { return arr.indexOf(l) === i; });
+        inPoint = false;
+        return;
+      }
+      if (/^Point:/i.test(line)) { current.point = line.replace(/^Point:/i, '').trim(); inPoint = true; return; }
+      if (inPoint && line) { current.point += ' ' + line; return; }
+      if (line && !inPoint) { current.stem += ' ' + line; }
+    });
+    entries.forEach(function (entry) {
+      entry.questions = entry.questions.filter(function (q) { return q.options.length >= 2 && q.answer.length > 0; });
+    });
+    return entries.filter(function (entry) { return entry.questions.length > 0; });
+  }
+  function updateExamAnswered() { examAnsweredEl.textContent = 'Answered: ' + examAnswered + ' of ' + examQuestions.length; }
+  function sortExam(section) {
+    var scope = examContainer;
+    if (section && section.closest) { var list = section.closest('.exam-entry-questions'); if (list) scope = list; }
+    var sections = Array.prototype.slice.call(scope.querySelectorAll('.question'));
+    sections.sort(function (a, b) {
+      var aDone = a.classList.contains('judged') ? 1 : 0;
+      var bDone = b.classList.contains('judged') ? 1 : 0;
+      if (aDone !== bDone) return aDone - bDone;
+      return Number(a.getAttribute('data-num')) - Number(b.getAttribute('data-num'));
+    });
+    sections.forEach(function (s) { scope.appendChild(s); });
+  }
+  function judgeExam(section, q, picked) {
+    var correct = q.answer.slice().sort().join('');
+    var got = picked.slice().sort().join('');
+    var isCorrect = correct === got;
+    section.classList.add('judged');
+    section.classList.add(isCorrect ? 'judged-correct' : 'judged-wrong');
+    section.querySelectorAll('.choice').forEach(function (btn) {
+      var letter = btn.getAttribute('data-letter');
+      btn.disabled = true;
+      if (q.answer.indexOf(letter) !== -1) { btn.classList.add(picked.indexOf(letter) !== -1 ? 'correct' : 'missed'); }
+      else if (picked.indexOf(letter) !== -1) { btn.classList.add('wrong'); }
+    });
+    var feedback = section.querySelector('.feedback');
+    if (feedback) { feedback.textContent = isCorrect ? 'Correct!' : 'Not quite - the correct answer is ' + q.answer.join(', ') + '.'; feedback.classList.add(isCorrect ? 'correct' : 'wrong'); feedback.hidden = false; }
+    var point = section.querySelector('.point');
+    if (point) point.hidden = false;
+    var check = section.querySelector('.check-btn');
+    if (check) check.disabled = true;
+    examAnswered++;
+    updateExamAnswered();
+    sortExam(section);
+  }
+  function buildExamQuestion(q) {
+    var section = document.createElement('section');
+    section.className = 'question';
+    section.setAttribute('data-num', String(q.num));
+    var h3 = document.createElement('h3');
+    h3.textContent = 'Q' + q.numLabel + '. ' + q.stem;
+    section.appendChild(h3);
+    var ul = document.createElement('ul');
+    ul.className = 'choices';
+    var multi = q.answer.length > 1;
+    q.options.forEach(function (opt) {
+      var li = document.createElement('li');
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'choice';
+      btn.setAttribute('data-letter', opt.letter);
+      btn.textContent = opt.letter + '. ' + opt.text;
+      btn.addEventListener('click', function () {
+        if (multi) {
+          if (btn.classList.contains('selected')) btn.classList.remove('selected'); else btn.classList.add('selected');
+          var check = section.querySelector('.check-btn');
+          if (check) check.disabled = section.querySelectorAll('.choice.selected').length === 0;
+        } else { judgeExam(section, q, [opt.letter]); }
+      });
+      li.appendChild(btn);
+      ul.appendChild(li);
+    });
+    section.appendChild(ul);
+    if (multi) {
+      var check = document.createElement('button');
+      check.type = 'button';
+      check.className = 'check-btn';
+      check.textContent = 'Check answer';
+      check.disabled = true;
+      check.addEventListener('click', function () {
+        var picked = [];
+        section.querySelectorAll('.choice.selected').forEach(function (b) { picked.push(b.getAttribute('data-letter')); });
+        judgeExam(section, q, picked);
+      });
+      section.appendChild(check);
+    }
+    var feedback = document.createElement('p');
+    feedback.className = 'feedback';
+    feedback.hidden = true;
+    section.appendChild(feedback);
+    var point = document.createElement('p');
+    point.className = 'point';
+    point.hidden = true;
+    if (q.point) { var strong = document.createElement('strong'); strong.textContent = 'Point: '; point.appendChild(strong); point.appendChild(document.createTextNode(q.point)); }
+    section.appendChild(point);
+    return section;
+  }
+  function renderExam(entries) {
+    examEntries = entries || [];
+    examQuestions = [];
+    examEntries.forEach(function (entry) { entry.questions.forEach(function (q) { examQuestions.push(q); }); });
+    examAnswered = 0;
+    examContainer.textContent = '';
+    if (!examQuestions.length) {
+      examAnsweredEl.hidden = true;
+      var empty = document.createElement('p');
+      empty.className = 'exam-empty';
+      empty.textContent = 'No questions yet - questions appear here as they are designed from Tier 1 words and phrases.';
+      examContainer.appendChild(empty);
+      return;
+    }
+    examAnsweredEl.hidden = false;
+    updateExamAnswered();
+    examEntries.forEach(function (entry) {
+      var details = document.createElement('details');
+      details.className = 'emt-tab';
+      var summary = document.createElement('summary');
+      var plus = document.createElement('span');
+      plus.className = 'plus';
+      plus.textContent = '+';
+      summary.appendChild(plus);
+      summary.appendChild(document.createTextNode(' ' + entry.label));
+      details.appendChild(summary);
+      var list = document.createElement('div');
+      list.className = 'exam-entry-questions';
+      entry.questions.forEach(function (q) { list.appendChild(buildExamQuestion(q)); });
+      details.appendChild(list);
+      examContainer.appendChild(details);
+    });
+  }
+  var TEST = [
+    '# NREMT #2 - Tier 1 exam - Recreated Questions',
+    '<!-- Entries: add "## Entry: <word or phrase>" before each entry\'s questions. -->',
+    'Q1. TEST stem before any entry?',
+    'A. Alpha', 'B. Beta', 'C. Gamma', 'D. Delta',
+    'Answer: B', 'Point: TEST General point.',
+    '## Entry: Tachypnea',
+    'Q2. TEST stem tachy one?',
+    'A. One', 'B. Two', 'C. Three', 'D. Four',
+    'Answer: A', 'Point: TEST tachy point one.',
+    'Q3. TEST stem tachy two?',
+    'A. One', 'B. Two', 'C. Three', 'D. Four',
+    'Answer: C', 'Point: TEST tachy point two.',
+    '## Entry:  tachypnea',
+    'Q4. TEST stem tachy duplicate entry?',
+    'A. One', 'B. Two', 'C. Three', 'D. Four',
+    'Answer: D', 'Point: TEST duplicate merge point.',
+    '## Entry: Bradypnea',
+    'Q5. TEST stem brady?',
+    'A. One', 'B. Two', 'C. Three', 'D. Four',
+    'Answer: B', 'Point: TEST brady point.'
+  ].join('\n');
+  var entries = parseExamQuestions(TEST);
+  var total = 0;
+  entries.forEach(function (e) { total += e.questions.length; });
+  document.getElementById('test-results').textContent = 'entries=' + entries.length + ' total=' + total + '\n' + JSON.stringify(entries.map(function (e) { return { label: e.label, nums: e.questions.map(function (q) { return q.num; }), stems: e.questions.map(function (q) { return q.stem; }), points: e.questions.map(function (q) { return q.point; }) }; }), null, 2);
+  renderExam(entries);
+})();
+</script>
+</body>
+</html>
