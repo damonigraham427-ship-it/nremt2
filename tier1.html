@@ -359,24 +359,61 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
   /* ---- Tier 1 exam: same test format as the subject mainline pages.
      Questions are loaded at view time from tier1-questions.md (same
      Q-format as the subject questions files: Qn. stem, A-D options,
-     Answer:, Point:). Answering is click-to-judge in place; the teaching
-     Point appears after answering; answered questions move to the bottom.
+     Answer:, Point:). The exam is organized by entry: a line
+     "## Entry: <word or phrase>" starts a new entry, and the questions
+     after it belong to that entry until the next entry header. Questions
+     keep continuous numbering across the whole file (Q1, Q2, Q3 ... in
+     file order). Duplicate entries merge: two "## Entry:" headers whose
+     word or phrase matches after trimming and case-insensitive
+     comparison appear under ONE subsection, using the first occurrence's
+     label, with their questions in file order. Questions before any
+     "## Entry:" header go under a subsection labeled "General".
+     HTML comments (for example the instruction line in
+     tier1-questions.md) and other markdown headings are ignored and
+     never become a stem or a Point. Answering is click-to-judge in
+     place; the teaching Point appears after answering; answered
+     questions move to the bottom of their own entry subsection. The
+     "Answered: X of N" count in the exam header covers all entries.
      Exam answers are kept in memory only for this visit (in-page). ---- */
   var examContainer = document.getElementById('exam');
   var examAnsweredEl = document.getElementById('exam-answered');
+  var examEntries = [];
   var examQuestions = [];
   var examAnswered = 0;
 
   function parseExamQuestions(text) {
-    var questions = [];
+    var entries = [];
+    var byKey = {};
+    var currentEntry = null;
     var current = null;
     var inPoint = false;
+    function entryFor(label) {
+      var key = String(label).trim().toLowerCase();
+      if (byKey.hasOwnProperty(key)) return byKey[key];
+      var entry = { label: String(label).trim(), key: key, questions: [] };
+      byKey[key] = entry;
+      entries.push(entry);
+      return entry;
+    }
     (text || '').split(/\r?\n/).forEach(function (rawLine) {
       var line = rawLine.trim();
+      var em = line.match(/^##\s+Entry:\s*(.+?)\s*$/);
+      if (em) {
+        if (!em[1].trim()) return;
+        currentEntry = entryFor(em[1]);
+        current = null;
+        inPoint = false;
+        return;
+      }
+      /* HTML comments are instructions, not content: the instruction
+         line in tier1-questions.md is ignored wherever it appears. */
+      if (line.indexOf('<!--') === 0 || line === '-->') return;
+      if (line.charAt(0) === '#') return;
       var qm = line.match(/^Q(\d+)\.\s*(.*)$/);
       if (qm) {
+        if (!currentEntry) currentEntry = entryFor('General');
         current = { num: parseInt(qm[1], 10), numLabel: qm[1], stem: qm[2], options: [], answer: [], point: '' };
-        questions.push(current);
+        currentEntry.questions.push(current);
         inPoint = false;
         return;
       }
@@ -406,22 +443,30 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
         current.stem += ' ' + line;
       }
     });
-    return questions.filter(function (q) {
-      return q.options.length >= 2 && q.answer.length > 0;
+    entries.forEach(function (entry) {
+      entry.questions = entry.questions.filter(function (q) {
+        return q.options.length >= 2 && q.answer.length > 0;
+      });
     });
+    return entries.filter(function (entry) { return entry.questions.length > 0; });
   }
   function updateExamAnswered() {
     examAnsweredEl.textContent = 'Answered: ' + examAnswered + ' of ' + examQuestions.length;
   }
-  function sortExam() {
-    var sections = Array.prototype.slice.call(examContainer.querySelectorAll('.question'));
+  function sortExam(section) {
+    var scope = examContainer;
+    if (section && section.closest) {
+      var list = section.closest('.exam-entry-questions');
+      if (list) scope = list;
+    }
+    var sections = Array.prototype.slice.call(scope.querySelectorAll('.question'));
     sections.sort(function (a, b) {
       var aDone = a.classList.contains('judged') ? 1 : 0;
       var bDone = b.classList.contains('judged') ? 1 : 0;
       if (aDone !== bDone) return aDone - bDone;
       return Number(a.getAttribute('data-num')) - Number(b.getAttribute('data-num'));
     });
-    sections.forEach(function (s) { examContainer.appendChild(s); });
+    sections.forEach(function (s) { scope.appendChild(s); });
   }
   function judgeExam(section, q, picked) {
     var correct = q.answer.slice().sort().join('');
@@ -450,7 +495,7 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
     if (check) check.disabled = true;
     examAnswered++;
     updateExamAnswered();
-    sortExam();
+    sortExam(section);
   }
   function buildExamQuestion(q) {
     var section = document.createElement('section');
@@ -514,11 +559,15 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
     section.appendChild(point);
     return section;
   }
-  function renderExam(questions) {
-    examQuestions = questions;
+  function renderExam(entries) {
+    examEntries = entries || [];
+    examQuestions = [];
+    examEntries.forEach(function (entry) {
+      entry.questions.forEach(function (q) { examQuestions.push(q); });
+    });
     examAnswered = 0;
     examContainer.textContent = '';
-    if (!questions.length) {
+    if (!examQuestions.length) {
       examAnsweredEl.hidden = true;
       var empty = document.createElement('p');
       empty.className = 'exam-empty';
@@ -528,8 +577,23 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
     }
     examAnsweredEl.hidden = false;
     updateExamAnswered();
-    questions.forEach(function (q) {
-      examContainer.appendChild(buildExamQuestion(q));
+    examEntries.forEach(function (entry) {
+      var details = document.createElement('details');
+      details.className = 'emt-tab';
+      var summary = document.createElement('summary');
+      var plus = document.createElement('span');
+      plus.className = 'plus';
+      plus.textContent = '+';
+      summary.appendChild(plus);
+      summary.appendChild(document.createTextNode(' ' + entry.label));
+      details.appendChild(summary);
+      var list = document.createElement('div');
+      list.className = 'exam-entry-questions';
+      entry.questions.forEach(function (q) {
+        list.appendChild(buildExamQuestion(q));
+      });
+      details.appendChild(list);
+      examContainer.appendChild(details);
     });
   }
   function loadExam() {
