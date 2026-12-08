@@ -5,47 +5,84 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pocket Prep</title>
 <style>
-  body{margin:0;background:#0b1622;color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-  .wrap{max-width:760px;margin:0 auto;padding:28px 16px 48px}
-  header{margin-bottom:18px}
-  h1{font-size:28px;margin:0 0 6px}
-  .sub{color:#9fb3c8;font-size:15px;line-height:1.5}
-  .back{display:inline-block;margin:0 0 16px;color:#e8b64c;text-decoration:none;font-weight:600}
-  .back:hover{text-decoration:underline}
-  .sync-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#12233a;border:1px solid #1e3a5f;border-radius:10px;padding:10px 14px;margin-bottom:16px;font-size:14px}
-  .sync-bar button{background:#e8b64c;color:#0b1622;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
-  .card{background:#12233a;border:1px solid #1e3a5f;border-radius:12px;padding:20px}
-  .card h2{margin:0 0 4px;font-size:19px;color:#e8b64c}
-  .note{color:#9fb3c8;font-size:13.5px;line-height:1.55;margin:0 0 14px}
-  #tier1-status{color:#9fb3c8;font-size:13.5px;margin:0 0 14px}
-  section.subject{border-top:1px solid #1e3a5f;padding:16px 0 6px}
-  section.subject:first-of-type{border-top:0;padding-top:4px}
-  section.subject h2{font-size:19px}
-  section.subject h3{font-size:15px;color:#9fb3c8;margin:16px 0 2px}
-  .count{color:#9fb3c8;font-size:13px;font-weight:400}
-  .empty{color:#9fb3c8;font-style:italic;margin:6px 0 10px}
-  .q{margin:12px 0}
-  .qhead{font-weight:700;font-size:15px}
-  .qhead .page{color:#9fb3c8;font-weight:400;font-size:13px}
-  .q ul{margin:6px 0 0;padding-left:22px}
-  .q li{margin:3px 0;line-height:1.5}
+body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padding:0 1em;color:#222;line-height:1.5;}
+a{color:#0969da;}
+ul{list-style:none;padding:0;}
+li{margin:0.6em 0;}
+/* Drop-down tabs, matching the master portal's Page 1 news feed. */
+.emt-tab{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:0.9rem 0;}
+.emt-tab>summary{cursor:pointer;font-weight:700;list-style:none;}
+.emt-tab>summary::-webkit-details-marker{display:none;}
+.emt-tab>summary .plus{display:inline-block;width:1.25rem;font-weight:700;}
+.emt-tab ul{margin:0.5rem 0 0.25rem;}
+.emt-tab li{margin:0.25rem 0;}
+/* Page selector, matching the master portal's pamphlet tabs. */
+.pamphlet-nav{display:flex;gap:0.5rem;justify-content:center;margin:1rem 0 0.5rem;}
+.pamphlet-tab{appearance:none;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font:inherit;cursor:pointer;text-decoration:none;color:#222;}
+.pamphlet-tab[aria-current="page"]{background:#fff;border-color:#1d4ed8;color:#1d4ed8;font-weight:700;}
+.pamphlet-tab:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px;}
+/* Tier 1. */
+.sync-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:0.75rem 1.1rem;margin:0.9rem 0;font-size:0.9rem;}
+.sync-bar button{appearance:none;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font:inherit;cursor:pointer;color:#222;}
+.note{color:#555;font-size:0.9rem;line-height:1.55;margin:0 0 0.5rem;}
+#tier1-status{color:#555;font-size:0.9rem;margin:0 0 0.5rem;}
+section.subject{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:0.9rem 0;}
+section.subject h2{margin:0 0 4px;font-size:1.15rem;}
+section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
+.count{color:#666;font-size:0.85rem;font-weight:400;}
+.empty{color:#666;font-style:italic;margin:6px 0 10px;}
+.q{margin:12px 0;}
+.qhead{font-weight:700;font-size:0.95rem;}
+.qhead .page{color:#555;font-weight:400;font-size:0.85rem;}
+.q ul{list-style:disc;padding-left:1.4rem;margin:6px 0 0;}
+.q li{margin:0.25rem 0;line-height:1.5;}
+/* Tier 1 exam, same test format as the subject mainline pages. */
+.exam-answered{font-weight:700;}
+.exam-empty{color:#555;font-style:italic;}
+.question{border:1px solid #ddd;border-radius:8px;padding:1em;margin:1em 0;background:#fff;}
+.question h3{font-size:1.05rem;margin:0 0 .5rem;}
+.choices{list-style:none;padding:0;margin:0;}
+.choices li{margin:.5rem 0;}
+.choice{display:block;width:100%;text-align:left;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:.55rem .75rem;font:inherit;cursor:pointer;color:#222;}
+.choice:hover:not(:disabled){border-color:#1d4ed8;}
+.choice:disabled{cursor:default;}
+.choice.selected{border-color:#1d4ed8;background:#e8effd;}
+.choice.correct{background:#d1e7dd;border-color:#198754;}
+.choice.wrong{background:#f8d7da;border-color:#dc3545;}
+.choice.missed{background:#d1e7dd;border:2px dashed #198754;}
+.check-btn{margin-top:.5rem;background:#1d4ed8;color:#fff;border:0;border-radius:8px;padding:.5rem .9rem;font:inherit;cursor:pointer;}
+.check-btn:disabled{opacity:.6;cursor:default;}
+.feedback{font-weight:700;margin:.5rem 0 0;}
+.feedback.correct{color:#198754;}
+.feedback.wrong{color:#dc3545;}
+.point{margin:.75rem 0 0;}
+.question.judged-correct{border-color:#198754;}
+.question.judged-wrong{border-color:#dc3545;}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>Pocket Prep</h1>
-    <p class="sub">Tier 1 &mdash; All bullets. Every &ldquo;Words / items to review&rdquo; bullet from every Pocket Prep section, collected in one place.</p>
-  </header>
-  <a class="back" href="page3.html">&larr; Page 3</a>
-  <div class="sync-bar"><span id="sync-status">Sync: off &mdash; showing bullets saved on this device only</span><button id="sync-btn" type="button">Sign in to sync</button></div>
-  <main class="card">
-    <h2>Tier 1 &mdash; All bullets</h2>
-    <p class="note">Read-only collection: bullets stay in their original comment boxes too. Tier 1 never edits, moves, or deletes anything. Bullets entered on another device appear here once you are signed in.</p>
-    <p id="tier1-status">Loading bullets saved on this device&hellip;</p>
-    <div id="tier1"></div>
-  </main>
-</div>
+<p><a href="page3.html">&larr; Page 3</a></p>
+<h1>Pocket Prep</h1>
+<nav class="pamphlet-nav" aria-label="Pages">
+<a class="pamphlet-tab" href="index.html">Page 1</a>
+<a class="pamphlet-tab" href="page2.html">Page 2</a>
+<a class="pamphlet-tab" href="page3.html">Page 3</a>
+<a class="pamphlet-tab" href="page4.html">Page 4</a>
+</nav>
+<div class="sync-bar"><span id="sync-status">Sync: off &mdash; showing bullets saved on this device only</span><button id="sync-btn" type="button">Sign in to sync</button></div>
+<details class="emt-tab" open>
+<summary><span class="plus">+</span> Tier 1</summary>
+<h2>Tier 1 &mdash; All bullets</h2>
+<p class="note">Every &ldquo;Words / items to review&rdquo; bullet from every Pocket Prep section, collected in one place. Read-only: bullets stay in their original comment boxes too. Tier 1 never edits, moves, or deletes anything. Bullets entered on another device appear here once you are signed in.</p>
+<p id="tier1-status">Loading bullets saved on this device&hellip;</p>
+<div id="tier1"></div>
+</details>
+<details class="emt-tab">
+<summary><span class="plus">+</span> Tier 1 exam</summary>
+<p class="note">Questions designed from Tier 1 words and phrases &mdash; 3&ndash;4 per word or phrase. Answer in place; the teaching Point appears after you answer. Answered questions move to the bottom.</p>
+<p id="exam-answered" class="exam-answered" aria-live="polite" hidden>Answered: 0 of 0</p>
+<div id="exam"></div>
+</details>
 <script>
 (function () {
   'use strict';
@@ -320,8 +357,196 @@
     });
   });
 
+  /* ---- Tier 1 exam: same test format as the subject mainline pages.
+     Questions are loaded at view time from tier1-questions.md (same
+     Q-format as the subject questions files: Qn. stem, A-D options,
+     Answer:, Point:). Answering is click-to-judge in place; the teaching
+     Point appears after answering; answered questions move to the bottom.
+     Exam answers are kept in memory only for this visit (in-page). ---- */
+  var examContainer = document.getElementById('exam');
+  var examAnsweredEl = document.getElementById('exam-answered');
+  var examQuestions = [];
+  var examAnswered = 0;
+
+  function parseExamQuestions(text) {
+    var questions = [];
+    var current = null;
+    var inPoint = false;
+    (text || '').split(/\r?\n/).forEach(function (rawLine) {
+      var line = rawLine.trim();
+      var qm = line.match(/^Q(\d+)\.\s*(.*)$/);
+      if (qm) {
+        current = { num: parseInt(qm[1], 10), numLabel: qm[1], stem: qm[2], options: [], answer: [], point: '' };
+        questions.push(current);
+        inPoint = false;
+        return;
+      }
+      if (!current) return;
+      var om = line.match(/^([A-E])\.\s*(.*)$/);
+      if (om) {
+        current.options.push({ letter: om[1], text: om[2] });
+        inPoint = false;
+        return;
+      }
+      if (/^Answer:/i.test(line)) {
+        var letters = line.replace(/^Answer:/i, '').toUpperCase().replace(/[^A-E]/g, '').split('');
+        current.answer = letters.filter(function (l, i, arr) { return arr.indexOf(l) === i; });
+        inPoint = false;
+        return;
+      }
+      if (/^Point:/i.test(line)) {
+        current.point = line.replace(/^Point:/i, '').trim();
+        inPoint = true;
+        return;
+      }
+      if (inPoint && line) {
+        current.point += ' ' + line;
+        return;
+      }
+      if (line && !inPoint) {
+        current.stem += ' ' + line;
+      }
+    });
+    return questions.filter(function (q) {
+      return q.options.length >= 2 && q.answer.length > 0;
+    });
+  }
+  function updateExamAnswered() {
+    examAnsweredEl.textContent = 'Answered: ' + examAnswered + ' of ' + examQuestions.length;
+  }
+  function sortExam() {
+    var sections = Array.prototype.slice.call(examContainer.querySelectorAll('.question'));
+    sections.sort(function (a, b) {
+      var aDone = a.classList.contains('judged') ? 1 : 0;
+      var bDone = b.classList.contains('judged') ? 1 : 0;
+      if (aDone !== bDone) return aDone - bDone;
+      return Number(a.getAttribute('data-num')) - Number(b.getAttribute('data-num'));
+    });
+    sections.forEach(function (s) { examContainer.appendChild(s); });
+  }
+  function judgeExam(section, q, picked) {
+    var correct = q.answer.slice().sort().join('');
+    var got = picked.slice().sort().join('');
+    var isCorrect = correct === got;
+    section.classList.add('judged');
+    section.classList.add(isCorrect ? 'judged-correct' : 'judged-wrong');
+    section.querySelectorAll('.choice').forEach(function (btn) {
+      var letter = btn.getAttribute('data-letter');
+      btn.disabled = true;
+      if (q.answer.indexOf(letter) !== -1) {
+        btn.classList.add(picked.indexOf(letter) !== -1 ? 'correct' : 'missed');
+      } else if (picked.indexOf(letter) !== -1) {
+        btn.classList.add('wrong');
+      }
+    });
+    var feedback = section.querySelector('.feedback');
+    if (feedback) {
+      feedback.textContent = isCorrect ? 'Correct!' : 'Not quite \u2014 the correct answer is ' + q.answer.join(', ') + '.';
+      feedback.classList.add(isCorrect ? 'correct' : 'wrong');
+      feedback.hidden = false;
+    }
+    var point = section.querySelector('.point');
+    if (point) point.hidden = false;
+    var check = section.querySelector('.check-btn');
+    if (check) check.disabled = true;
+    examAnswered++;
+    updateExamAnswered();
+    sortExam();
+  }
+  function buildExamQuestion(q) {
+    var section = document.createElement('section');
+    section.className = 'question';
+    section.setAttribute('data-num', String(q.num));
+    var h3 = document.createElement('h3');
+    h3.textContent = 'Q' + q.numLabel + '. ' + q.stem;
+    section.appendChild(h3);
+    var ul = document.createElement('ul');
+    ul.className = 'choices';
+    var multi = q.answer.length > 1;
+    q.options.forEach(function (opt) {
+      var li = document.createElement('li');
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'choice';
+      btn.setAttribute('data-letter', opt.letter);
+      btn.textContent = opt.letter + '. ' + opt.text;
+      btn.addEventListener('click', function () {
+        if (multi) {
+          if (btn.classList.contains('selected')) btn.classList.remove('selected');
+          else btn.classList.add('selected');
+          var check = section.querySelector('.check-btn');
+          if (check) check.disabled = section.querySelectorAll('.choice.selected').length === 0;
+        } else {
+          judgeExam(section, q, [opt.letter]);
+        }
+      });
+      li.appendChild(btn);
+      ul.appendChild(li);
+    });
+    section.appendChild(ul);
+    if (multi) {
+      var check = document.createElement('button');
+      check.type = 'button';
+      check.className = 'check-btn';
+      check.textContent = 'Check answer';
+      check.disabled = true;
+      check.addEventListener('click', function () {
+        var picked = [];
+        section.querySelectorAll('.choice.selected').forEach(function (b) {
+          picked.push(b.getAttribute('data-letter'));
+        });
+        judgeExam(section, q, picked);
+      });
+      section.appendChild(check);
+    }
+    var feedback = document.createElement('p');
+    feedback.className = 'feedback';
+    feedback.hidden = true;
+    section.appendChild(feedback);
+    var point = document.createElement('p');
+    point.className = 'point';
+    point.hidden = true;
+    if (q.point) {
+      var strong = document.createElement('strong');
+      strong.textContent = 'Point: ';
+      point.appendChild(strong);
+      point.appendChild(document.createTextNode(q.point));
+    }
+    section.appendChild(point);
+    return section;
+  }
+  function renderExam(questions) {
+    examQuestions = questions;
+    examAnswered = 0;
+    examContainer.textContent = '';
+    if (!questions.length) {
+      examAnsweredEl.hidden = true;
+      var empty = document.createElement('p');
+      empty.className = 'exam-empty';
+      empty.textContent = 'No questions yet \u2014 questions appear here as they are designed from Tier 1 words and phrases.';
+      examContainer.appendChild(empty);
+      return;
+    }
+    examAnsweredEl.hidden = false;
+    updateExamAnswered();
+    questions.forEach(function (q) {
+      examContainer.appendChild(buildExamQuestion(q));
+    });
+  }
+  function loadExam() {
+    fetch('tier1-questions.md', { cache: 'no-store' }).then(function (resp) {
+      if (!resp.ok) return '';
+      return resp.text();
+    }).then(function (text) {
+      renderExam(parseExamQuestions(text));
+    }).catch(function () {
+      renderExam([]);
+    });
+  }
+
   render();
   loadFirebaseScripts(initFirebase);
+  loadExam();
 })();
 </script>
 </body>
