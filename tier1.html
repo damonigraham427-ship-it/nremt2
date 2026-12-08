@@ -852,6 +852,13 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
   render();
   loadFirebaseScripts(initFirebase);
   loadCovered(); loadExam();
+  if (location.hash === '#exam') {
+    var examTab = document.getElementById('exam');
+    if (examTab && examTab.closest('details')) {
+      examTab.closest('details').open = true;
+      examTab.scrollIntoView();
+    }
+  }
 })();
 </script>
 </body>
