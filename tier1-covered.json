@@ -336,6 +336,10 @@
    "page": "missed",
    "q": 9,
    "text": "What is a febrile patient? Make a question about it."
-  }
+  },
+  {"slug": "scene-size-up-base", "page": "index", "q": 1, "text": "hypoglycemia\nA. New-onset type 1 diabetes\nC. A urinary tract infection"},
+  {"slug": "scene-size-up-base", "page": "index", "q": 2, "text": "Glucose depletes out the brain causing confusion in this scenario. Define this and create a question with the answer.\nA. Hypoglycemia;\nB. Hyperglycemia;"},
+  {"slug": "scene-size-up-base", "page": "index", "q": 4, "text": "A. Febrile\nB. Afebrile\nD. Bradypneic"},
+  {"slug": "scene-size-up-base", "page": "index", "q": 5, "text": "A. Tachypnea\nB. Bradypnea\nC. Apnea\nD. Eupnea\nbreathing 28 times a minute"}
  ]
 }
