@@ -197,8 +197,7 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
   function pageOrder(page) {
     return PAGE_ORDER.hasOwnProperty(page) ? PAGE_ORDER[page] : 9;
   }
-  function collectGroup(group, cloudState) {
-    var merged = listFrom(readLocalComments(group.localKey));
+    /* Tier 1 reset list: entries already turned into questions are hidden (display-only). */ var coveredSet = {}, coveredLoaded = false; function coveredKey(slug, page, q, text){ return slug + String.fromCharCode(0) + page + String.fromCharCode(0) + String(q) + String.fromCharCode(0) + text; } function isCovered(slug, item){ return coveredLoaded && !!coveredSet[coveredKey(slug, item.page, item.qnumLabel, item.lines.join(String.fromCharCode(10)))]; } function loadCovered(){ fetch("tier1-covered.json", {cache:"no-store"}).then(function(r){ if(!r.ok) throw new Error("covered list unavailable"); return r.json(); }).then(function(data){ var list = (data && data.covered) || []; list.forEach(function(e){ if(e) coveredSet[coveredKey(e.slug, e.page, e.q, e.text || "")] = true; }); coveredLoaded = true; render(); }).catch(function(){ coveredLoaded = true; }); } function collectGroup(group, cloudState) { var merged = listFrom(readLocalComments(group.localKey));
     if (cloudState) {
       var remote = listFrom(cloudState[group.cloudKey]);
       var plain = cloudState['nremt2:' + group.slug];
@@ -214,7 +213,7 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
       var lines = bulletLines(text);
       if (!lines.length) return;
       var qnum = parseInt(item.qnum, 10);
-      items.push({ page: item.page, qnum: isFinite(qnum) ? qnum : 0, qnumLabel: item.qnum, lines: lines });
+      if (!isCovered(group.slug, {page: item.page, qnumLabel: item.qnum, lines: lines})) items.push({ page: item.page, qnum: isFinite(qnum) ? qnum : 0, qnumLabel: item.qnum, lines: lines });
     });
     items.sort(function (a, b) {
       return (a.qnum - b.qnum) || (pageOrder(a.page) - pageOrder(b.page));
@@ -546,7 +545,7 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
 
   render();
   loadFirebaseScripts(initFirebase);
-  loadExam();
+  loadCovered(); loadExam();
 })();
 </script>
 </body>
