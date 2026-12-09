@@ -341,8 +341,8 @@
   {"slug": "scene-size-up-base", "page": "index", "q": 2, "text": "Glucose depletes out the brain causing confusion in this scenario. Define this and create a question with the answer.\nA. Hypoglycemia;\nB. Hyperglycemia;"},
   {"slug": "scene-size-up-base", "page": "index", "q": 4, "text": "A. Febrile\nB. Afebrile\nD. Bradypneic"},
   {"slug": "scene-size-up-base", "page": "index", "q": 5, "text": "A. Tachypnea\nB. Bradypnea\nC. Apnea\nD. Eupnea\nbreathing 28 times a minute"},
- "slug": "scene-size-up-base", "page": "index", "q": 3, "text": "A. Hydrogen sulfide\nB. Carbon monoxide\nD. Chlorine"},
-{"slug": "scene-size-up-base", "page": "index", "q": 6, "text": "pulse of 124\nC. Asystole\nD. A normal resting rate"},
-{"slug": "scene-size-up-base", "page": "index", "q": 7, "text": "Who loads first"}
+{"slug": "scene-size-up-base", "page": "Test page", "q": 3, "text": "A. Hydrogen sulfide\nB. Carbon monoxide\nD. Chlorine"},
+{"slug": "scene-size-up-base", "page": "Test page", "q": 6, "text": "pulse of 124\nC. Asystole\nD. A normal resting rate"},
+{"slug": "scene-size-up-base", "page": "Test page", "q": 7, "text": "Who loads first"}
 ]
 }
