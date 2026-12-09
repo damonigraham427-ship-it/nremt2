@@ -859,7 +859,126 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
       examTab.scrollIntoView();
     }
   }
+  /* Tier 1 list format (replaces the earlier render() above; the later
+     declaration wins). Within each source group, entries are already
+     sorted by source question number in collectGroup; every bullet is
+     its own numbered line "N. <bullet text> - Q<n>", with numbering
+     restarting at 1 in each group. Read-only display only. */
+  function render() {
+    container.textContent = '';
+    var totalQ = 0, totalB = 0;
+    SUBJECTS.forEach(function (subject) {
+      var section = document.createElement('section');
+      section.className = 'subject';
+      var h2 = document.createElement('h2');
+      h2.textContent = subject.name;
+      section.appendChild(h2);
+      var subjectQ = 0, subjectB = 0;
+      subject.groups.forEach(function (group) {
+        var items = collectGroup(group, cloudState);
+        if (group.label && items.length) {
+          var h3 = document.createElement('h3');
+          h3.textContent = group.label;
+          section.appendChild(h3);
+        }
+        if (items.length) {
+          var ol = document.createElement('ol');
+          ol.className = 'tier1-lines';
+          items.forEach(function (item) {
+            subjectQ++; totalQ++;
+            subjectB += item.lines.length; totalB += item.lines.length;
+            item.lines.forEach(function (line) {
+              var li = document.createElement('li');
+              li.textContent = line + ' - Q' + item.qnumLabel;
+              ol.appendChild(li);
+            });
+          });
+          section.appendChild(ol);
+        }
+      });
+      var count = document.createElement('span');
+      count.className = 'count';
+      if (subjectQ) {
+        count.textContent = ' — ' + subjectQ + (subjectQ === 1 ? ' question · ' : ' questions · ') + subjectB + (subjectB === 1 ? ' bullet' : ' bullets');
+      }
+      h2.appendChild(count);
+      if (!subjectQ) {
+        var p = document.createElement('p');
+        p.className = 'empty';
+        p.textContent = 'No bullets yet.';
+        section.appendChild(p);
+      }
+      container.appendChild(section);
+    });
+    statusLine.textContent = cloudLoaded
+      ? 'Showing ' + totalQ + (totalQ === 1 ? ' question' : ' questions') + ' with bullets (' + totalB + ' bullets) from this device and the cloud.'
+      : 'Showing bullets saved on this device. Sign in to sync bullets from other devices.';
+  }
+  /* Tier 1 exam entry tabs (replaces the earlier renderExam() above;
+     the later declaration wins). A horizontally scrolling tab bar, one
+     tab per entry, in the pamphlet-tab style; selecting a tab shows
+     only that entry's questions. Answering, judging, bullet boxes and
+     Submit are unchanged. */
+  function renderExam(entries) {
+    examEntries = entries || [];
+    examQuestions = [];
+    examEntries.forEach(function (entry) {
+      entry.questions.forEach(function (q) { examQuestions.push(q); });
+    });
+    examAnswered = 0;
+    examContainer.textContent = '';
+    if (!examQuestions.length) {
+      examAnsweredEl.hidden = true;
+      var empty = document.createElement('p');
+      empty.className = 'exam-empty';
+      empty.textContent = 'No questions yet — questions appear here as they are designed from Tier 1 words and phrases.';
+      examContainer.appendChild(empty);
+      return;
+    }
+    examAnsweredEl.hidden = false;
+    updateExamAnswered();
+    var tabBar = document.createElement('div');
+    tabBar.className = 'exam-tabs';
+    tabBar.setAttribute('role', 'tablist');
+    tabBar.setAttribute('aria-label', 'Tier 1 exam entries');
+    var panels = [];
+    examEntries.forEach(function (entry, index) {
+      var tab = document.createElement('button');
+      tab.type = 'button';
+      tab.className = 'exam-tab';
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-selected', index === 0 ? 'true' : 'false');
+      tab.textContent = entry.label;
+      var panel = document.createElement('div');
+      panel.className = 'exam-entry-questions';
+      panel.setAttribute('role', 'tabpanel');
+      panel.hidden = index !== 0;
+      entry.questions.forEach(function (q) {
+        panel.appendChild(buildExamQuestion(q));
+      });
+      tab.addEventListener('click', function () {
+        panels.forEach(function (other) { other.hidden = other !== panel; });
+        Array.prototype.forEach.call(tabBar.children, function (otherTab) {
+          otherTab.setAttribute('aria-selected', otherTab === tab ? 'true' : 'false');
+        });
+      });
+      tabBar.appendChild(tab);
+      panels.push(panel);
+    });
+    examContainer.appendChild(tabBar);
+    panels.forEach(function (panel) { examContainer.appendChild(panel); });
+  }
 })();
 </script>
+<style>
+/* Tier 1 list: one numbered line per bullet, "N. <bullet text> - Q<n>". */
+.tier1-lines{list-style:decimal;padding-left:1.6rem;margin:6px 0 0;}
+.tier1-lines li{margin:0.25rem 0;line-height:1.5;}
+/* Tier 1 exam entry tabs: horizontally scrolling tab bar, pamphlet-tab style. */
+.exam-tabs{display:flex;gap:0.5rem;overflow-x:auto;padding-bottom:0.25rem;margin:0.5rem 0;-webkit-overflow-scrolling:touch;}
+.exam-tab{appearance:none;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font:inherit;cursor:pointer;color:#222;white-space:nowrap;flex:0 0 auto;}
+.exam-tab[aria-selected='true']{background:#fff;border-color:#1d4ed8;color:#1d4ed8;font-weight:700;}
+.exam-tab:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px;}
+</style>
 </body>
 </html>
