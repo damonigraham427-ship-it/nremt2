@@ -162,3 +162,94 @@ C. A simple stomach virus
 D. An allergic reaction
 Answer: B
 Point: Without insulin the body burns fat and produces ketones, which are acids. Deep fast breathing (Kussmaul) is the body blowing off acid. This is the far end of the high-glucose scale and a true emergency.
+
+## Entry: Hydrogen sulfide
+Q20. The word "sulfide" in hydrogen sulfide tells you this gas is a compound of which element?
+A. Sulfur
+B. Chlorine
+C. Carbon
+D. Oxygen
+Answer: A
+Point: A sulfide is a sulfur compound. Hydrogen sulfide (H2S) forms when acid mixes with sulfur compounds.
+
+Q21. At a closed bathroom door you smell rotten eggs after cleaners were mixed. Which gas do you suspect?
+A. Hydrogen sulfide
+B. Carbon monoxide
+C. Oxygen
+D. Nitrogen
+Answer: A
+Point: Rotten-egg odor is the signature of hydrogen sulfide.
+
+Q22. You smell rotten eggs at the door and a patient is down inside the room. What do you do first?
+A. Stay out and request hazmat
+B. Enter wearing a surgical mask
+C. Hold your breath, run in, and drag the patient out
+D. Open the door and go in once the smell fades
+Answer: A
+Point: Hydrogen sulfide can drop a rescuer in one or two breaths. No entry; hazmat responds.
+
+Q23. Which of these gases has no smell at all?
+A. Carbon monoxide
+B. Hydrogen sulfide
+C. Chlorine
+D. Ammonia
+Answer: A
+Point: Carbon monoxide is odorless. Hydrogen sulfide smells like rotten eggs, chlorine smells like bleach, ammonia has a sharp pungent odor.
+
+## Entry: Tachycardia
+Q24. Break the word down: tachy- means fast, and -cardia refers to the heart. Tachycardia is:
+A. A fast heart rate
+B. A slow heart rate
+C. No heartbeat at all
+D. A skipped heartbeat
+Answer: A
+Point: tachy- (fast) + cardia (heart) = fast heart rate.
+
+Q25. In an adult, a resting heart rate over 100 beats a minute is called:
+A. Tachycardia
+B. Bradycardia
+C. Asystole
+D. A normal resting rate
+Answer: A
+Point: Over 100 = tachycardia. Under 60 = bradycardia. Asystole = no heartbeat.
+
+Q26. A 30-year-old who is anxious and in pain has a pulse of 124, strong and regular. Which term describes this heart rate?
+A. Tachycardia
+B. Bradycardia
+C. Asystole
+D. A normal resting rate
+Answer: A
+Point: 124 is over 100, so it is tachycardia, here driven by pain and anxiety.
+
+Q27. An adult patient's pulse is 48, strong and regular. Which term describes this heart rate?
+A. Bradycardia
+B. Tachycardia
+C. Asystole
+D. A normal resting rate
+Answer: A
+Point: Under 60 = bradycardia (brady- = slow). It is the opposite end from tachycardia.
+
+## Entry: Transport priority
+Q28. At a scene with several patients and one ambulance ready, who loads first?
+A. The patient with airway, breathing, or circulation threats who can still be saved
+B. The patient who is walking and talking
+C. The patient who is screaming the loudest
+D. Whoever is closest to the ambulance
+Answer: A
+Point: Transport priority goes to the salvageable patient with life threats. Red loads before Yellow and Green.
+
+Q29. Patient A is walking with minor cuts. Patient B is unresponsive, breathing fast, with a weak radial pulse. Patient C is screaming with an open leg fracture and a strong pulse. Who loads first?
+A. Patient B
+B. Patient A
+C. Patient C
+D. Whoever is closest to the ambulance
+Answer: A
+Point: Patient B has breathing and circulation threats and can still be saved. A is Green, C is Yellow, B is Red.
+
+Q30. In triage order, the Red (immediate) patient loads before which groups?
+A. Yellow and Green
+B. No one; first come, first loaded
+C. Only the Black group
+D. Only the Green group
+Answer: A
+Point: Load order follows triage order: Red (immediate) first, then Yellow (delayed), then Green (minor).
