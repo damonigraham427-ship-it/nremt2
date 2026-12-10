@@ -1,7 +1,7 @@
 // One-time private import. Public shell only: the JSON is chosen from a
 // local file and written to users/{uid}/privateDocs/{doc}, the signed-in
 // user's own owner-only subcollection. Nothing is in this repository.
-// After a full 62-document import is read back and checksum-verified, and
+// After a full 63-document import is read back and checksum-verified, and
 // every entry in the old users-doc privateDocs map is confirmed present in
 // the subcollection, the old map field alone is deleted. Sync fields are
 // never touched. A partial import never cleans up.
@@ -48,7 +48,7 @@ btn.addEventListener('click', function () {
         return !snaps[i].exists || snaps[i].data().sha256 !== d.sha256; });
       if (missing.length) throw new Error('Read-back mismatch: ' +
         missing.map(function (d) { return d.id; }).join(', ') + '. Old map kept.');
-      if (data.docs.length !== 62) return 'partial';
+      if (data.docs.length !== 63) return 'partial';
       return userRef.get().then(function (snap) {
         var oldMap = (snap.exists && snap.data().privateDocs) || {};
         var unsafe = Object.keys(oldMap).filter(function (id) {

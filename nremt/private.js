@@ -8,6 +8,7 @@ var params = new URLSearchParams(location.search);
 var ch = Math.min(41, Math.max(1, parseInt(params.get('ch') || '10', 10) || 10));
 var tabs = [];
 if (EXAMS.indexOf(ch) !== -1) tabs.push(['navigate-exam', ch === 24 ? 'Emergency Pharmacology Exam — Chapter 24 gate' : 'Navigate Exam']);
+if (ch === 24) tabs.push(['navigate-quiz', 'Navigate Exam']);
 tabs.push(['assessment-in-action', 'Assessment in Action — Verbatim']);
 if (ch === 10) { tabs.push(['skill-drills', 'Skill Drills']); tabs.push(['skill-evaluations', 'Skill Evaluation Sheets']); }
 var active = params.get('doc') || tabs[0][0];

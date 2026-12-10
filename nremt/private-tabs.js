@@ -9,6 +9,7 @@ var tabsEl = document.getElementById('ml-tabs'); if (!tabsEl || !(ch >= 1 && ch 
 var EXAMS = [5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24];
 var tabs = [];
 if (EXAMS.indexOf(ch) !== -1) tabs.push(['navigate-exam', (ch === 24 ? 'Emergency Pharmacology Exam — Chapter 24 gate' : 'Navigate Exam') + ' (private)']);
+if (ch === 24) tabs.push(['navigate-quiz', 'Navigate Exam (private)']);
 tabs.push(['assessment-in-action', 'Assessment in Action — Verbatim (private)']);
 if (ch === 10) { tabs.push(['skill-drills', 'Skill Drills (private)']); tabs.push(['skill-evaluations', 'Skill Evaluation Sheets (private)']); }
 var style = document.createElement('style');
