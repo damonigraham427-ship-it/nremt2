@@ -1,6 +1,6 @@
 // Private chapter documents. Public shell only: this file contains no
 // document text. Content is read from the signed-in user's own Firestore
-// subcollection users/{uid}/privateDocs and is never cached in localStorage.
+// map users/{uid}.privateDocs (existing owner-only users/{uid} rule, no console change) and is never cached in localStorage.
 (function () {
 'use strict';
 var EXAMS = [5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24];
@@ -119,15 +119,16 @@ var tries = 0;
   firebase.auth().onAuthStateChanged(function (user) {
     if (!user) return show('Sign in above to see this chapter.');
     show('Loading…');
-    firebase.firestore().collection('users').doc(user.uid).collection('privateDocs')
-      .doc('ch' + ch + '-' + active).get().then(function (snap) {
-        if (!snap.exists) return show('Not imported yet.');
-        var d = snap.data(), p = d.payload; body.innerHTML = '';
+    firebase.firestore().collection('users').doc(user.uid).get().then(function (snap) {
+        var all = snap.exists ? (snap.data().privateDocs || {}) : {};
+        var d = all['ch' + ch + '-' + active];
+        if (!d) return show('Not imported yet.');
+        var p = d.payload; body.innerHTML = '';
         body.appendChild(p.format === 'markdown' ? renderMarkdown(p.markdown)
           : p.format === 'skill-drills' ? renderDrills(p.data) : renderEval(p));
       }).catch(function (e) {
         show(e && e.code === 'permission-denied'
-          ? 'Firestore rules do not cover privateDocs yet.' : 'Could not load.');
+          ? 'Not allowed for this account.' : 'Could not load.');
       });
   });
 })();

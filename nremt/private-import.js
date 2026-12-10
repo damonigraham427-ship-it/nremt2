@@ -1,5 +1,5 @@
 // One-time private import. Public shell only: the JSON is chosen from a
-// local file in the browser and written to users/{uid}/privateDocs.
+// local file in the browser and merge-written into the privateDocs map on the existing users/{uid} document (owner-only rule already covers it; sync fields untouched).
 // Nothing is fetched from, or stored in, this repository.
 (function () {
 'use strict';
@@ -31,13 +31,22 @@ btn.addEventListener('click', function () {
         throw new Error('Bad document: ' + d.id);
       ids[d.id] = 1;
     });
-    var db = firebase.firestore();
-    var col = db.collection('users').doc(user.uid).collection('privateDocs');
-    var batch = db.batch();
-    data.docs.forEach(function (d) { batch.set(col.doc(d.id), d); });
-    say('Writing ' + data.docs.length + ' documents…');
-    return batch.commit().then(function () { return col.get(); }).then(function (snap) {
-      var have = {}; snap.forEach(function (s) { have[s.id] = s.data(); });
+    var ref = firebase.firestore().collection('users').doc(user.uid);
+    var map = {}; data.docs.forEach(function (d) { map[d.id] = d; });
+    // Pre-check the 1 MiB document limit: existing doc minus the private
+    // entries being replaced, plus this payload (JSON bytes, close enough).
+    return ref.get().then(function (snap) {
+      var cur = snap.exists ? snap.data() : {};
+      var kept = JSON.parse(JSON.stringify(cur)); kept.privateDocs = kept.privateDocs || {};
+      Object.keys(map).forEach(function (id) { delete kept.privateDocs[id]; });
+      var est = JSON.stringify(kept).length + JSON.stringify(map).length;
+      if (est > 950000) throw new Error('Document would be about ' + est + ' bytes, too close to the 1 MiB limit. Nothing written.');
+      say('Writing ' + data.docs.length + ' documents (about ' + est + ' bytes total)…');
+      // merge:true deep-merges maps: state/outbox/updatedAt and other
+      // privateDocs entries are never touched by this write.
+      return ref.set({ privateDocs: map }, { merge: true });
+    }).then(function () { return ref.get(); }).then(function (snap) {
+      var have = (snap.exists && snap.data().privateDocs) || {};
       var missing = data.docs.filter(function (d) {
         return !have[d.id] || have[d.id].sha256 !== d.sha256; });
       if (missing.length) throw new Error('Read-back mismatch: ' + missing.map(function (d) { return d.id; }).join(', '));
@@ -50,7 +59,7 @@ btn.addEventListener('click', function () {
   }).catch(function (e) {
     btn.disabled = false;
     say(e && e.code === 'permission-denied'
-      ? 'Blocked: Firestore rules do not cover users/{uid}/privateDocs yet. Nothing was written.'
+      ? 'Blocked: not allowed for this account. Nothing was written.'
       : 'Failed: ' + (e && e.message || e));
   });
 });
