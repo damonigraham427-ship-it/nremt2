@@ -30,6 +30,52 @@
   var titleEl = document.getElementById('ml-title');
   var allQuestions = [];
   var sessionJudged = {};
+  // Display-only deep links from the NREMT Page 1 chapter list:
+  // ?ch=N&section=<tab label> opens that tab in main mode. Question
+  // sections seed activeSection (render() still falls back to the first
+  // section if the requested one has no unanswered questions left).
+  // The Skill Sheets / Drug Cards panes are added by their own modules
+  // after this script, so their tab is clicked once it appears and the
+  // questions have loaded. &part=mcq / &part=aaos then scrolls to that
+  // heading inside the pane. No state, key, or question data is touched.
+  var requestedSection = mode === 'main' ? params.get('section') : null;
+  var requestedPart = mode === 'main' ? params.get('part') : null;
+  if (requestedSection) {
+    suppressScroll = true;
+    if (requestedSection !== 'Skill Sheets' && requestedSection !== 'Drug Cards') {
+      activeSection = requestedSection;
+    } else if (tabsEl) {
+      var panelClicked = false;
+      var scrollToPart = function () {
+        if (!requestedPart || !listEl) return;
+        var want = requestedPart === 'mcq' ? 'MCQ \u2014 Chapter 8 Skill Sheets'
+          : requestedPart === 'aaos' ? 'AAOS Skill Drills and Skill Evaluation Sheets' : null;
+        if (!want) return;
+        var heads = listEl.querySelectorAll('h2');
+        for (var i = 0; i < heads.length; i++) {
+          if (heads[i].textContent === want) {
+            window.scrollTo(0, heads[i].getBoundingClientRect().top + window.scrollY - 8);
+            return;
+          }
+        }
+      };
+      var tryPanelTab = function () {
+        if (panelClicked || !allQuestions.length) return;
+        var btns = tabsEl.querySelectorAll('.ml-tab');
+        for (var i = 0; i < btns.length; i++) {
+          if (btns[i].textContent === requestedSection) {
+            panelClicked = true;
+            btns[i].click();
+            scrollToPart();
+            setTimeout(scrollToPart, 250);
+            return;
+          }
+        }
+      };
+      new MutationObserver(tryPanelTab).observe(tabsEl, { childList: true });
+      if (listEl) new MutationObserver(tryPanelTab).observe(listEl, { childList: true });
+    }
+  }
 
   // Styles for the new-format controls. They travel with this script, so
   // all three pages share them and the ?v= on the script tag busts the
@@ -536,7 +582,7 @@
     var missed = document.getElementById('ml-missed-link');
     if (missed) missed.href = 'ch-missed.html?ch=' + ch;
     var cl = document.getElementById('ml-correct-link');
-    if (cl) cl.href = 'ch-correct.html?ch=' + ch;var back = document.getElementById('ml-back');if (back && mode !== 'main') { back.href = 'ch-mainline.html?ch=' + ch; back.textContent = '\u2190 Chapter ' + ch; }
+    if (cl) cl.href = 'ch-correct.html?ch=' + ch;var back = document.getElementById('ml-back');if (back && mode !== 'main') { back.href = 'ch-mainline.html?ch=' + ch; back.textContent = '\u2190 Chapter ' + ch; } else if (back) { back.href = '../index.html#chapter-' + ch; back.textContent = '\u2190 NREMT chapters'; }
     var resetBtn = document.getElementById('ml-reset');
     var dialog = document.getElementById('ml-dialog');
     if (resetBtn && dialog) {
