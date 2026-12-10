@@ -26,10 +26,12 @@ li{margin:0.6em 0;}
 .sync-bar button{appearance:none;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font:inherit;cursor:pointer;color:#222;}
 .note{color:#555;font-size:0.9rem;line-height:1.55;margin:0 0 0.5rem;}
 #tier1-status{color:#555;font-size:0.9rem;margin:0 0 0.5rem;}
-section.subject{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:0.9rem 0;}
-section.subject h2{margin:0 0 4px;font-size:1.15rem;}
-section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
+.subject{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:0.9rem 0;}
+.subject h2{margin:0 0 4px;font-size:1.15rem;}
+.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
 .count{color:#666;font-size:0.85rem;font-weight:400;}
+details.subject{padding:.45rem .8rem;margin:.35rem 0;}
+details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;}
 .empty{color:#666;font-style:italic;margin:6px 0 10px;}
 .q{margin:12px 0;}
 .qhead{font-weight:700;font-size:0.95rem;}
@@ -868,10 +870,14 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
     container.textContent = '';
     var totalQ = 0, totalB = 0;
     SUBJECTS.forEach(function (subject) {
-      var section = document.createElement('section');
-      section.className = 'subject';
-      var h2 = document.createElement('h2');
-      h2.textContent = subject.name;
+      var section = document.createElement('details');
+      section.className = 'emt-tab subject';
+      var h2 = document.createElement('summary');
+      var plus = document.createElement('span');
+      plus.className = 'plus';
+      plus.textContent = '+';
+      h2.appendChild(plus);
+      h2.appendChild(document.createTextNode(' ' + subject.name));
       section.appendChild(h2);
       var subjectQ = 0, subjectB = 0;
       subject.groups.forEach(function (group) {
@@ -901,6 +907,7 @@ section.subject h3{font-size:0.95rem;color:#555;margin:1rem 0 2px;}
       if (subjectQ) {
         count.textContent = ' — ' + subjectQ + (subjectQ === 1 ? ' question · ' : ' questions · ') + subjectB + (subjectB === 1 ? ' bullet' : ' bullets');
       }
+      if (!subjectQ) count.textContent = ' — 0 bullets';
       h2.appendChild(count);
       if (!subjectQ) {
         var p = document.createElement('p');
