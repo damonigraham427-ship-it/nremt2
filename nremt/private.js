@@ -1,6 +1,6 @@
 // Private chapter documents. Public shell only: this file contains no
 // document text. Content is read from the signed-in user's own Firestore
-// map users/{uid}.privateDocs (existing owner-only users/{uid} rule, no console change) and is never cached in localStorage.
+// subcollection users/{uid}/privateDocs/{doc} (owner-only rule); falls back to the old users-doc map until seeding finishes and is never cached in localStorage.
 (function () {
 'use strict';
 var EXAMS = [5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24];
@@ -119,13 +119,20 @@ var tries = 0;
   firebase.auth().onAuthStateChanged(function (user) {
     if (!user) return show('Sign in above to see this chapter.');
     show('Loading…');
-    firebase.firestore().collection('users').doc(user.uid).get().then(function (snap) {
-        var all = snap.exists ? (snap.data().privateDocs || {}) : {};
-        var d = all['ch' + ch + '-' + active];
-        if (!d) return show('Not imported yet.');
-        var p = d.payload; body.innerHTML = '';
-        body.appendChild(p.format === 'markdown' ? renderMarkdown(p.markdown)
-          : p.format === 'skill-drills' ? renderDrills(p.data) : renderEval(p));
+    var userRef = firebase.firestore().collection('users').doc(user.uid);
+    var id = 'ch' + ch + '-' + active;
+    function render(d) {
+      if (!d) return show('Not imported yet.');
+      var p = d.payload; body.innerHTML = '';
+      body.appendChild(p.format === 'markdown' ? renderMarkdown(p.markdown)
+        : p.format === 'skill-drills' ? renderDrills(p.data) : renderEval(p));
+    }
+    userRef.collection('privateDocs').doc(id).get().then(function (snap) {
+        if (snap.exists) return render(snap.data());
+        // Transition only: Chapter 10 may still be in the old map.
+        return userRef.get().then(function (u) {
+          render(u.exists ? (u.data().privateDocs || {})[id] : null);
+        });
       }).catch(function (e) {
         show(e && e.code === 'permission-denied'
           ? 'Not allowed for this account.' : 'Could not load.');
