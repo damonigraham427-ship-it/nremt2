@@ -1,3 +1,7 @@
+// Source: Edison-authored cards in ~/workspace/emt-course/chapter-12-drug-cards.md
+// (Navigate 'Drug Cards Activity' instruction page, inventoried Dec 8, 2026; standard EMT
+// scope on AAOS 12e Ch. 12 topics). NOT verbatim book/Navigate text and never ordered verbatim.
+// Dec 10, 2026 fix: intro line only, to state authorship. Card text, order, IDs, state untouched.
 // ch12-drugcards.js — Chapter 12 Drug Cards, Chapter 12 ONLY (ch=12, main mode).
 // Loaded by ch-mainline.html after ch11-skills.js (before sync.js).
 // The shared script is untouched, so every other chapter renders exactly as
@@ -102,7 +106,7 @@ function buildDrugPane() {
   pane.appendChild(h);
   var intro = document.createElement('p');
   intro.className = 'tp-sec-intro';
-  intro.textContent = 'Chapter 12 \u2014 Pharmacology. Nine EMT drug cards (AAOS 12e). Use Previous and Next to move through the cards, one at a time.';
+  intro.textContent = 'Chapter 12 \u2014 Pharmacology. Nine Edison-authored EMT drug cards at standard EMT scope (AAOS 12e Ch. 12 topics; not copied from the book). Use Previous and Next to move through the cards, one at a time.';
   pane.appendChild(intro);
   var card = document.createElement('div');
   card.className = 'tp-sec';
