@@ -1,0 +1,192 @@
+{
+ "questions": [
+  {
+   "answer": 2,
+   "choices": [
+    "therapeutic communication",
+    "chief concern",
+    "cellular telephone",
+    "Federal Communications Commission"
+   ],
+   "explanation": "cellular telephone: A low-power portable radio that communicates through an interconnected series of repeater stations called cells.",
+   "question": "Which term is defined as: A low-power portable radio that communicates through an interconnected series of repeater stations called cells.",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "cellular telephone",
+   "topic_n": 13
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Scanner",
+    "Base station",
+    "Repeater",
+    "Cellular telephone"
+   ],
+   "explanation": "A cellular telephone is a low-power radio that communicates through an interconnected series of repeater stations called cells, handing the call off as you move. A base station is fixed hardware at one location; a scanner only receives and cycles through channels; a repeater rebroadcasts one signal on a second frequency.",
+   "question": "Driving across town, your portable phone never loses its signal. Without you doing anything, it hands the call off from one low-power repeater site to the next as you move. This works because the phone is a:",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "cellular telephone",
+   "topic_n": 13
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "interoperable communications system",
+    "VHF",
+    "trunking",
+    "channel"
+   ],
+   "explanation": "interoperable communications system: A communication system that uses voice-over-Internet Protocol (VoIP) technology to allow multiple agencies to share data, voice, and other forms of communication in a disaster or emergency situation.",
+   "question": "Which term is defined as: A communication system that uses voice-over-Internet Protocol (VoIP) technology to allow multiple agencies to share data, voice, and other forms of communication in a disaster or emergency situation.",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "interoperable communications system",
+   "topic_n": 14
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Telemetry",
+    "A paging system",
+    "An interoperable communications system",
+    "A trunking system"
+   ],
+   "explanation": "An interoperable communications system uses voice-over-Internet Protocol (VoIP) technology so multiple agencies can share voice, data, and other communication in a disaster. Trunking only assigns frequencies within one system; paging sends alerts; telemetry transmits patient data.",
+   "question": "At a tornado disaster, fire, EMS, and law enforcement crews from three counties can all talk to each other and share data, even though each agency normally uses its own system. The shared system that links them uses Internet-based voice technology and is called:",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "interoperable communications system",
+   "topic_n": 14
+  },
+  {
+   "columns": [
+    "Shows emotional intelligence",
+    "Does not show emotional intelligence"
+   ],
+   "explanation": "Emotional intelligence is the ability to understand and manage your own emotions and to respond properly to the emotions of others. Noticing and managing your own reaction, and reading and responding to a patient's feelings, show it; dismissing or mocking someone's emotions does not.",
+   "format": "options-table",
+   "question": "A supervisor is gathering examples for a training session on emotional intelligence. For each crew behavior below, mark whether it shows emotional intelligence or does not show it. Three of the five show it; two do not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "An EMT feels his temper rising on a chaotic call, notices it, and deliberately slows down and lowers his voice before speaking"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT tells a crying family member to 'calm down or leave the room' so the crew can work"
+    },
+    {
+     "answer": 0,
+     "text": "After a hard call, an EMT realizes she is too shaken to drive safely and asks her partner to take the wheel"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT jokes with the crew about a patient's fear of needles while the patient can hear him"
+    },
+    {
+     "answer": 0,
+     "text": "An EMT notices a patient's hands trembling and softens her approach, asking what is worrying the patient most"
+    }
+   ],
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emotional intelligence",
+   "topic_n": 15
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Rapport",
+    "Ethnocentrism",
+    "Facilitation",
+    "Emotional intelligence"
+   ],
+   "explanation": "Understanding and managing your own emotions, and responding well to the emotions of others, is emotional intelligence. Rapport is the trusting relationship you build with a patient; facilitation is encouraging a patient to keep talking; ethnocentrism is treating your own culture as more important than another's.",
+   "question": "After a rough call, your partner snaps at you over something small. You feel your own temper rising, recognize it, take a breath, and answer calmly instead of snapping back. What have you just used?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emotional intelligence",
+   "topic_n": 15
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "handover",
+    "telemetry",
+    "chief concern",
+    "health information exchange"
+   ],
+   "explanation": "health information exchange: A system that allows EMS providers to access relevant health data (eg, past medical problems, medications, allergies, end-of-life decisions), avoid duplicating unnecessary tests, and ensure that the information needed to provide care is available.",
+   "question": "Which term is defined as: A system that allows EMS providers to access relevant health data (eg, past medical problems, medications, allergies, end-of-life decisions), avoid duplicating unnecessary tests, and ensure that the information needed to provide care is available.",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "health information exchange",
+   "topic_n": 16
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Health information exchange",
+    "Base station",
+    "Patient care report",
+    "Mobile data terminal"
+   ],
+   "explanation": "A health information exchange is the shared system that lets providers access a patient's health data - past problems, medications, allergies - and avoid duplicating tests. The mobile data terminal is only the screen in the ambulance that displays the information; the patient care report is the legal record your crew creates for this call.",
+   "question": "Before you arrive, the screen in your ambulance pulls up a frequent patient's medication list, allergies, and past medical problems from records shared between hospitals and EMS agencies, so you do not repeat tests she had yesterday. The system that supplied this information is a:",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "health information exchange",
+   "topic_n": 16
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "base station",
+    "communication",
+    "duplex",
+    "patient care report"
+   ],
+   "explanation": "patient care report: The legal document used to record all patient care activities. This report has direct patient care functions and administrative and quality control functions.",
+   "question": "Which term is defined as: The legal document used to record all patient care activities. This report has direct patient care functions and administrative and quality control functions.",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "patient care report",
+   "topic_n": 17
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Dispatch log",
+    "Patient care report",
+    "Handover",
+    "Radio report"
+   ],
+   "explanation": "The patient care report is the legal document used to record all patient care activities, with direct care, administrative, and quality control functions. A radio report and a handover are spoken communications; the dispatch log records response times, not patient care.",
+   "question": "Months from now, this call may be reviewed in court and by your agency's quality team. One document will follow the patient as the official legal record of everything your crew did. That document is the:",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "patient care report",
+   "topic_n": 17
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "base station",
+    "emotional intelligence",
+    "channel",
+    "trunking"
+   ],
+   "explanation": "base station: Any radio hardware containing a transmitter and receiver that is located in a fixed place.",
+   "question": "Which term is defined as: Any radio hardware containing a transmitter and receiver that is located in a fixed place.",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "base station",
+   "topic_n": 18
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Repeater",
+    "Scanner",
+    "Base station",
+    "Cellular telephone"
+   ],
+   "explanation": "A base station is radio hardware containing a transmitter and receiver located in a fixed place - headquarters. A repeater's job is narrower: it receives a signal on one frequency and rebroadcasts it on a second frequency; a scanner only receives; a cellular telephone is a low-power portable.",
+   "question": "Every transmission from your crews funnels through the powerful transmitter and receiver mounted at headquarters, which never moves and coordinates the whole system's traffic. That fixed installation is the:",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "base station",
+   "topic_n": 18
+  }
+ ]
+}

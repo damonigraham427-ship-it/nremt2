@@ -1,0 +1,203 @@
+{
+ "questions": [
+  {
+   "answer": 0,
+   "choices": [
+    "mission-critical communications",
+    "interoperable communications system",
+    "cultural imposition",
+    "dedicated line"
+   ],
+   "explanation": "mission-critical communications: Any communications where disruption will result in the failure of the mission at hand.",
+   "question": "Which term is defined as: Any communications where disruption will result in the failure of the mission at hand.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "mission-critical communications",
+   "topic_n": 31
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Interoperable communications",
+    "Mission-critical communications",
+    "Paging",
+    "Simplex communications"
+   ],
+   "explanation": "Mission-critical communications are any communications where disruption will result in failure of the mission at hand. An interoperable system links different agencies together; simplex is one-direction-at-a-time radio; paging sends alerts - none of those describe what happens if the link is lost.",
+   "question": "A dispatcher warns crews to keep one link clear during a building collapse rescue: if that link goes down or gets tied up, the rescue effort itself will fail. Communications with that much riding on them are called:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "mission-critical communications",
+   "topic_n": 31
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "telemetry",
+    "simplex",
+    "noise",
+    "channel"
+   ],
+   "explanation": "channel: An assigned frequency or frequencies that are used to carry voice and/or data communications.",
+   "question": "Which term is defined as: An assigned frequency or frequencies that are used to carry voice and/or data communications.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "channel",
+   "topic_n": 32
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Band",
+    "Repeater",
+    "Channel",
+    "Base station"
+   ],
+   "explanation": "A channel is an assigned frequency or frequencies used to carry voice and/or data communications. A band is a whole range of frequencies, such as 30-300 MHz; a repeater rebroadcasts a signal on a second frequency; a base station is the fixed radio hardware at headquarters.",
+   "question": "At a working fire, dispatch moves your crew off the main frequency: \"All units switch to TAC 3 and stay there for this incident.\" TAC 3, the assigned frequency your crew now talks on, is an example of a:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "channel",
+   "topic_n": 32
+  },
+  {
+   "explanation": "A repeater is a special base station radio that receives messages and signals on one frequency and then automatically retransmits them on a second frequency, which is how a weak portable radio's message reaches dispatch.",
+   "format": "build-list",
+   "options": [
+    "The repeater automatically retransmits the message on a second frequency",
+    "Dispatch receives the retransmitted message clearly",
+    "The EMT transmits the message from a portable radio",
+    "The repeater receives the signal on the first frequency"
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "question": "A portable radio deep inside a concrete building cannot reach dispatch on its own, but the message gets through by way of a repeater. Put the steps of that relay in the order they happen.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "repeater",
+   "topic_n": 33
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Cellular telephone",
+    "Repeater",
+    "Base station",
+    "Scanner"
+   ],
+   "explanation": "A repeater is a special base station radio that receives messages on one frequency and automatically retransmits them on a second frequency, extending their range. A base station is the fixed transmitter and receiver at headquarters; a scanner only receives; a cellular telephone works through cell sites.",
+   "question": "Your portable radio's signal is too weak to reach dispatch from inside a concrete building, but your message gets through anyway: a hilltop unit picks it up and rebroadcasts it, stronger, on a second frequency. That hilltop unit is a:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "repeater",
+   "topic_n": 33
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "mental model",
+    "scanner",
+    "channel",
+    "therapeutic communication"
+   ],
+   "explanation": "mental model: The picture an individual has in his or her head of “what’s going on” in a given situation.",
+   "question": "Which term is defined as: The picture an individual has in his or her head of “what’s going on” in a given situation.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "mental model",
+   "topic_n": 34
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Chief concern",
+    "Standing orders",
+    "Rapport",
+    "Mental model"
+   ],
+   "explanation": "Your mental model is the picture in your head of what is going on in a given situation; when it is wrong, you have to rebuild it from what you actually find. The chief concern is the most urgent problem your assessment identifies - here, the possible heart problem, not the fall.",
+   "question": "Dispatch describes a \"minor fall,\" so you walk in picturing a quick lift assist. Instead you find the patient pale, sweating, and clutching his chest - and for a moment you keep treating it as a fall call. The picture in your head that you walked in with is your:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "mental model",
+   "topic_n": 34
+  },
+  {
+   "explanation": "Cultural imposition is imposing your own beliefs, values, and practices on another person because you believe your ideals are superior. Ethnocentrism is holding that judgment — treating your own cultural values as more important — without forcing them on the patient. Asking about the patient's practices and working them into care is neither.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "An EMT insists on a treatment step a patient refused for religious reasons, telling the family his way is the only right way"
+    },
+    {
+     "target": 1,
+     "text": "An EMT privately believes the family's traditional remedies are inferior to his own culture's medicine, but says nothing and gives standard care"
+    },
+    {
+     "target": 2,
+     "text": "An EMT asks the family how they would like a cultural practice worked into the patient's care"
+    },
+    {
+     "target": 0,
+     "text": "An EMT refuses to continue care until a patient stops a harmless cultural ritual"
+    },
+    {
+     "target": 1,
+     "text": "An EMT judges a patient's customs to be less valid than his own and treats them as backward"
+    },
+    {
+     "target": 2,
+     "text": "An EMT learns a few words of the patient's language to help put her at ease"
+    }
+   ],
+   "question": "A cultural competency instructor hands you six crew behaviors from recent calls. Sort each behavior into the category it fits.",
+   "source": "Flashcard Slides — Set 6",
+   "targets": [
+    "Cultural imposition",
+    "Ethnocentrism",
+    "Respectful care"
+   ],
+   "topic": "cultural imposition",
+   "topic_n": 35
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Facilitation",
+    "Ethnocentrism",
+    "Cultural imposition",
+    "Therapeutic communication"
+   ],
+   "explanation": "Cultural imposition is imposing your own beliefs, values, and practices on another person because you believe your ideals are superior. Ethnocentrism is the attitude of judging your culture superior; imposition is the act of forcing your practices on the patient.",
+   "question": "A patient declines a treatment step for religious reasons. Your partner insists anyway, telling the family, \"We do it our way - it's better,\" and pushes his own practices on them over their objections. Your partner is guilty of:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "cultural imposition",
+   "topic_n": 35
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "therapeutic communication",
+    "Federal Communications Commission",
+    "MED channels",
+    "health information exchange"
+   ],
+   "explanation": "MED channels: VHF and UHF channels that the Federal Communications Commission has designated exclusively for EMS use.",
+   "question": "Which term is defined as: VHF and UHF channels that the Federal Communications Commission has designated exclusively for EMS use.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "MED channels",
+   "topic_n": 36
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "A trunked talk group",
+    "The MED channels",
+    "The paging channel",
+    "A simplex channel"
+   ],
+   "explanation": "The MED channels are the VHF and UHF channels the Federal Communications Commission designated exclusively for EMS use. A trunked talk group is assigned from a shared pool of frequencies, simplex is a one-direction-at-a-time mode, and paging channels carry alerts - none of those are reserved for EMS.",
+   "question": "You need to call in a report to the hospital, and the regular traffic channels are jammed with fire and police calls. You switch to the set of VHF and UHF frequencies the federal regulators set aside for EMS use only. You are now transmitting on:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "MED channels",
+   "topic_n": 36
+  }
+ ]
+}

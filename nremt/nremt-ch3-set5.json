@@ -1,0 +1,670 @@
+{
+ "questions": [
+  {
+   "answer": 3,
+   "choices": [
+    "ethical theory",
+    "professional etiquette",
+    "moral reasoning",
+    "applied ethics"
+   ],
+   "explanation": "Applied ethics is the manner in which principles of ethics are incorporated into professional conduct.",
+   "question": "On a disaster scene, an EMT must decide which of two critical patients gets the only available ambulance, applying the triage principle of doing the greatest good for the greatest number. Putting that ethical principle into her professional conduct is an example of:",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "applied ethics",
+   "topic_n": 25
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "peer review",
+    "quality improvement",
+    "chain of command",
+    "applied ethics"
+   ],
+   "explanation": "She incorporated an ethical principle, honesty, into her actual professional conduct rather than just knowing the rule.",
+   "question": "A paramedic discovers her partner charted a medication he never gave. Her agency's ethical standards require honesty in documentation, so she reports it to her supervisor even though it may cost her partner his job. Her action best demonstrates:",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "applied ethics",
+   "topic_n": 25
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "applied ethics",
+    "moral reasoning",
+    "professional etiquette",
+    "quality improvement"
+   ],
+   "explanation": "The deciding feature is where the principle went: it left the classroom and governed her actual conduct with a real patient. Taking a principle like fairness and incorporating it into professional behavior — especially when it costs effort and runs against her own impulse — is applied ethics. Professional etiquette is only about manners and courtesy as custom; her courtesy here was not custom, it was a principle deliberately put into practice, which is a deeper thing.",
+   "question": "An EMT is assigned a frequent caller — a homeless man who is often intoxicated and sometimes rude to crews. She catches herself wanting to rush through his assessment, and deliberately slows down and gives him the same full assessment and the same courtesy she would give any other patient, because treating people fairly is something she is obligated to practice on the job, not just agree with in the classroom. Her conduct is best described as:",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "applied ethics",
+   "topic_n": 25
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "disaster",
+    "emergency",
+    "urgent situation",
+    "mass-casualty incident"
+   ],
+   "explanation": "A serious situation threatening the life or welfare of a group and requiring immediate intervention is an emergency.",
+   "question": "Dispatch sends you to a school bus rollover with 18 injured children, several unconscious and one with uncontrolled leg bleeding. This situation, threatening the welfare of a group and requiring immediate intervention, is best defined as a(n):",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "emergency",
+   "topic_n": 26
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "disaster",
+    "mass-casualty incident",
+    "public health incident",
+    "emergency"
+   ],
+   "explanation": "The threat is to the welfare of a group of people and it requires immediate intervention, which meets the definition of an emergency.",
+   "question": "A nursing home loses power and heat during an ice storm, and 40 oxygen-dependent residents must be moved within hours or they will deteriorate. Even before any single patient crashes, the situation qualifies as a(n):",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "emergency",
+   "topic_n": 26
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "emergency — a patient with a minor ankle sprain who is able to walk to the ambulance",
+    "emergency — a stable patient requesting transport for a scheduled dialysis appointment",
+    "emergency — a nursing home resident with a chronic cough that has not changed",
+    "emergency — a patient with an obstructed airway who is turning cyanotic"
+   ],
+   "explanation": "An obstructed airway is a serious, life-threatening situation requiring immediate intervention; routine transports and stable complaints are not.",
+   "question": "Which of the following is the best example of an emergency as defined in your textbook?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "emergency",
+   "topic_n": 26
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "ordinary negligence",
+    "res ipsa loquitur",
+    "gross negligence",
+    "negligence per se"
+   ],
+   "explanation": "Negligence per se is the theory used when the defendant's conduct is alleged to have occurred in clear violation of a statute, here the speed limit.",
+   "question": "An EMT drives the ambulance 25 mph over the posted limit on a dry, empty road with no emergency, strikes another car, and injures its driver. The plaintiff argues the speeding violation itself establishes the EMT's negligence. What legal theory is this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "negligence per se",
+   "topic_n": 27
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "negligence per se",
+    "comparative negligence",
+    "contributory negligence",
+    "vicarious liability"
+   ],
+   "explanation": "When conduct clearly violates a statute designed to prevent that type of harm, the violation itself can establish negligence under negligence per se.",
+   "question": "A paramedic performs a skill that state law reserves to a higher certification level, and the patient is harmed by exactly the complication the certification law was written to prevent. The plaintiff's attorney says no separate proof of carelessness is needed because the statute was broken. This argument is:",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "negligence per se",
+   "topic_n": 27
+  },
+  {
+   "explanation": "Negligence per se applies when the conduct of the person being sued occurred in clear violation of a statute. Breaking an internal guideline, or simply falling short of good care, may support an ordinary negligence claim, but it is not the per se theory.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "An EMT drives 25 mph over the posted limit with no emergency and strikes another car"
+    },
+    {
+     "label": 0,
+     "text": "A paramedic performs a skill state law reserves to a higher certification level, and the patient is harmed by exactly the complication the law was written to prevent"
+    },
+    {
+     "label": 1,
+     "text": "An EMT skips a step in the agency's own guideline binder and a patient is harmed"
+    },
+    {
+     "label": 0,
+     "text": "A crew skips the equipment check state law requires each shift, and an unchecked oxygen regulator fails during a call"
+    },
+    {
+     "label": 1,
+     "text": "An EMT's care falls below what a similarly trained provider would have given, but no law was broken"
+    },
+    {
+     "label": 0,
+     "text": "A buggy is driven after dark without the lights the state highway law requires"
+    }
+   ],
+   "labels": [
+    "Negligence per se (clear violation of a statute)",
+    "Not negligence per se"
+   ],
+   "question": "Label each lawsuit theory. The labels are reused: in some cases the conduct clearly violated a statute, so the violation itself establishes negligence; in the others it does not.",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "negligence per se",
+   "topic_n": 27
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "informed consent",
+    "Good Samaritan protection",
+    "expressed consent",
+    "emergency doctrine"
+   ],
+   "explanation": "The emergency doctrine permits treatment in an emergency when the patient is incapable of granting consent, here because he is unconscious.",
+   "question": "You find a 24-year-old man unconscious in a crashed car with a compromised airway and no identification or family on scene. You insert an airway adjunct and begin ventilations. What legal principle permits this treatment without his consent?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "emergency doctrine",
+   "topic_n": 28
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "medical direction",
+    "duty to act",
+    "emergency doctrine",
+    "implied parental consent"
+   ],
+   "explanation": "The doctrine covers patients incapable of granting consent because of altered consciousness or the effects of drugs or alcohol.",
+   "question": "An intoxicated patient with a head injury drifts in and out of consciousness and cannot answer questions coherently. He needs immediate care and transport. Under what principle may the crew treat him despite his inability to consent?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "emergency doctrine",
+   "topic_n": 28
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "the Good Samaritan law",
+    "emergency doctrine",
+    "telephone consent",
+    "standing orders"
+   ],
+   "explanation": "The emergency doctrine permits emergency treatment when a patient cannot consent because of age and incapacity and no surrogate is available.",
+   "question": "A 6-year-old is pulled from a pool, apneic and pulseless, with no parent anywhere on scene. The crew begins CPR immediately. Their authority to treat without parental consent comes from:",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "emergency doctrine",
+   "topic_n": 28
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "res ipsa loquitur",
+    "statute of limitations",
+    "contributory negligence",
+    "sovereign immunity"
+   ],
+   "explanation": "The statute of limitations is the time within which a legal case must be commenced, and that two-year window has closed.",
+   "question": "A patient is injured during a transport in March 2023. State law gives two years to file a negligence suit. The patient first contacts the agency's risk manager in June 2025 asking how to sue. What legal concept will most likely decide whether the case can proceed?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "statute of limitations",
+   "topic_n": 29
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "tolling agreement",
+    "statute of limitations",
+    "discovery rule",
+    "statute of repose"
+   ],
+   "explanation": "The statute of limitations sets the time within which a legal case must be commenced; after it expires, courts dismiss regardless of merit.",
+   "question": "An attorney tells a family, 'Your claim may be strong, but the court will never hear it because the filing deadline passed last month.' The deadline she means is the:",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "statute of limitations",
+   "topic_n": 29
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "HIPAA rules — pediatric records must simply be kept until the patient turns eighteen",
+    "Good Samaritan laws — they protect the crew only while the injured child is still a minor",
+    "statute of limitations — the filing period may not begin or may be tolled until the child reaches adulthood",
+    "mandatory reporting rules — claims involving children have no filing deadline at all"
+   ],
+   "explanation": "Because the time within which a case must be commenced can be paused for minors, claims from one call can be filed years later.",
+   "question": "Why do EMS agencies retain run reports for many years after a call involving a young child?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "statute of limitations",
+   "topic_n": 29
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "defamation",
+    "invasion of privacy",
+    "breach of confidentiality",
+    "false imprisonment"
+   ],
+   "explanation": "Defamation is communicating false information about a person that damages that person's reputation or standing in the community.",
+   "question": "An EMT posts on social media that a local nurse 'steals narcotics from the rig,' knowing he has no evidence it is true. The nurse is suspended while the hospital investigates. The EMT's post is an example of:",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "defamation",
+   "topic_n": 30
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "defamation (slander)",
+    "battery",
+    "abandonment",
+    "breach of confidentiality"
+   ],
+   "explanation": "False spoken information damaging a person's reputation is defamation; spoken defamation is slander.",
+   "question": "After a difficult call, a paramedic tells the receiving staff, within earshot of other patients, that the patient 'is just a drug-seeking faker,' and the statement is untrue. The patient, a schoolteacher, is later shunned by coworkers who heard about it. What tort is the patient most likely to allege?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "defamation",
+   "topic_n": 30
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "telling a supervisor that a coworker seemed unusually tired on a long shift",
+    "documenting a coworker's repeated late arrivals in the shift log",
+    "reporting a coworker's documented medication error through the QA process",
+    "telling a supervisor, without any basis, that the coworker was drunk on duty"
+   ],
+   "explanation": "A false statement of fact that damages a person's reputation and professional standing is defamation; verified reports made in good faith through proper channels are protected.",
+   "question": "Which statement by an EMT about a coworker would create the greatest defamation risk?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "defamation",
+   "topic_n": 30
+  },
+  {
+   "columns": [
+    "Applied ethics",
+    "Not applied ethics"
+   ],
+   "explanation": "Applied ethics is the manner in which principles of ethics are incorporated into professional conduct. Knowing a principle, agreeing with it, or reciting it is not enough — the principle has to govern what the provider actually does.",
+   "format": "options-table",
+   "question": "Six things happen involving EMTs and ethical principles. Three of them are applied ethics — a principle actually incorporated into professional conduct — and three are not. Classify each one.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "An EMT deliberately gives a frequent, difficult caller the same full assessment she gives anyone, because fairness is something she is obligated to practice on the job"
+    },
+    {
+     "answer": 1,
+     "text": "A student recites the definition of beneficence correctly on a classroom quiz"
+    },
+    {
+     "answer": 0,
+     "text": "A paramedic reports her partner's falsified charting to a supervisor because honesty standards require it, even though it may cost him his job"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT agrees during a classroom discussion that patients deserve honesty"
+    },
+    {
+     "answer": 0,
+     "text": "An EMT uses the principle of doing good for the patient to work through a hard refusal decision on a real call"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT memorizes the profession's code of ethics the night before an exam"
+    }
+   ],
+   "source": "Flashcard Slides — Set 5",
+   "topic": "applied ethics",
+   "topic_n": 25
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Following a law, since principles and laws are the same thing",
+    "Avoiding the decision by deferring to habit",
+    "Reciting the definition of an ethical term",
+    "Putting ethical principles into professional practice on a real decision"
+   ],
+   "explanation": "Applied ethics is the manner in which principles of ethics are incorporated into professional conduct — taking a principle like beneficence off the page and using it to make a real call decision.",
+   "question": "An EMT learned the principle of doing good for the patient in class. On a call, she uses that principle to work through a hard refusal decision — weighing what would actually benefit this patient, here and now. What is she doing?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "applied ethics",
+   "topic_n": 25
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "When a board investigates, the provider should avoid discussing the case with the medical director until the review is over.",
+    "Scope-of-practice rules never apply when a patient's life is at stake, so no documentation of the decision is necessary.",
+    "Know your protocols cold, but also know the review process: document everything and be ready to defend a life-first decision to your medical director and board.",
+    "A provider should never act outside the written scope of practice, even when doing so is the only way to save a life."
+   ],
+   "explanation": "Document everything and be ready to defend a life-first decision to your medical director and board.",
+   "question": "A Kentucky paramedic treats a zookeeper bitten by a breeding mamba snake. He knows antivenom is the correct treatment and gives it during the helicopter flight, saving the patient's life, even though administering it was outside his authorized scope on paper. The state EMS board investigates him for acting beyond his authorization, then dismisses the investigation. What is the main lesson of this case for EMS providers?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "applied ethics",
+   "topic_n": 25
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Delay treatment until a supervisor arrives on scene to decide which course of action to take.",
+    "Honor the mother's refusal without question and simply transport, since a parent always has the final say.",
+    "Involve medical control early and document the competing risks weighed when a refusal conflicts with a time-critical protocol.",
+    "Give the benzodiazepine immediately without involving anyone else, since protocol overrides any refusal."
+   ],
+   "explanation": "When a refusal conflicts with a time-critical protocol, involve medical control early and document the competing risks you weighed.",
+   "question": "A crew is treating a 10-year-old in continuous status epilepticus whose seizure has already lasted 10 minutes. The child's mother, herself a physician, refuses the protocol benzodiazepine because the child previously suffered respiratory arrest from that drug. The crew faces a 20-minute transport and a time-critical seizure that risks permanent brain injury if untreated. What should the crew do?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "applied ethics",
+   "topic_n": 25
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "patient autonomy",
+    "emergency",
+    "durable power of attorney for health care",
+    "gross negligence"
+   ],
+   "explanation": "emergency: A serious situation, such as injury or illness that threatens the life or welfare of a person or group of people and requires immediate intervention.",
+   "question": "Which term is defined as: A serious situation, such as injury or illness that threatens the life or welfare of a person or group of people and requires immediate intervention.",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "emergency",
+   "topic_n": 26
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "A caller asking what time the clinic opens tomorrow",
+    "A caller reporting her husband collapsed, unresponsive, and not breathing normally",
+    "A caller asking for a ride to a routine dialysis appointment",
+    "A caller reporting a stubbed toe — no bleeding, walking fine"
+   ],
+   "explanation": "An emergency is a serious situation — injury or illness that threatens the life or welfare of a person or group of people and requires immediate intervention. The collapsed, unresponsive man fits; the other calls, however real, don't threaten life or welfare right now.",
+   "question": "A dispatcher is sorting incoming calls and can send the next available crew to only one right away. Which call should get the crew first?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "emergency",
+   "topic_n": 26
+  },
+  {
+   "explanation": "In blast and mass-shooting emergencies, immediate hemorrhage control comes before almost everything else in the primary assessment — ahead of the airway, breathing, and circulation checks that follow it.",
+   "format": "build-list",
+   "options": [
+    "Support breathing and ventilation",
+    "Control massive external hemorrhage",
+    "Check circulation and treat for shock",
+    "Open and secure the airway"
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "Two bombs have exploded at a crowded finish line and dozens of people are wounded. Put the primary assessment priorities in order for the blast and mass-shooting casualties.",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "emergency",
+   "topic_n": 26
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Know your mutual-aid and hospital-evacuation plans, because in a tornado emergency your own receiving facility may be part of the disaster.",
+    "Postpone evacuating a damaged hospital until utilities such as power and water are restored.",
+    "Always transport patients to the closest hospital, even when that facility has been damaged by the disaster.",
+    "Decline mutual-aid units from other states so local crews keep control of the scene."
+   ],
+   "explanation": "Know your mutual-aid and hospital-evacuation plans; your own receiving facility may be part of the disaster.",
+   "question": "An EF-5 tornado strikes Joplin, Missouri in 2011, killing more than 160 people and injuring about 1,300. The local hospital takes a direct hit, and its staff evacuate all 183 patients in about 90 minutes while roughly 100 EMS units arrive from seven states. What should EMS providers take from this event?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "emergency",
+   "topic_n": 26
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "It protects the crew, because the requirement was only paperwork",
+    "Nothing — breaking a law is never relevant in a civil suit",
+    "It automatically turns the case into a criminal trial",
+    "The violation of the statute itself can establish the negligence — the conduct violated a law meant to protect patients"
+   ],
+   "explanation": "Negligence per se is the theory used when the conduct of the person being sued clearly violated a statute: the violation itself serves as the proof of negligence, instead of arguing over what reasonable care required.",
+   "question": "State law requires ambulances to complete a documented equipment check each shift. A crew skips it; during a call, an unchecked oxygen regulator fails and the patient is harmed. In the lawsuit, what does the broken law do for the patient's case?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "negligence per se",
+   "topic_n": 27
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Crew B — an internal guideline carries the same weight as a law",
+    "Neither — violations never prove anything",
+    "Crew A — the conduct clearly violated a statute",
+    "Both — any broken rule proves negligence by itself"
+   ],
+   "explanation": "Negligence per se turns on violation of a statute — an actual law, like the speed limit. Breaking an agency guideline may still be evidence in an ordinary negligence case, but it doesn't trigger the per se theory.",
+   "question": "Two crews face lawsuits. Crew A's member drove the ambulance 30 mph over the posted speed limit — a traffic statute — and crashed. Crew B's member skipped a step in the agency's own guideline binder and a patient was harmed. Which case fits the theory that the violation itself proves the negligence?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "negligence per se",
+   "topic_n": 27
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "A statutory violation is only minor evidence that a jury is free to disregard whenever it wishes.",
+    "Equipment requirements in a statute are guidelines that carry no legal weight in a negligence case.",
+    "The driver of the motor vehicle is automatically liable for any nighttime collision, regardless of the law.",
+    "Traffic statutes on lights, signals, and speed set the legal standard of care, and a jury may not be allowed to excuse a clear violation."
+   ],
+   "explanation": "A clear, unexcused statutory violation can establish negligence as a matter of law rather than serving as mere evidence.",
+   "question": "On a dark night in 1915, a car collides with a horse-drawn buggy, killing its driver. The buggy was being driven without the lights New York's Highway Law required after dark. The trial judge told jurors the missing lights were only some evidence of negligence, but the Court of Appeals reversed, holding the unexcused omission of the statutory lights was negligence in itself. What principle does this case establish for an ambulance operator?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "negligence per se",
+   "topic_n": 27
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Pedestrian safety statutes are advisory and can never support a negligence per se claim.",
+    "The driver failed to prove the pedestrians intended to break the law.",
+    "The violation was excused because obeying the statute would have put the pedestrians in greater danger than violating it.",
+    "The statute did not apply because the accident happened on a Sunday night."
+   ],
+   "explanation": "Negligence per se has a limit: a violation is excused when compliance would create the very danger the statute aimed to prevent.",
+   "question": "A New York statute requires pedestrians on a roadway to walk on the left, facing traffic. Two pedestrians instead walk on the right side because the left side carries very heavy Sunday-night traffic, and they are struck by a car. The driver argues their statutory violation bars their recovery as a matter of law, but the Court of Appeals refuses. Why did the violation not establish negligence per se?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "negligence per se",
+   "topic_n": 27
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "health care directive",
+    "emergency",
+    "rigor mortis",
+    "emergency doctrine"
+   ],
+   "explanation": "emergency doctrine: The principle of law that permits a health care provider to treat a patient in an emergency situation when the patient is incapable of granting consent because of an altered level of consciousness, disability, the effects of drugs or alcohol, or the patient's age.",
+   "question": "Which term is defined as: The principle of law that permits a health care provider to treat a patient in an emergency situation when the patient is incapable of granting consent because of an altered level of consciousness, disability, the effects of drugs or alcohol, or the patient's age.",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "emergency doctrine",
+   "topic_n": 28
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The crew's good intentions alone",
+    "In an emergency, the law permits treating a patient who is incapable of granting consent",
+    "Nothing — any treatment without a signature is battery",
+    "The family's approval, obtained later at the hospital"
+   ],
+   "explanation": "The emergency doctrine permits a health care provider to treat a patient in an emergency situation when the patient is incapable of granting consent — because of unconsciousness, an altered level of consciousness, the effects of drugs or alcohol, or age. It is the legal footing for care like this, not the crew's good intentions.",
+   "question": "Your crew treats an unconscious overdose patient who obviously can't agree to care. At the hospital, a family member claims the crew had no right to touch him because he never gave permission. What protects the crew?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "emergency doctrine",
+   "topic_n": 28
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Consent is unnecessary for any procedure once an emergency patient reaches a hospital.",
+    "The crew should delay treatment until law enforcement locates a family member to sign consent forms.",
+    "In a life-threatening emergency with an incapacitated patient and no surrogate available, treat the patient and document the emergency and your attempts to reach family.",
+    "A minor must never be treated without a parent's consent, even when delay would likely be fatal."
+   ],
+   "explanation": "In a life-threatening emergency with an incapacitated patient and no surrogate available, treat and document the emergency and your attempts to reach family.",
+   "question": "A 15-year-old boy is run over by a train car, crushing and mangling his left foot. Five physicians agree immediate amputation is necessary to save his life. The boy is unconscious and no parent or relative is available to consent, so the surgeons amputate without it, and the Michigan Supreme Court upholds a verdict for the doctors. What should an EMT take from this case?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "emergency doctrine",
+   "topic_n": 28
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "An unconscious patient's prior statements about treatment carry no legal weight.",
+    "The emergency doctrine overrides any refusal a patient documented while competent.",
+    "Check wallets, wristbands, and paperwork on unconscious patients, because a known advance refusal limits what emergency implied consent allows you to do.",
+    "A refusal card is valid only if it was signed and witnessed on the day of the emergency."
+   ],
+   "explanation": "The emergency doctrine assumes a patient would consent, and that assumption is destroyed by a known refusal.",
+   "question": "A 57-year-old Jehovah's Witness arrives unconscious after a severe car crash. She carries a signed card stating she refuses blood transfusions under any circumstances. Believing a transfusion is necessary to save her life, her physician gives blood anyway, and she recovers. The Ontario Court of Appeal upholds a $20,000 battery judgment against the physician. What does this case teach EMS providers?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "emergency doctrine",
+   "topic_n": 28
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "decision-making capacity",
+    "standard of care",
+    "statute of limitations",
+    "proximate causation"
+   ],
+   "explanation": "statute of limitations: The time within which a legal case must be commenced.",
+   "question": "Which term is defined as: The time within which a legal case must be commenced.",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "statute of limitations",
+   "topic_n": 29
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Whether the time limit for bringing the case was paused for the child, keeping the suit alive",
+    "Whether the family can afford the filing fees",
+    "Whether the EMT was negligent — the deadline question comes later",
+    "Whether the case must be heard by a jury"
+   ],
+   "explanation": "The statute of limitations is the time within which a legal case must be commenced. For minors, that clock is commonly tolled — paused — until the child reaches adulthood, which is why a suit filed years later may still be timely.",
+   "question": "An incident involving an 8-year-old patient happened three years ago. The family's lawyer files suit now, arguing the filing deadline shouldn't run against a young child the same way it runs against an adult. What question is the court deciding?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "statute of limitations",
+   "topic_n": 29
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The claim accrued in 1971, when he first learned from a lawyer that the treatment was improper.",
+    "The claim accrued in January 1969, when he knew his injury and its cause, not when he later learned the treatment was improper.",
+    "The claim accrued on the date he filed suit, since federal claims have no fixed accrual date.",
+    "The claim never accrued because his hearing loss developed gradually over several years."
+   ],
+   "explanation": "Deadlines run from when an injury and its cause are known, not from when a lawyer confirms negligence.",
+   "question": "A VA hospital treats a veteran's infected leg with neomycin in 1968, and he develops hearing loss. In January 1969 a private physician tells him the hearing loss was highly possibly caused by the neomycin. He does not file his Federal Tort Claims Act suit until 1972, arguing the clock started only when he learned in 1971 that the treatment was improper. The Supreme Court holds his claim is time-barred. When did his filing clock start?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "statute of limitations",
+   "topic_n": 29
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The court reviewed the crew's care and found the response time was reasonable.",
+    "EMS agencies are immune from negligence suits once two years have passed since a call.",
+    "The filing deadline restarted when the family hired a new attorney in 2024.",
+    "The claim was filed outside the statute of limitations, so the case was dismissed without ever being heard on its merits."
+   ],
+   "explanation": "Patients and families have a hard filing deadline, so run reports must stand on their own when claims arrive long after the call.",
+   "question": "A woman dies of injuries from a car crash on February 20, 2021, and her sister alleges the county EMS agency unreasonably delayed treating her. The sister does not file her complaint until November 13, 2024. Delaware law requires health care negligence actions to be brought within two years of the injury, and in February 2025 the court dismisses the case. What decided this EMS case?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "statute of limitations",
+   "topic_n": 29
+  },
+  {
+   "explanation": "Defamation is the communication of false information about a person that damages that person's reputation or standing in the community. True statements, honest reports to the care team, and factual charting do not qualify.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "An EMT falsely tells coworkers that the patient was arrested for dealing drugs"
+    },
+    {
+     "target": 1,
+     "text": "An EMT truthfully documents that the patient smelled of alcohol"
+    },
+    {
+     "target": 0,
+     "text": "An EMT posts, with no evidence, that a local nurse steals narcotics from the rig"
+    },
+    {
+     "target": 1,
+     "text": "An EMT tells the receiving nurse the patient's actual medical history"
+    },
+    {
+     "target": 0,
+     "text": "An EMT tells a supervisor, without any basis, that a coworker was drunk on duty"
+    },
+    {
+     "target": 1,
+     "text": "An EMT charts good-faith observations of the patient's behavior in neutral terms"
+    }
+   ],
+   "question": "Sort each statement by the legal risk it carries. Every statement is used once.",
+   "source": "Flashcard Slides — Set 5",
+   "targets": [
+    "Could be defamation",
+    "Not defamation"
+   ],
+   "topic": "defamation",
+   "topic_n": 30
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "An EMT truthfully documents that the patient smelled of alcohol",
+    "An EMT falsely tells coworkers the patient was arrested for dealing drugs",
+    "An EMT tells the receiving nurse the patient's actual medical history",
+    "An EMT writes that the patient was uncooperative, which the whole crew witnessed"
+   ],
+   "explanation": "Defamation is the communication of false information about a person that is damaging to that person's reputation or standing in the community. True statements and honest reports to the care team don't qualify — the false drug-arrest claim does.",
+   "question": "Four statements are made about a patient after a call. Which one could expose the speaker to a lawsuit from the patient?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "defamation",
+   "topic_n": 30
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Once a statement is privileged, the same protection covers repeating it anywhere, including on social media.",
+    "Government officials may not receive complaints about EMS providers without the provider's permission.",
+    "Any written complaint about a provider is automatically defamation and can be sued over successfully.",
+    "Complaints about a provider made through official channels may be privileged, but that protection disappears when statements are spread outside those channels or made with malice."
+   ],
+   "explanation": "Complaints made through official channels may be privileged; the protection disappears outside those channels or with malice.",
+   "question": "An EMT handles a disputed non-emergency ambulance transport for a physician's patient. The physician sends identical seven-page complaint letters about the EMT, headed 'Abuse of Authority,' to the state governor and a member of Congress. The EMT sues the physician for defamation, but Maryland's highest court holds the letters were absolutely privileged. What is the lesson for EMS providers?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "defamation",
+   "topic_n": 30
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Chart only what you observe, in neutral behavioral terms; a factual, good-faith run report is the best defense against a defamation claim.",
+    "Read the finished report to bystanders at the scene to confirm its accuracy before submitting it.",
+    "Leave all patient behavior out of the run report so it can never be used against the agency.",
+    "Include conclusions about the patient's character so readers understand what the crew dealt with."
+   ],
+   "explanation": "Chart only what you observe, in neutral behavioral terms; a factual, good-faith run report is the best defense against a defamation claim.",
+   "question": "A patient claims an ambulance call report defamed her because it noted her anxiety, yelling, and aggressiveness and that she sometimes becomes violent. The court finds the report was not published to outsiders and was not defamatory because it recorded the paramedic's good-faith observations of her behavior on the call. What charting practice does this case support?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "defamation",
+   "topic_n": 30
+  }
+ ]
+}

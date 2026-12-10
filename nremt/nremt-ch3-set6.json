@@ -1,0 +1,548 @@
+{
+ "questions": [
+  {
+   "answer": 2,
+   "choices": [
+    "sovereign immunity",
+    "gross negligence",
+    "contributory negligence",
+    "assumption of the risk"
+   ],
+   "explanation": "The defense claims the plaintiff's own conduct contributed to the injuries he is suing over.",
+   "question": "A patient who called 911 for chest pain admits he stopped taking his prescribed heart medication months ago. After he sues the EMS agency for a delayed response, the agency argues his own failure to take his medication contributed to his heart damage. What defense is the agency raising?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "contributory negligence",
+   "topic_n": 31
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "comparative fault immunity",
+    "res ipsa loquitur",
+    "assumption of the risk",
+    "contributory negligence"
+   ],
+   "explanation": "The defendant is asserting that the plaintiff's conduct contributed to his own injuries or damages.",
+   "question": "At trial, an ambulance service argues that a trauma patient who was not wearing a seat belt and was intoxicated helped cause the severity of his own injuries, so damages should be reduced or barred. This argument is an example of what?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "contributory negligence",
+   "topic_n": 31
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "contributory negligence",
+    "statute of limitations",
+    "assumption of the risk",
+    "gross negligence"
+   ],
+   "explanation": "The defense is built on the plaintiff's own conduct contributing to the harm claimed in the lawsuit.",
+   "question": "A diabetic patient sues after a hypoglycemia call, and the defense presents evidence that she repeatedly skipped insulin and ignored discharge instructions before the call. The defense is best described as what?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "contributory negligence",
+   "topic_n": 31
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "interrogatory",
+    "a preliminary hearing",
+    "grand jury testimony",
+    "deposition"
+   ],
+   "explanation": "A deposition is oral questioning of a party or witness under oath during discovery.",
+   "question": "Two years after a difficult airway call, an EMT is ordered to appear at a law office, is sworn in by a court reporter, and answers oral questions from the plaintiff's attorney while a transcript is made. What is this proceeding called?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "depositions",
+   "topic_n": 32
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "trial testimony",
+    "expert witness testimony",
+    "an affidavit of merit",
+    "deposition testimony (a deposition)"
+   ],
+   "explanation": "Sworn oral answers given in discovery, before trial, are a deposition.",
+   "question": "During discovery in a lawsuit against your agency, your partner gives sworn oral testimony outside the courtroom and later learns his answers conflict with the run report. What type of testimony has he given?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "depositions",
+   "topic_n": 32
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "a subpoena duces tecum",
+    "interrogatories",
+    "an evidentiary hearing",
+    "a deposition"
+   ],
+   "explanation": "Oral questions under oath are depositions; written questions would be interrogatories.",
+   "question": "A plaintiff's attorney wants to ask the treating paramedic questions under oath before trial to learn what she saw on scene, rather than sending written questions. What should the attorney schedule?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "depositions",
+   "topic_n": 32
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "statutory damages",
+    "punitive damages",
+    "nominal damages",
+    "compensatory damages"
+   ],
+   "explanation": "Compensatory damages are intended to restore the plaintiff for the losses caused by the incident.",
+   "question": "A jury finds an ambulance service negligent after a patient falls from an unsecured stretcher and awards money for her hospital bills, lost wages, and pain and suffering. What are these damages called?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "compensatory damages",
+   "topic_n": 33
+  },
+  {
+   "columns": [
+    "Compensatory damages (repays a loss)",
+    "Punitive damages (punishes)"
+   ],
+   "explanation": "Compensatory damages are intended to restore the plaintiff for the losses caused by the incident — bills, wages, earnings, suffering. Money added beyond that, to punish the defendant, is punitive damages.",
+   "format": "options-table",
+   "question": "Six parts of jury awards are described. Four repay a plaintiff's actual losses, and two exist to punish the defendant. Classify each part.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Money for the patient's hospital bills"
+    },
+    {
+     "answer": 0,
+     "text": "Money for lost wages"
+    },
+    {
+     "answer": 1,
+     "text": "An extra amount meant to punish willful misconduct"
+    },
+    {
+     "answer": 0,
+     "text": "Money for pain and suffering"
+    },
+    {
+     "answer": 0,
+     "text": "Money for lost future earnings and loss of companionship"
+    },
+    {
+     "answer": 1,
+     "text": "An amount sized to the defendant's misconduct to make an example of the agency"
+    }
+   ],
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "compensatory damages",
+   "topic_n": 33
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "punitive damages",
+    "compensatory damages",
+    "nominal damages",
+    "treble damages"
+   ],
+   "explanation": "The portion intended to make the plaintiff whole for losses is compensatory; the punishment portion would be punitive damages.",
+   "question": "A judge explains that one part of a verdict repays the plaintiff's medical expenses and lost income, while a separate part punishes willful misconduct. The repayment part is what type of damages?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "compensatory damages",
+   "topic_n": 33
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "battery",
+    "abandonment",
+    "invasion of privacy",
+    "false imprisonment"
+   ],
+   "explanation": "Confining and transporting a person without legal authority or his consent is false imprisonment.",
+   "question": "A competent adult with a minor ankle injury clearly refuses transport, but the crew straps him to the stretcher and takes him to the hospital anyway because 'policy says everyone goes.' What tort has the crew most likely committed?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "false imprisonment",
+   "topic_n": 34
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "false imprisonment",
+    "assault",
+    "defamation",
+    "kidnapping"
+   ],
+   "explanation": "The patient was confined without legal authority or consent, which defines false imprisonment.",
+   "question": "An alert patient demands to be let out of the ambulance at a red light. The crew, with no involuntary hold and no sign the patient is a danger, locks the doors and continues to the hospital. This confinement is best described as what?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "false imprisonment",
+   "topic_n": 34
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "D) Restraining a violent patient who is actively endangering the crew",
+    "C) Transporting a patient on a valid involuntary psychiatric hold",
+    "B) Restraining a competent patient who has refused care and has decision-making capacity",
+    "A) Transporting an unconscious trauma patient under implied consent"
+   ],
+   "explanation": "Only the competent refusing patient is being confined without consent or legal authority; the other two have legal justification.",
+   "question": "Which situation most clearly risks a false imprisonment claim? A) Transporting an unconscious trauma patient under implied consent B) Restraining a competent patient who has refused care and has decision-making capacity C) Transporting a patient on a valid involuntary psychiatric hold",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "false imprisonment",
+   "topic_n": 34
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "duty to act",
+    "breach of duty",
+    "proximate causation",
+    "standard of care"
+   ],
+   "explanation": "Proximate causation is the proof that the breach of duty caused the patient's harm.",
+   "question": "A crew delays on scene for 25 minutes with a STEMI patient who then suffers extensive heart damage that cardiologists testify would have been much smaller with prompt transport. The link between the delay and the damage is which element of negligence?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "proximate causation",
+   "topic_n": 35
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "duty",
+    "breach of duty",
+    "damages",
+    "proximate causation"
+   ],
+   "explanation": "Without a causal connection between the breach and the death, proximate causation is not established.",
+   "question": "An EMT fails to give oxygen to a hypoxic patient, but expert testimony shows the patient died instantly from an unrelated massive stroke that oxygen could not have affected. Which element will the plaintiff most likely fail to prove?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "proximate causation",
+   "topic_n": 35
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "evidence of gross negligence only",
+    "the proximate cause",
+    "an unavoidable accident",
+    "a contributing factor with no legal significance"
+   ],
+   "explanation": "The foreseeable harm flowed directly from the breach of the duty to restrain, satisfying proximate causation.",
+   "question": "A paramedic does not restrain a delirious patient who has twice tried to exit the moving ambulance; the patient opens the door, falls out, and is killed. A jury could find the failure to restrain was what of the death?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "proximate causation",
+   "topic_n": 35
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "contributory negligence",
+    "durable power of attorney for health care",
+    "health care proxy",
+    "consent"
+   ],
+   "explanation": "contributory negligence: A legal defense that may be raised when the defendant thinks that the conduct of the plaintiff somehow contributed to any injuries or damages that were sustained by the plaintiff.",
+   "question": "Which term is defined as: A legal defense that may be raised when the defendant thinks that the conduct of the plaintiff somehow contributed to any injuries or damages that were sustained by the plaintiff.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "contributory negligence",
+   "topic_n": 31
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The EMT had no duty because the patient left the scene",
+    "The patient's own conduct contributed to his injuries, which can reduce or bar his recovery",
+    "Patients can never sue after signing discharge paperwork",
+    "The hospital caused the damage by discharging him"
+   ],
+   "explanation": "Contributory negligence is a legal defense raised when the defendant believes the plaintiff's own conduct somehow contributed to the injuries or damages sustained. Ignoring clear instructions and worsening the injury himself is exactly the kind of conduct this defense points to.",
+   "question": "A patient treated for a leg injury was told clearly to stay off the leg and return if swelling worsened. He went back to work on it the next day, ignored the worsening swelling for a week, and ended up with permanent damage. He sues the EMT. What defense can the EMT raise?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "contributory negligence",
+   "topic_n": 31
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Crews cannot blame a patient for causing the emergency they were called to treat; liability turns on the care given after arrival.",
+    "The patient's pre-existing condition transfers all liability to his personal physician.",
+    "A patient who contributes to his own emergency automatically loses the right to recover any damages.",
+    "A delayed response is never negligent when the patient's own condition caused the call."
+   ],
+   "explanation": "Conduct that merely triggers the need for aid cannot be used as a contributory negligence defense; the care after arrival is what counts.",
+   "question": "A man suffered a stroke while driving and drifted onto a sidewalk. Responders mistook him for intoxicated, the first ambulance left without him, and his treatment was delayed. He sued only for the worsening caused by the delay, and the defense argued that his failure to control his high blood pressure made him partly at fault for his own outcome. What does this case illustrate about that defense?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "contributory negligence",
+   "topic_n": 31
+  },
+  {
+   "explanation": "A patient's own refusal of recommended care can become a legal defense, so document refusals, advice given, and the patient's capacity carefully — in that order: capacity first, then the risks explained, then medical control, then the signed, witnessed record.",
+   "format": "build-list",
+   "options": [
+    "Obtain the patient's refusal and document his capacity, the advice given, and any witnesses",
+    "Assess the patient's decision-making capacity",
+    "Involve medical control and make one more effort to persuade the patient to accept transport",
+    "Explain the risks of refusing, including the risk of death, and the benefits of transport"
+   ],
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "A competent patient is refusing care, and the crew wants a record that will stand up if the refusal is ever litigated. Put the crew's steps in order.",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "contributory negligence",
+   "topic_n": 31
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "depositions",
+    "emergency medical care",
+    "HIPAA",
+    "Good Samaritan laws"
+   ],
+   "explanation": "depositions: Oral questions asked of parties and witnesses under oath.",
+   "question": "Which term is defined as: Oral questions asked of parties and witnesses under oath.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "depositions",
+   "topic_n": 32
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "A deposition",
+    "An affidavit",
+    "A subpoena",
+    "An interrogatory"
+   ],
+   "explanation": "A deposition is sworn testimony taken before trial — spoken questions and answers, recorded word for word, with cross-examination. Written questions answered under oath are interrogatories instead.",
+   "question": "In a lawsuit, an EMT is ordered to appear at a law office, swear an oath, and answer the opposing attorney's questions out loud while a recorder types every word, with follow-up questions allowed. This sworn pre-trial session is called:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "depositions",
+   "topic_n": 32
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Deposition answers can be corrected freely at trial if they conflict with the run report.",
+    "A deposition is informal, so minor differences from the run report carry no weight.",
+    "Your deposition will be compared line by line with your run report; the two must match.",
+    "Only the medical director's testimony is compared against the run report, not the EMT's."
+   ],
+   "explanation": "Deposition testimony is sworn evidence, and any conflict with the run report undermines the provider's credibility.",
+   "question": "An EMT attempted to resuscitate a 66-year-old woman in cardiac arrest, and the family later alleged he intubated her esophagus instead of her trachea, causing her death. The appellate court decided the case largely on the facts the EMT gave under oath before trial, describing how he prepared the patient and visualized the airway. What is the key lesson about that sworn testimony?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "depositions",
+   "topic_n": 32
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Depositions are only a formality and are rarely used to resolve a case.",
+    "Only the patient's family can be deposed in a wrongful-death case.",
+    "Depositions often decide EMS cases before trial, so prepare by reviewing the run report, protocols, and scene details in advance.",
+    "Cases are decided at trial, so deposition answers do not need preparation."
+   ],
+   "explanation": "Sworn deposition testimony can supply the entire factual record on which an EMS case is resolved before trial.",
+   "question": "Two paramedics transported a 330-pound patient from a hospital to a nursing facility when the gurney tipped on a sidewalk turn and the patient fell face down, dying weeks later. Both crew members gave sworn testimony describing the straps, the sidewalk, and how the patient shifted his weight, and the court resolved the case on that record without a trial. What does this show about depositions?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "depositions",
+   "topic_n": 32
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "bioethics",
+    "chain of evidence",
+    "algor mortis",
+    "compensatory damages"
+   ],
+   "explanation": "compensatory damages: Damages awarded in a civil lawsuit that are intended to restore the plaintiff to the same condition that he or she was in prior to the incident complained about in the lawsuit.",
+   "question": "Which term is defined as: Damages awarded in a civil lawsuit that are intended to restore the plaintiff to the same condition that he or she was in prior to the incident complained about in the lawsuit.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "compensatory damages",
+   "topic_n": 33
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Neither — awards never restore anything",
+    "The $80,000 covering bills and lost wages",
+    "The $50,000 added to punish the agency",
+    "Both amounts — every part of an award restores the patient"
+   ],
+   "explanation": "Compensatory damages are intended to restore the plaintiff to the same condition he or she was in prior to the incident — repaying losses like medical bills and lost wages. Money added to punish the defendant is punitive damages, a separate part of the award.",
+   "question": "A jury awards an injured patient $80,000 for hospital bills and lost wages, plus an additional $50,000 specifically to punish the agency for reckless conduct. Which part of the award is meant to restore the patient to the condition he was in before the incident?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "compensatory damages",
+   "topic_n": 33
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "They are nominal damages, awarded because the actual losses could not be proven.",
+    "They are statutory damages, set at fixed amounts by state law for airway errors.",
+    "They are punitive damages, itemized to punish the agency for the misplaced tube.",
+    "They are compensatory damages, itemized to restore the losses — earnings, household services, and companionship — caused by her death."
+   ],
+   "explanation": "Each item compensates an actual loss from the death, which is the purpose of compensatory damages.",
+   "question": "A 20-year-old woman collapsed at home about a week after giving birth prematurely. Paramedics intubated her, hospital staff found the tube incorrectly placed, and she died the same day. A jury awarded $6 million, itemized as $1.68 million for pain and suffering, $873,193 for lost future earnings, and $2 million to her child for loss of services and companionship. How are these damages best described?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "compensatory damages",
+   "topic_n": 33
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Compensatory damages are capped at a lower amount for scheduled non-emergency transports.",
+    "A patient's age limits the damages a jury can award for transport injuries.",
+    "Wheelchair securement is the sending facility's responsibility, not the transport crew's.",
+    "Secure every wheelchair and stretcher patient; 'non-emergency' transports generate the same compensatory liability as 911 calls."
+   ],
+   "explanation": "The award compensated her injury, surgery, and lost mobility, and routine transports carry the same liability as emergency calls.",
+   "question": "An 81-year-old woman was being transported from a doctor's appointment back to her nursing home when her unsecured wheelchair slid during a hard brake and she was pressed against a metal barrier, suffering leg fractures that required surgery and a major loss of mobility. A jury awarded her $2.45 million. What lesson does this case teach about non-emergency transports?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "compensatory damages",
+   "topic_n": 33
+  },
+  {
+   "explanation": "False imprisonment is the confinement of a person without legal authority or the person's consent. Implied consent, a valid involuntary hold, and restraining a patient who is endangering others supply the legal authority the other cases lack.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "A competent patient demands to be let out at a safe intersection; the crew locks the doors and drives on to the hospital"
+    },
+    {
+     "label": 1,
+     "text": "An unconscious trauma patient is transported under implied consent"
+    },
+    {
+     "label": 1,
+     "text": "A patient is transported on a valid involuntary psychiatric hold"
+    },
+    {
+     "label": 0,
+     "text": "A competent adult with a minor ankle injury is strapped to the stretcher and taken in because 'policy says everyone goes'"
+    },
+    {
+     "label": 1,
+     "text": "A violent patient who is actively endangering the crew is restrained"
+    },
+    {
+     "label": 0,
+     "text": "A competent asthma patient who refused intubation and tried to leave is held in four-point restraints and treated anyway"
+    }
+   ],
+   "labels": [
+    "False imprisonment",
+    "Lawful confinement or transport"
+   ],
+   "question": "Label each transport or confinement. The labels are reused: each one either is false imprisonment — confinement without legal authority or consent — or is lawful.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "false imprisonment",
+   "topic_n": 34
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Abandonment",
+    "Assault",
+    "Libel",
+    "False imprisonment"
+   ],
+   "explanation": "False imprisonment is the confinement of a person without legal authority or the person's consent. A competent patient who demands release can't simply be locked in and carried on against his will.",
+   "question": "A competent, alert patient being transported changes his mind and repeatedly demands to be let out at a safe intersection. The crew locks the doors, ignores him, and drives on to the hospital. What claim does this confinement support?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "false imprisonment",
+   "topic_n": 34
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Responders may restrain a refusing patient whenever they believe transport is in his best interest.",
+    "False imprisonment only applies when a patient is held for more than 24 hours.",
+    "Without a valid hold, danger to self or others, or incapacity, restraining a refusing competent adult can be false imprisonment.",
+    "Any patient who reports chest pain loses the right to refuse transport."
+   ],
+   "explanation": "He was confined and transported without legal authority and without his consent, which is the core of false imprisonment.",
+   "question": "A man with chest pain at work felt fine, worried about cost, and tried to refuse further care. Firefighters and ambulance personnel tackled him, strapped him to a gurney when he tried to walk away, and transported him against his will; at the hospital a doctor found nothing wrong. A federal judge let his false imprisonment claim go to a jury. Why?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "false imprisonment",
+   "topic_n": 34
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "A patient who initially seeks care gives implied consent to all later treatment.",
+    "Restraints applied in a hospital can never support a false imprisonment claim.",
+    "A competent adult may refuse even life-saving care; restraining and treating over that refusal risks false imprisonment liability.",
+    "In a true emergency, a competent patient's refusal can always be overridden by staff."
+   ],
+   "explanation": "A competent patient's refusal cannot simply be overridden in an emergency; confinement without consent is false imprisonment.",
+   "question": "A 29-year-old woman came to a hospital during a severe asthma attack, refused intubation, and tried to leave. Staff apprehended her, placed her in four-point restraints, and intubated her about 45 minutes later over her vigorous objections. The state's highest court held the jury instructions on refusal and false imprisonment were erroneous. What principle does this case establish?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "false imprisonment",
+   "topic_n": 34
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "negligence per se",
+    "proximate causation",
+    "rigor mortis",
+    "punitive damages"
+   ],
+   "explanation": "proximate causation: When a person who has a duty abuses it, and causes harm to another individual, the EMT, the agency, and/or the medical director may be sued for negligence.",
+   "question": "Which term is defined as: When a person who has a duty abuses it, and causes harm to another individual, the EMT, the agency, and/or the medical director may be sued for negligence.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "proximate causation",
+   "topic_n": 35
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "His error didn't cause the broken leg — an unrelated event intervened, breaking the chain between his breach and that injury",
+    "Ambulance crashes can never be part of a lawsuit",
+    "Any mistake on a call makes him liable for everything that happens afterward",
+    "The patient caused the crash by requesting transport"
+   ],
+   "explanation": "Proximate causation asks whether the harm actually flowed from the provider's breach. The EMT's unsecured armboard explains the lost IV, but the broken leg came from an unrelated crash — the causal chain to that injury is broken.",
+   "question": "An EMT forgets to secure a patient's armboard, and the patient's IV pulls out — a minor problem. Minutes later, an unrelated driver runs a red light and strikes the ambulance, breaking the patient's leg. In the lawsuit over the broken leg, what is the EMT's strongest argument?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "proximate causation",
+   "topic_n": 35
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The claim failed because the woman did not suffer any actual damages.",
+    "The claim failed because dispatchers owe no duty to callers requesting an ambulance.",
+    "The claim failed because governmental agencies cannot be sued for negligence.",
+    "Even with a duty and a breach, the claim failed on proximate causation: the city's conduct was not a proximate cause of her injuries."
+   ],
+   "explanation": "Causation is a separate element of negligence that the plaintiff must prove, apart from duty and breach.",
+   "question": "City 911 dispatchers twice refused to send an ambulance to a woman in labor. She was seriously injured in a car crash while being driven to the hospital, and her baby died after delivery. She sued the city for negligence, but the state supreme court ruled against her. Why did the claim fail?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "proximate causation",
+   "topic_n": 35
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Proximate cause can never be based on something a provider failed to do.",
+    "Foreseeable patient behavior creates a duty to act; failing to restrain a patient who announces she will jump can be the proximate cause of her death.",
+    "A patient's own decision to jump always breaks the chain of causation for the crew.",
+    "Talk-down techniques alone satisfy the duty of care for a patient threatening to jump."
+   ],
+   "explanation": "The court treated the failure to restrain as a proximate cause because the harm was foreseeable and flowed directly from the breach.",
+   "question": "A patient with a psychological disorder repeatedly tried to leave a moving ambulance, unbuckled her stretcher belts, and said she would jump. The paramedics used talk-down techniques but did not physically restrain her; she opened the rear door, jumped, and died. A jury found for the family, and the appeals court rejected the agency's argument on proximate cause. What does this case teach?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "proximate causation",
+   "topic_n": 35
+  }
+ ]
+}

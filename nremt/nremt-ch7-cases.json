@@ -1,0 +1,469 @@
+{
+  "questions": [
+    {
+      "topic": "Aging changes and falls",
+      "topic_n": 1,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "You are called to an assisted-living facility where a 72-year-old woman has fallen and was found on the bathroom floor. The nurse tells you she takes several medications. As you think through what most likely brought her down, which of the following is the LEAST likely cause of her fall?",
+      "choices": [
+        "Hypotension",
+        "Balance problems",
+        "Muscle weakness",
+        "Hypertension"
+      ],
+      "answer": 3,
+      "explanation": "Balance problems, muscle weakness, and low blood pressure are all common reasons an older adult falls. High blood pressure by itself is not a typical cause of a fall."
+    },
+    {
+      "topic": "Aging changes and falls",
+      "topic_n": 1,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "The nurse hands you the list of several medications this 72-year-old takes. Why does that list matter when you are trying to figure out why she fell?",
+      "choices": [
+        "Her medications only matter once she reaches the hospital, not during your assessment",
+        "Side effects from some medications can cause weakness, dizziness, or a drop in blood pressure, any of which can bring on a fall",
+        "A patient on several medications almost never falls for a medical reason",
+        "The medication list tells you her pupils will be fixed and dilated"
+      ],
+      "answer": 1,
+      "explanation": "Many medications older adults take can cause weakness, dizziness, or hypotension as side effects. Knowing what she takes and what those drugs can do helps you understand what caused the fall."
+    },
+    {
+      "topic": "Aging changes and falls",
+      "topic_n": 1,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "You shine your penlight into the 72-year-old patient's eyes as part of your assessment. What should you expect to find in a patient her age?",
+      "choices": [
+        "A vision deficit",
+        "Fixed, dilated pupils",
+        "A slower pupillary reaction than you would see in a younger adult",
+        "Unequal pupils"
+      ],
+      "answer": 2,
+      "explanation": "Aging slows the pupils' response to light, so a slower pupillary reaction is expected in an older adult. Fixed, dilated, or unequal pupils would point to something else going on."
+    },
+    {
+      "topic": "Aging changes and falls",
+      "topic_n": 1,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "While you work, the nurse mentions this patient has been sleeping poorly since she became ill. Changes in sleep patterns can be a consequence of age-related illness in which body system?",
+      "choices": [
+        "Nervous system",
+        "Renal system",
+        "Sensory system",
+        "Endocrine system"
+      ],
+      "answer": 0,
+      "explanation": "Sleep pattern changes are tied to the nervous system, so age-related illness affecting that system can disturb an older adult's sleep."
+    },
+    {
+      "format": "options-table",
+      "question": "You are interviewing a 72-year-old who understands you but answers slowly. Three of the approaches below are appropriate for communicating with an older adult, and two are not. Classify each approach.",
+      "columns": [
+        "Appropriate with an older adult",
+        "Not appropriate"
+      ],
+      "rows": [
+        {
+          "text": "Give her extra time to respond before repeating or rephrasing the question",
+          "answer": 0
+        },
+        {
+          "text": "Speak as loudly as you can so she hears every word",
+          "answer": 1
+        },
+        {
+          "text": "Face her, speak clearly at a normal pace, and avoid rushing her",
+          "answer": 0
+        },
+        {
+          "text": "Direct all of your questions to the nurse instead of to her",
+          "answer": 1
+        },
+        {
+          "text": "Allow pauses and let her finish before moving on to the next question",
+          "answer": 0
+        }
+      ],
+      "explanation": "It may simply take an older adult more time to respond to your questions. Giving her that time — facing her, speaking clearly at a normal pace, and letting her finish — works far better than shouting at her or talking around her by directing your questions to someone else.",
+      "source": "Assessment in Action — Chapter 7",
+      "topic": "Communication and psychosocial issues",
+      "topic_n": 2
+    },
+    {
+      "topic": "Communication and psychosocial issues",
+      "topic_n": 2,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "As you talk, the patient mentions that several of her friends have died this year and that her health care bills keep climbing. Which set of issues is she describing, the kind people commonly deal with in late adulthood?",
+      "choices": [
+        "Isolation, depression, grief over losing friends and loved ones, and the rising cost of health care",
+        "Separation anxiety and fear of strangers",
+        "Peer pressure and struggles over identity at school",
+        "Worry about toilet training and starting preschool"
+      ],
+      "answer": 0,
+      "explanation": "Late adulthood commonly brings rising health care costs, facing mortality, the death of friends and loved ones, isolation, and depression."
+    },
+    {
+      "topic": "Life expectancy and care of older adults",
+      "topic_n": 3,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "Two patients in their seventies can have very different vital signs. Which of the following represents a potentially controllable or changeable factor affecting vital signs in older adults?",
+      "choices": [
+        "The patient's immune system",
+        "The patient's cardiovascular system",
+        "The patient's diet",
+        "The overall health of the patient"
+      ],
+      "answer": 3,
+      "explanation": "Of these factors, the patient's overall health is the one that can be maintained or changed over time and influences vital sign values in older adults."
+    },
+    {
+      "topic": "Life expectancy and care of older adults",
+      "topic_n": 3,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "This patient lives in an assisted-living facility, but thinking about older adults across the United States as a whole, who provides the most care for them?",
+      "choices": [
+        "Family members",
+        "Home health nurses",
+        "Nursing homes",
+        "Assisted-living facilities"
+      ],
+      "answer": 0,
+      "explanation": "Despite all of the professional care options, family members provide the most care for older adults in the United States."
+    },
+    {
+      "topic": "Life expectancy and care of older adults",
+      "topic_n": 3,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "Your patient is 72 and still living fairly independently. Which of the following is one of the things that shapes how long a person is expected to live?",
+      "choices": [
+        "The color of their eyes",
+        "The number of siblings they grew up with",
+        "The country they were born in and the public health advances of that era",
+        "Their blood type"
+      ],
+      "answer": 2,
+      "explanation": "Life expectancy is shaped by the year you were born and the country you live in, which carry public health advances, diet, exercise attitudes, and access to medical care with them. Overall health, medical conditions, and medications also contribute."
+    },
+    {
+      "topic": "Life expectancy and care of older adults",
+      "topic_n": 3,
+      "source": "Assessment in Action — Chapter 7",
+      "question": "Facilities like this assisted-living home keep opening across the country. Why is there an increased need for additional extended care facilities?",
+      "choices": [
+        "Hospitals no longer admit older adult patients",
+        "The large baby boom generation, born in the 1940s through the 1960s, has aged into older adulthood",
+        "Older adults no longer have family members to care for them",
+        "Medicare requires all older adults to live in a facility"
+      ],
+      "answer": 1,
+      "explanation": "The baby boom of the 1940s through the 1960s produced a large generation that has now reached older adulthood, increasing the number of older adults and the need for extended care facilities."
+    },
+    {
+      "topic": "Infant assessment",
+      "topic_n": 4,
+      "source": "Case Study — Chapter 7",
+      "question": "You and your partner are at a rural home during an influenza epidemic. You start with the 9-month-old boy: he is breathing at 60 breaths/min, his brachial pulse is 152 beats/min, his SpO2 is 96%, his temperature is 100.6°F, and he has not been taking much formula. Normal for his age is a respiratory rate of 25–50 and a heart rate of 100–160. Which statement best fits what you found?",
+      "choices": [
+        "His respiratory rate of 60 is above the normal infant range, while his heart rate of 152 is high but still within normal limits — and a temperature of 100.6°F is significant in an infant whose immune system is not fully developed",
+        "All of his vital signs are within normal limits for a 9-month-old",
+        "His heart rate of 152 is dangerously high and is the most concerning finding",
+        "A temperature of 100.6°F is too low to mean anything at his age"
+      ],
+      "answer": 0,
+      "explanation": "His respiratory rate of 60 is above the normal infant range of 25–50, but his heart rate, although high, is still within the normal 100–160 range. Even a modest fever is significant in an infant because his immune system is not fully developed."
+    },
+    {
+      "topic": "Infant assessment",
+      "topic_n": 4,
+      "source": "Case Study — Chapter 7",
+      "question": "As you watch the 9-month-old breathe, his belly rises and falls noticeably with each breath. You see no retractions and his color looks fine. Why does he breathe this way?",
+      "choices": [
+        "His lungs are too immature to move any air on their own",
+        "He is tiring out and going into respiratory failure",
+        "Something is partially blocking his airway",
+        "Infants depend on the diaphragm much more than older children and adults, and with a less rigid, more horizontal rib cage the abdomen normally moves with each breath"
+      ],
+      "answer": 3,
+      "explanation": "Infants have a less rigid, more horizontal rib cage and depend on their diaphragm, so the abdomen commonly moves with ventilations. Unless it comes with retractions, poor color, or other distress signs, belly breathing is considered normal for an infant."
+    },
+    {
+      "format": "build-list",
+      "question": "Put these gross motor milestones in the order a typically developing infant reaches them, from earliest to latest.",
+      "options": [
+        "Sits without support",
+        "Takes her first steps walking alone",
+        "Holds her head up steadily when held upright",
+        "Pulls herself up to a standing position",
+        "Rolls over from her stomach to her back"
+      ],
+      "order": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "explanation": "Development runs from the head down. An infant first holds her head up steadily (about 2 to 3 months), then rolls over (about 4 to 5 months), sits without support (about 6 to 8 months), pulls herself up to stand (about 9 to 10 months), and finally takes her first steps walking alone (about 12 months). Knowing the order helps you spot an infant whose development is behind.",
+      "source": "Case Study — Chapter 7",
+      "topic": "Infant assessment",
+      "topic_n": 4
+    },
+    {
+      "topic": "Toddler and adolescent assessment",
+      "topic_n": 5,
+      "source": "Case Study — Chapter 7",
+      "question": "Next you check the 3-year-old sister. She cries and tries to hide when you approach, but settles once her mother holds her, you talk quietly, and you let her hold your stethoscope. Her respirations are 28 and regular and her heart rate is 120; normal for a toddler is 20–30 breaths/min and 90–150 beats/min. What do you make of her?",
+      "choices": [
+        "Her vital signs are dangerously abnormal and she needs to go right now",
+        "Her crying and hiding mean her mental status is altered",
+        "Her vital signs are within the normal range for her age, and being shy and tearful with strangers is normal toddler behavior",
+        "Her heart rate of 120 is too slow for a toddler"
+      ],
+      "answer": 2,
+      "explanation": "Her respiratory rate and heart rate both fall within the normal toddler ranges. Toddlers may still be shy with strangers and cry easily, but they often respond to being talked to quietly and can answer simple questions."
+    },
+    {
+      "topic": "Toddler and adolescent assessment",
+      "topic_n": 5,
+      "source": "Case Study — Chapter 7",
+      "question": "The 14-year-old sister is self-conscious about your exam, so her mother stays in the room. Her lung sounds are clear, though she has a cough and nasal congestion; her pulse is 82, respirations 22, blood pressure 94/60, and temperature 101°F, and she says she aches all over and feels awful. She is developing breasts, has started menstruating, has acne, and has had a growth spurt this year. How do you sum up her findings?",
+      "choices": [
+        "Nothing here is significantly abnormal for her — a slightly fast respiratory rate and a fever fit a respiratory infection like the flu, and the breast development, menstruation, growth spurt, and acne are normal puberty changes",
+        "Her blood pressure of 94/60 means she is in shock",
+        "Breast development and menstruation at 14 are delayed and abnormal",
+        "Her clear lung sounds rule out any illness"
+      ],
+      "answer": 0,
+      "explanation": "Although she is slightly tachypneic and has a fever, those findings are not unusual for a patient with a respiratory infection such as the flu, and the physical changes described are normal puberty changes for an adolescent."
+    },
+    {
+      "topic": "Toddler and adolescent assessment",
+      "topic_n": 5,
+      "source": "Case Study — Chapter 7",
+      "question": "You have now assessed both the toddler and the adolescent. Neither has significantly abnormal vital signs or lung findings, and each one's mental status looks appropriate for her age group. There is only one ambulance and sicker patients to move. What is the right call for these two girls?",
+      "choices": [
+        "Transport both of them — any child with a fever has to go",
+        "Transport the toddler only, because she cried when you approached",
+        "Transport the adolescent only, because her temperature is the higher of the two",
+        "Neither of them needs to be transported at this time; they can stay home while you take the patients who truly need the hospital"
+      ],
+      "answer": 3,
+      "explanation": "Because neither the toddler nor the adolescent is showing significantly abnormal vital signs or lung findings, and their mental status is appropriate for their age groups, neither needs transport to the hospital at this time."
+    },
+    {
+      "topic": "Older adult respiratory illness",
+      "topic_n": 6,
+      "source": "Case Study — Chapter 7",
+      "question": "Your partner fills you in on the 71-year-old grandmother: she seems very confused and responds very slowly to simple questions, her respiratory rate is 32, heart rate 110, blood pressure 152/90, SpO2 88%, and her cough is weak. Which interpretation fits her best?",
+      "choices": [
+        "Her blood pressure of 152/90 is the emergency and explains everything else",
+        "Her confusion most likely reflects hypoxia given the 88% saturation, alongside her fast breathing and fast heart rate — and her blood pressure may be near her normal, since many older adults have hypertension",
+        "Every one of her vital signs is normal for a 71-year-old",
+        "Her slow answers are just normal aging and need no attention"
+      ],
+      "answer": 1,
+      "explanation": "She has altered mental status, most likely due to hypoxia as indicated by her low oxygen saturation, and she also has tachypnea and tachycardia. Her blood pressure, although a little high, may be in the normal range for her, as many older adults have hypertension."
+    },
+    {
+      "topic": "Older adult respiratory illness",
+      "topic_n": 6,
+      "source": "Case Study — Chapter 7",
+      "question": "The grandmother is admitted with pneumonia while the younger members of the same household shake off the same flu. Why is an older adult like her more likely to develop pneumonia than the younger people in the family?",
+      "choices": [
+        "Older adults have stronger cough and gag reflexes that push germs deeper into the lungs",
+        "Their white blood cells become more aggressive at fighting infection with age",
+        "Aging weakens immune defenses, and the lungs change too — less respiratory muscle strength, fewer cilia, and weaker cough and gag reflexes make it harder to clear the airway",
+        "Their vital capacity increases with age, so their lungs trap more germs"
+      ],
+      "answer": 2,
+      "explanation": "Older adults have decreased immune function and white blood cells that are less aggressive at fighting infection. Vital capacity falls with decreased respiratory muscle mass and strength, decreased alveolar surface area, and a stiffening thoracic cage; fewer cilia and weaker cough and gag reflexes make clearing the airway harder and raise the risk of aspiration, especially alongside chronic disease like her COPD."
+    },
+    {
+      "format": "dd-sort",
+      "question": "Each description below shows a newborn reflex at work. Sort each description to the reflex it demonstrates.",
+      "targets": [
+        "Moro reflex",
+        "Rooting reflex",
+        "Palmar grasp reflex"
+      ],
+      "items": [
+        {
+          "text": "A loud noise startles the baby; her arms fling out wide with fingers spread, then come back in toward her body",
+          "target": 0
+        },
+        {
+          "text": "You stroke the baby's cheek; she turns her head toward your finger",
+          "target": 1
+        },
+        {
+          "text": "A finger placed in the baby's palm is gripped tightly as her fingers curl around it",
+          "target": 2
+        },
+        {
+          "text": "The baby is jostled suddenly; her arms extend out to the sides before flexing back in",
+          "target": 0
+        },
+        {
+          "text": "Touching the corner of the baby's mouth makes her turn and search, ready to suck",
+          "target": 1
+        },
+        {
+          "text": "Pressure against the palm makes the newborn's hand close in a grip",
+          "target": 2
+        }
+      ],
+      "explanation": "The Moro reflex is the startle response: a loud noise or sudden jostling makes the newborn's arms fling out wide with fingers spread, then come back in toward the body. The rooting reflex makes her turn her head toward a stroked cheek or the corner of her mouth, searching to suck. The palmar grasp reflex makes her fingers curl tightly around anything pressed into her palm.",
+      "source": "Flashcards — Chapter 7",
+      "topic": "Infant assessment",
+      "topic_n": 4
+    },
+    {
+      "topic": "Infant assessment",
+      "topic_n": 4,
+      "source": "Flashcards — Chapter 7",
+      "question": "You want to check the newborn response that makes an infant grip something placed against her palm. Which action on your part tests for it?",
+      "choices": [
+        "Stroke the infant's lips and watch for sucking",
+        "Make a sudden loud noise near the infant",
+        "Place your gloved finger into the infant's palm",
+        "Stroke the infant's cheek and watch whether she turns toward it"
+      ],
+      "answer": 2,
+      "explanation": "The palmar grasp reflex is tested by placing an object — here, your gloved finger — into the infant's palm; the normal response is for her fingers to curl tightly around it and hold on. Stroking the lips tests the sucking reflex, a loud noise tests the Moro (startle) reflex, and stroking the cheek tests rooting."
+    },
+    {
+      "topic": "Infant assessment",
+      "topic_n": 4,
+      "source": "Flashcards — Chapter 7",
+      "question": "A first-time mother is worried because she can feel a soft, flat spot on top of her 5-month-old's head where the skull bones do not seem to meet. There is no injury and the baby is acting normally. What should you do?",
+      "choices": [
+        "Reassure her that this is a normal finding — a soft spot where the skull has not yet fused — and that it typically closes by about 18 months",
+        "Cover the spot with a rigid dressing to protect the brain until you reach the hospital",
+        "Treat it as a depressed skull fracture and immobilize the baby's head and neck",
+        "Treat it as dangerous pressure building inside the skull and transport emergently"
+      ],
+      "answer": 0,
+      "explanation": "The soft spots are the fontanelles, areas where the infant's skull has not yet fused together. They are a normal finding at 5 months and usually disappear at approximately 18 months of age — so the right move is reassurance, not dressings, immobilization, or an emergency workup."
+    },
+    {
+      "topic": "Life span stages and development",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 7",
+      "question": "You are called to assess a 4-year-old girl who fell off a porch step. Knowing which life span stage she is in helps you pitch your approach and your questions at her level. She falls in which stage?",
+      "choices": [
+        "Infant — 1 month to 1 year",
+        "Toddler — 1 to 3 years",
+        "School age — 6 to 12 years",
+        "Preschooler — 3 to 6 years"
+      ],
+      "answer": 3,
+      "explanation": "A 4-year-old is a preschooler. The stages run in order: neonate (birth to 1 month), infant (1 month to 1 year), toddler (1 to 3 years), preschooler (3 to 6 years), school age (6 to 12 years), and adolescent (12 to 18 years). Matching the stage to the child's age tells you what cooperation and communication to expect."
+    },
+    {
+      "topic": "Life span stages and development",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 7",
+      "question": "Your patient is 45 years old. For life span development purposes — the body changes and health risks you would expect at his age — he falls in which stage?",
+      "choices": [
+        "Early adult — 19 to 40 years",
+        "Middle adult — 41 to 60 years",
+        "Older adult — 61 years and older",
+        "Adolescent — 12 to 18 years"
+      ],
+      "answer": 1,
+      "explanation": "At 45, the patient is a middle adult: early adult runs 19 to 40 years, middle adult 41 to 60 years, and older adult 61 years and older. Knowing the stage frames what development and health changes are normal for his age."
+    },
+    {
+      "topic": "Life span stages and development",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 7",
+      "question": "A 9-year-old tells you he would never cheat on a test because his teacher and his friends would think badly of him, and he wants them to see him as a good kid. His thinking is driven mainly by how the people around him would judge him. This is an example of:",
+      "choices": [
+        "Preconventional reasoning",
+        "Trust versus mistrust",
+        "Conventional reasoning",
+        "Postconventional reasoning"
+      ],
+      "answer": 2,
+      "explanation": "Looking for approval from peers and society is conventional reasoning. Preconventional reasoning is acting almost purely to avoid punishment or get what you want, and postconventional reasoning is basing decisions on your own conscience."
+    },
+    {
+      "format": "options-table",
+      "question": "An infant in the trust versus mistrust stage (birth to about 18 months) learns whether the world is reliable from how her days go. Three of the patterns below build trust, and two build mistrust. Classify each pattern.",
+      "columns": [
+        "Builds trust",
+        "Builds mistrust"
+      ],
+      "rows": [
+        {
+          "text": "Regular feeding times and a steady daily routine",
+          "answer": 0
+        },
+        {
+          "text": "The same caregivers caring for her day after day",
+          "answer": 0
+        },
+        {
+          "text": "Crying left unanswered for long stretches, with needs met unpredictably",
+          "answer": 1
+        },
+        {
+          "text": "Comforting that comes promptly when she is hungry, wet, or frightened",
+          "answer": 0
+        },
+        {
+          "text": "Care that changes from day to day with no predictable pattern",
+          "answer": 1
+        }
+      ],
+      "explanation": "When an infant's world is planned, organized, and routine — regular feeding times, the same caregivers day after day, and comforting that comes when she needs it — she learns to trust her caregivers. Unpredictable care, with needs left unmet for long stretches, teaches mistrust instead.",
+      "source": "Flashcards — Chapter 7",
+      "topic": "Life span stages and development",
+      "topic_n": 7
+    },
+    {
+      "topic": "Body systems and injury terms",
+      "topic_n": 8,
+      "source": "Flashcards — Chapter 7",
+      "question": "A 68-year-old man tells you his doctor has warned him for years about plaque slowly narrowing the arteries of his heart. Now he gets chest pain whenever he climbs stairs, and it eases off when he sits down and rests. Why does the pain show up with exertion but not at rest?",
+      "choices": [
+        "The plaque has completely sealed the artery, so no blood reaches the heart muscle at any time",
+        "The narrowed artery leaks blood into the chest whenever his heart beats faster",
+        "The pain comes from the plaque pressing on nerves in the chest wall",
+        "The narrowed arteries can pass enough blood for a resting heart, but they cannot increase flow to meet a harder-working heart's demand"
+      ],
+      "answer": 3,
+      "explanation": "That narrowing is atherosclerosis — cholesterol and calcium building up inside the walls of the arteries, forming plaque that partially blocks blood flow. At rest the narrowed vessels still deliver enough, but when exertion makes the heart work harder, flow cannot rise to match demand and the starved muscle hurts. A completely sealed artery would cause pain that does not ease with rest."
+    },
+    {
+      "topic": "Body systems and injury terms",
+      "topic_n": 8,
+      "source": "Flashcards — Chapter 7",
+      "question": "A man with long-standing kidney disease now needs dialysis three times a week because too few of his kidneys' tiny filtering units still work. The machine is doing the job of the:",
+      "choices": [
+        "Alveoli",
+        "Nephrons",
+        "Fontanelles",
+        "Cilia"
+      ],
+      "answer": 1,
+      "explanation": "The nephrons are the basic filtering units in the kidneys; when too few of them work, waste and fluid build up in the blood and dialysis has to do the filtering instead. Alveoli are the air sacs of the lungs, cilia are tiny hair-like structures that move mucus, and fontanelles are the soft spots of an infant's skull."
+    },
+    {
+      "topic": "Body systems and injury terms",
+      "topic_n": 8,
+      "source": "Flashcards — Chapter 7",
+      "question": "You are ventilating a small child with a bag-valve mask during a resuscitation. Squeezing the bag too hard or too fast can injure her lungs with excess pressure. To avoid that pressure injury, you should:",
+      "choices": [
+        "Squeeze the bag as hard as you can so plenty of air gets in with every breath",
+        "Ventilate as fast as possible, since small children need volume quickly",
+        "Squeeze just enough to make the chest rise, giving slow, gentle ventilations",
+        "Hold each squeeze for several seconds so the lungs fully inflate every time"
+      ],
+      "answer": 2,
+      "explanation": "Barotrauma is injury caused by pressure to enclosed body surfaces — in the lungs, from ventilating with excessive pressure. It is a particular risk in small children, and the defense is gentle technique: squeeze only until the chest rises, at a controlled rate."
+    }
+  ]
+}

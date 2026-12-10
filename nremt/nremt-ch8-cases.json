@@ -1,0 +1,708 @@
+{
+  "questions": [
+    {
+      "question": "You are 200 yards into the woods where a tree fell on a 42-year-old man. The trunk is still across his upper legs and pelvis, and bystanders are jacking it up. The moment the tree is lifted clear, you need to get him out from under it fast, before it can shift or settle back. What is the best way to remove him at that moment?",
+      "choices": [
+        "Power lift",
+        "Clothes drag",
+        "Extremity lift",
+        "Direct ground lift"
+      ],
+      "answer": 1,
+      "explanation": "He has to be dragged clear of the load immediately, and the clothes drag lets you pull him out by his clothing without first positioning a board or lifting him. Lifting techniques would take time he does not have under a jacked-up tree.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Emergency moves and drags",
+      "topic_n": 1
+    },
+    {
+      "question": "You arrive at a house fire and find a patient down just inside the doorway, with smoke conditions getting worse by the second. There is no time to assess or treat her where she lies — you grab her and pull her out to the yard first. A move like this, dragging a patient from a dangerous scene before assessment and care, is called a(n):",
+      "choices": [
+        "Direct ground lift",
+        "Extremity lift",
+        "Emergency move",
+        "Power lift"
+      ],
+      "answer": 2,
+      "explanation": "When the scene itself is the threat, the patient is dragged or pulled to safety before assessment and care begin — that is the definition of an emergency move. The other options are lifting techniques used once a patient can be handled normally.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Emergency moves and drags",
+      "topic_n": 1
+    },
+    {
+      "question": "While freeing the man pinned by the tree, you are pulling and lifting in awkward positions over rough ground. To protect your own back, the one body-mechanics rule you cannot break is to:",
+      "choices": [
+        "Keep your back straight",
+        "Keep your feet close together",
+        "Bend as far forward at the hips as possible",
+        "Keep your back curved so you can reach farther"
+      ],
+      "answer": 0,
+      "explanation": "A straight back keeps the lifting load on your legs and off your spine. Bending forward at the hips or rounding your back is exactly how providers get hurt.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Body mechanics and team lifting",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "Three of the statements below describe correct body mechanics for moving patients, and two describe incorrect mechanics. Classify each statement.",
+      "columns": [
+        "Correct body mechanics",
+        "Incorrect body mechanics"
+      ],
+      "rows": [
+        {
+          "text": "During a body drag, your elbows extend only just beyond the front of your torso",
+          "answer": 0
+        },
+        {
+          "text": "You bend from the waist to lift, keeping your legs straight",
+          "answer": 1
+        },
+        {
+          "text": "Your back stays locked and straight while you move a patient",
+          "answer": 0
+        },
+        {
+          "text": "You keep your feet close together so you can pivot during a lift",
+          "answer": 1
+        },
+        {
+          "text": "You lift with your leg muscles and keep the load close to your body",
+          "answer": 0
+        }
+      ],
+      "explanation": "Good body mechanics protect your back: keep your back locked and straight, lift with your legs, keep the load close to your body, and keep a wide, stable base with your feet apart. In a body drag, your elbows should extend just beyond the front of your torso — no farther; reaching out with fully extended, locked arms pulls the load away from your center of gravity and strains your back and shoulders. Bending at the waist and keeping your feet together both invite injury.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Body mechanics and team lifting",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient is secured on a backboard and you and your partner are about to lift it together. Which technique should you use to get the board up?",
+      "choices": [
+        "Lateral lift",
+        "Diamond carry",
+        "Power grip",
+        "Power lift"
+      ],
+      "answer": 3,
+      "explanation": "Lifting a backboard calls for the power lift: back upright, legs bent, and the lift done by straightening your legs. The power grip describes how you hold the handles, and the diamond carry is for carrying once the board is already up.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Body mechanics and team lifting",
+      "topic_n": 2
+    },
+    {
+      "question": "A crew that talks constantly during every lift — one person calling the count, everyone moving together — gets through the same heavy lifts with far fewer strained backs than a crew that just grabs and heaves. Why does that constant communication prevent provider injuries?",
+      "choices": [
+        "It lets the strongest provider take most of the weight",
+        "It coordinates everyone's lifting and carrying movements so the team moves as one",
+        "It removes the need for proper body mechanics",
+        "It speeds the move up so technique matters less"
+      ],
+      "answer": 1,
+      "explanation": "Communication works because it constantly coordinates your lifting and carrying movements with your team members, so nobody twists, jerks, or takes a sudden uneven share of the load. It never replaces body mechanics — it makes them possible as a team.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Body mechanics and team lifting",
+      "topic_n": 2
+    },
+    {
+      "question": "You are about to lift a patient with your partner, and you pause for ten seconds first. Which set of questions is the right one to run through before you lift?",
+      "choices": [
+        "Am I physically strong enough for this lift, is there room to get into a proper stance, and do I need additional personnel?",
+        "Is the patient going to cooperate, is the stretcher close enough, and is the route downhill?",
+        "Can I lift mostly with my back, are my feet together, and can we skip the count?",
+        "Is this an emergency move, is the board padded, and did someone call the hospital?"
+      ],
+      "answer": 0,
+      "explanation": "Before any lift you should ask whether you are physically strong enough, whether there is adequate room to get into the proper stance, and whether you need additional personnel. If any answer is wrong, fix it before you lift — not after someone is hurt.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Body mechanics and team lifting",
+      "topic_n": 2
+    },
+    {
+      "question": "You and your partner are about to lift a loaded stretcher. To keep the handle from rolling or slipping in your hands and to get the most secure hold, you should grip it by:",
+      "choices": [
+        "Wrapping your fingertips over the top of the handle, palm facing down",
+        "Holding the handle loosely so your hands can slide along it as you lift",
+        "Sliding your hand underneath the handle, palm facing up with the thumb extended, so the handle rests fully on your curved palm",
+        "Pinching the handle between your thumb and first two fingers"
+      ],
+      "answer": 2,
+      "explanation": "That palm-up, thumb-extended hold, with the underside of the handle resting fully on the curved palm and supported by the fingers and thumb, is the power grip — the strongest, most secure way to hold a stretcher handle. A fingertip or pinch hold can slip under load.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Body mechanics and team lifting",
+      "topic_n": 2
+    },
+    {
+      "question": "An alert patient is sitting on the floor of her apartment after a minor fall. She has no suspected spinal or extremity injuries, but she cannot stand on her own, and you need to move her onto the stretcher a few feet away. Which lift is appropriate here?",
+      "choices": [
+        "Direct ground lift",
+        "Power lift",
+        "Diamond carry",
+        "Extremity lift"
+      ],
+      "answer": 3,
+      "explanation": "The extremity lift fits this patient: she is sitting rather than lying flat, and with no suspected extremity or spinal injuries she can safely be lifted by her arms and legs. The direct ground lift is only for a patient lying supine on the ground, which she is not.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Lifts and carries",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "A man is lying flat on his back on the ground after collapsing. He has no suspected spinal injury, and three providers will move him onto the stretcher with a direct ground lift. Put the steps of the lift in order.",
+      "options": [
+        "On the second count, the providers stand together and carry him to the stretcher",
+        "The providers slide their arms under his neck and back, his hips, and his legs",
+        "On the leader's count, the providers lift him to their knees and roll him in toward their chests",
+        "The three providers kneel in a line on one side of the patient"
+      ],
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "explanation": "The direct ground lift fits a supine patient on the ground with no suspected spinal injury. The providers kneel in a line on one side of him, slide their arms under his neck and back, his hips, and his legs, then — on the leader's count — lift him to their knees and roll him in toward their chests. On the second count they stand together and carry him to the stretcher, moving as one even unit the whole way.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Lifts and carries",
+      "topic_n": 3
+    },
+    {
+      "question": "Back in the woods, the stretcher cannot be brought to the man who was pinned by the tree, so your four-person team has to carry him out on the backboard: one provider at the head, one at the foot, and one on each side, each side provider using one hand so everyone can face forward as they walk. This carry is the:",
+      "choices": [
+        "Diamond carry",
+        "Firefighter's carry",
+        "Direct carry",
+        "Emergency carry"
+      ],
+      "answer": 0,
+      "explanation": "One provider at the head, one at the foot, and one at each side using one hand so all four face forward is the diamond carry — the standard way to hand-carry a board when the stretcher cannot reach the patient.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Lifts and carries",
+      "topic_n": 3
+    },
+    {
+      "question": "The man in the woods had a tree fall across his pelvis and upper legs, and he reports tremendous pain in his right hip and thigh. He is not complaining of neck or back pain. Should spinal immobilization be part of his care?",
+      "choices": [
+        "Yes — every trauma patient gets immobilized no matter what",
+        "No — he is not reporting any neck or back pain",
+        "Yes — there is a significant mechanism of injury",
+        "No — there is no significant mechanism of injury"
+      ],
+      "answer": 2,
+      "explanation": "A tree falling on a patient is a significant mechanism of injury, and that alone is reason to consider spinal immobilization. A lack of neck or back pain does not clear him — pain and tingling can begin only after the initial shock of the incident wears off.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Spinal protection and extrication",
+      "topic_n": 4
+    },
+    {
+      "question": "A 54-year-old woman hit a pole at moderate speed. She was belted, the airbag deployed, the front-end damage is minor, and her only complaint is neck pain. She is stable, with no life-threatening injuries and no other findings on a rapid exam. What is your treatment priority for her?",
+      "choices": [
+        "Rapidly extricate her in under a minute before doing anything else",
+        "Safely and carefully remove her from the vehicle to the ambulance in a way that minimizes movement of her spine",
+        "Complete a full head-to-toe exam before moving her at all",
+        "Remove her neck from any support so she can show you where it hurts"
+      ],
+      "answer": 1,
+      "explanation": "Because she is stable with no immediate life threats, the priority is a careful removal that minimizes spinal movement — not speed, and not a prolonged exam in the seat. Rapid extrication is reserved for hazards or a deteriorating patient, neither of which she has yet.",
+      "source": "Case Study — Chapter 8",
+      "topic": "Spinal protection and extrication",
+      "topic_n": 4
+    },
+    {
+      "question": "To get that same patient out of her car safely — keeping her spine in alignment and keeping her balanced all the way to the stretcher — the resource that matters most is:",
+      "choices": [
+        "A second ambulance standing by",
+        "A physician riding along to direct the move",
+        "Extra oxygen equipment at the car door",
+        "Sufficient personnel, including firefighters if needed, to control the move"
+      ],
+      "answer": 3,
+      "explanation": "Safe removal takes enough hands: fellow crew members or additional personnel such as firefighters, so spinal alignment is maintained and the patient stays balanced during the move to the stretcher. Equipment cannot substitute for the people controlling her body.",
+      "source": "Case Study — Chapter 8",
+      "topic": "Spinal protection and extrication",
+      "topic_n": 4
+    },
+    {
+      "question": "Your partner is in the back seat holding the patient's head. Any movement makes her complain of severe pain in her neck and lower back, and she now reports tingling in her hands. What is the best way to get her out of the vehicle?",
+      "choices": [
+        "Apply a cervical collar and rely on it alone to stabilize her neck during the transfer",
+        "Use a cervical collar plus a short backboard or vest-type device, slide her out on a long backboard, and keep manual stabilization of her neck until she is fully secured on the stretcher",
+        "Log roll her sideways out of the door onto the ground",
+        "Use an extremity lift by her arms and legs to bring her out quickly"
+      ],
+      "answer": 1,
+      "explanation": "Her pain and tingling point to a possible cervical spine injury, so the move has to produce as little neck motion as possible: collar, a short backboard or vest-type device, a long backboard to slide her out, and manual stabilization the whole way. A collar alone cannot totally stabilize the neck during a transfer, which is why the manual hold continues until she is secured.",
+      "source": "Case Study — Chapter 8",
+      "topic": "Spinal protection and extrication",
+      "topic_n": 4
+    },
+    {
+      "question": "Midway through your assessment of the woman in the crashed car, your partner calls out that a thin line of smoke is escaping from under the hood. Everything about your removal plan changes. What is the best way to move her now, and with how many providers?",
+      "choices": [
+        "Keep using the slow vest-device extrication — the smoke is probably minor",
+        "Wait beside the car for the fire crew to put the smoke out before touching her",
+        "Perform a rapid extrication, ideally with three knowledgeable and practiced providers",
+        "Have one provider pull her out alone while the other gets the stretcher"
+      ],
+      "answer": 2,
+      "explanation": "Smoke from the hood is a potential hazard that makes rapid extrication necessary — the risk of staying now outweighs the risk of moving faster. Done properly, it takes three knowledgeable and practiced providers working together.",
+      "source": "Case Study — Chapter 8",
+      "topic": "Spinal protection and extrication",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient is loaded in the ambulance. She tells you the cervical collar is uncomfortable and that it feels hard to breathe in it. You reassess her: her airway is patent and her breathing is adequate. What should you do?",
+      "choices": [
+        "Leave the collar in place, explain why she needs it, and keep reassessing her airway",
+        "Remove the collar for comfort — her exam was reassuring",
+        "Remove the collar and let her hold her own head still",
+        "Loosen the collar so it no longer limits her neck movement"
+      ],
+      "answer": 0,
+      "explanation": "A cervical collar should not be removed unless there is an issue with the patient's airway, and hers is patent with adequate breathing. If a collar ever must come off, manual stabilization has to replace it — comfort alone is never the reason, though explaining and empathizing with her discomfort absolutely is part of the care.",
+      "source": "Case Study — Chapter 8",
+      "topic": "Spinal protection and extrication",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Both of these techniques can get a patient with a possible spine injury onto a backboard, but they move the patient in very different ways. Sort each description to the technique it describes.",
+      "targets": [
+        "Scoop stretcher",
+        "Log roll"
+      ],
+      "items": [
+        {
+          "text": "The device separates into two halves that slide under the patient from either side and latch together",
+          "target": 0
+        },
+        {
+          "text": "The team turns the patient as one unit, keeping the spine in line, while the board is slid underneath",
+          "target": 1
+        },
+        {
+          "text": "It is also called an orthopaedic or clamshell stretcher",
+          "target": 0
+        },
+        {
+          "text": "Providers roll the patient toward themselves so the board can be positioned under his back",
+          "target": 1
+        },
+        {
+          "text": "It lets you lift the patient off the ground with almost no rolling or lifting of his body",
+          "target": 0
+        }
+      ],
+      "explanation": "The scoop stretcher — also called an orthopaedic or clamshell stretcher — separates into two halves that slide under the patient from either side and latch together, so he can be lifted off the ground with almost no rolling or lifting of his body. That is why it is the choice for a patient with a significant mechanism and possible pelvic or spinal injuries. In a log roll, the team turns the patient as one unit, keeping the spine in line, so the board can be slid underneath him.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Scoop stretcher",
+      "topic_n": 5
+    },
+    {
+      "question": "Your partner radios from the patient's side: \"Bring me the orthopaedic stretcher.\" Which piece of equipment do you grab?",
+      "choices": [
+        "Scoop stretcher",
+        "Basket stretcher",
+        "Flexible stretcher",
+        "Wheeled ambulance stretcher"
+      ],
+      "answer": 0,
+      "explanation": "The scoop stretcher is also known as the orthopaedic stretcher — the one that splits into sections and is fitted around a patient lying on a flat surface. The names are interchangeable, so the radio call and the device are the same thing.",
+      "source": "Assessment in Action — Chapter 8",
+      "topic": "Scoop stretcher",
+      "topic_n": 5
+    },
+    {
+      "question": "Suppose the woman in the crash had been thrown from the car instead, and you find her lying on the pavement with very little working room around her. Rather than log rolling her onto a backboard, which device lets you pick her up — and why does it fit this situation?",
+      "choices": [
+        "Stair chair, because she can be carried sitting up",
+        "Portable stretcher, because it folds for storage",
+        "Scoop stretcher, because it separates into two sections that slide under her from either side and fasten at the head and foot",
+        "Basket stretcher, because it drains water"
+      ],
+      "answer": 2,
+      "explanation": "The scoop stretcher separates into two sections that can be placed under the patient laterally from either side, then fastened at the head and foot to form one lifting device — no log roll needed, which is exactly what you want when space around the patient is limited. Once she is on the gurney, the sections separate and come away.",
+      "source": "Case Study — Chapter 8",
+      "topic": "Scoop stretcher",
+      "topic_n": 5
+    },
+    {
+      "question": "Your everyday stretcher — the one that lives on the ambulance, rolls to the patient's side, and loads back into the rig — has gone out of service with a broken wheel, so for the rest of the shift every patient has to be carried to the rig on a spare. The stretcher that is out of service is the:",
+      "choices": [
+        "Portable stretcher",
+        "Wheeled ambulance stretcher",
+        "Flexible stretcher",
+        "Basket stretcher"
+      ],
+      "answer": 1,
+      "explanation": "The wheeled ambulance stretcher is the everyday stretcher: it rolls along the ground beside the patient, and its collapsible undercarriage folds so the whole unit can be loaded into the ambulance. The portable and flexible stretchers have no wheels or undercarriage, which is why losing this one turns every move into a carry.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Stretchers, boards, and devices",
+      "topic_n": 6
+    },
+    {
+      "question": "The main stretcher cannot reach a patient in a cramped basement, so your partner brings down the department's spare carrying device: a rigid fabric panel stretched across a strong rectangular metal frame, with no wheels and no folding parts. Which device did she bring?",
+      "choices": [
+        "Flexible stretcher",
+        "Wheeled ambulance stretcher",
+        "Scoop stretcher",
+        "Portable stretcher"
+      ],
+      "answer": 3,
+      "explanation": "A rigid fabric panel stretched across a strong rectangular tubular metal frame describes the portable stretcher — a simple spare carrying device with no wheels or undercarriage. The flexible stretcher is the one that folds or rolls up for storage, which this rigid frame cannot do.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Stretchers, boards, and devices",
+      "topic_n": 6
+    },
+    {
+      "question": "You need to move a patient out of a tight, cluttered room where a rigid frame will not fit around the corners, and afterward the device has to store in a small compartment on the rig. Which device fits this job — supportive around the patient while in use, but able to fold or roll up when the call is over?",
+      "choices": [
+        "Flexible stretcher",
+        "Portable stretcher",
+        "Basket stretcher",
+        "Wheeled ambulance stretcher"
+      ],
+      "answer": 0,
+      "explanation": "The flexible stretcher is rigid and supportive once it is secured around the patient, then folds or rolls up for compact storage — exactly what a cramped scene and a small compartment call for. The portable stretcher's metal frame stays rigid all the time and cannot fold away.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Stretchers, boards, and devices",
+      "topic_n": 6
+    },
+    {
+      "question": "A conscious patient on the third floor of a house needs to come down a narrow, turning stairway, and she can safely sit up for the trip. The device made for exactly this job is the:",
+      "choices": [
+        "Scoop stretcher",
+        "Stair chair",
+        "Backboard",
+        "Basket stretcher"
+      ],
+      "answer": 1,
+      "explanation": "The stair chair is a lightweight folding device built to carry a conscious, seated patient up or down stairs. The other options all carry a patient lying flat, which a narrow stairway will not allow.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Stretchers, boards, and devices",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "Three of the jobs below call for a basket stretcher and two call for a scoop stretcher. Classify each job.",
+      "columns": [
+        "Basket stretcher",
+        "Scoop stretcher"
+      ],
+      "rows": [
+        {
+          "text": "Carrying a hiker with a badly injured leg up out of a rocky creek bed during a water rescue",
+          "answer": 0
+        },
+        {
+          "text": "Lifting a supine patient with a suspected pelvic fracture off flat ground with as little movement as possible",
+          "answer": 1
+        },
+        {
+          "text": "Moving a patient over rough terrain in a rigid device that surrounds and protects him",
+          "answer": 0
+        },
+        {
+          "text": "Sliding a device in two halves under a patient who is lying on the ground",
+          "answer": 1
+        },
+        {
+          "text": "A technical rescue in which the patient must be carried over rocks and through water",
+          "answer": 0
+        }
+      ],
+      "explanation": "The basket stretcher — also called a Stokes litter — is the rigid rescue stretcher that surrounds and supports the patient and lets water drain through its bottom, which makes it the standard device for technical rescues, rough terrain, and water rescues. The scoop stretcher is for lifting a patient off the ground: its two halves slide underneath him so he can be raised with as little movement as possible, as with a suspected pelvic fracture.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Stretchers, boards, and devices",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient fell from a ladder and has a suspected pelvic fracture and a possible spinal injury. For extrication and transport, she needs rigid support along the whole length of her body. Which device gives her that support?",
+      "choices": [
+        "Scoop stretcher",
+        "Portable stretcher",
+        "Stair chair",
+        "Backboard"
+      ],
+      "answer": 3,
+      "explanation": "The backboard — also called a spine board, trauma board, or longboard — is the long, flat, rigid board used to support patients with suspected hip, pelvic, spinal, and lower extremity injuries. The stair chair carries a patient sitting up, which this patient cannot do.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Stretchers, boards, and devices",
+      "topic_n": 6
+    },
+    {
+      "question": "A hospital opens a new unit with reinforced beds, oversized blood pressure cuffs, and a dedicated lift team, all for patients whose care centers on obesity and the diseases that come with it. This unit practices which branch of medicine?",
+      "choices": [
+        "Bariatrics",
+        "Geriatrics",
+        "Body mechanics",
+        "Pediatrics"
+      ],
+      "answer": 0,
+      "explanation": "Bariatrics is the branch of medicine concerned with the management — prevention or control — of obesity and allied diseases, which is why the unit is built around the equipment and staffing those patients need. Geriatrics is the care of older adults, and pediatrics is the care of children.",
+      "source": "Flashcards — Chapter 8",
+      "topic": "Bariatrics",
+      "topic_n": 7
+    }    ,
+    {
+      "question": "After applying medical restraints to a combative patient, you should:",
+      "choices": [
+        "position the patient prone in order to further prevent injury to yourself.",
+        "inform the patient that the restraints are punishment for their behavior.",
+        "remove them only after hospital personnel have requested you to do so.",
+        "remove them only if the patient verbally commits to calming down."
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "In contrast to typical wheeled ambulance stretchers, features of a bariatric stretcher include:",
+      "choices": [
+        "a collapsible undercarriage.",
+        "weight capacity of up to 650 pounds.",
+        "two safety rails on both sides of the stretcher.",
+        "increased stability from a wider wheelbase."
+      ],
+      "answer": 3,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "It is essential that you ________ your equipment to prevent the spread of disease.",
+      "choices": [
+        "incinerate",
+        "properly store",
+        "decontaminate",
+        "throw out"
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "The ________ is both the mechanical weight-bearing base of the spinal column and the fused central posterior section of the pelvic girdle.",
+      "choices": [
+        "coccyx",
+        "thorax",
+        "sacrum",
+        "ischium"
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "The direct carry is used to transfer a patient:",
+      "choices": [
+        "who cannot be placed on a backboard.",
+        "with multiple long bone injuries.",
+        "from a bed to the ambulance stretcher.",
+        "with a possible cervical spine injury."
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "The extremity lift would not be appropriate to use on a patient:",
+      "choices": [
+        "with a deformed humerus.",
+        "with forearm lacerations.",
+        "without a spinal injury.",
+        "who complains of nausea."
+      ],
+      "answer": 0,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "The first rule of safe lifting is to:",
+      "choices": [
+        "spread your legs approximately 20\" apart.",
+        "keep your back in a slightly curved position.",
+        "keep your back in a straight, vertical position.",
+        "always lift with your palms facing down."
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "The most appropriate carrying device to use when moving a patient across rough or uneven terrain is the:",
+      "choices": [
+        "basket stretcher.",
+        "scoop stretcher.",
+        "stair chair.",
+        "wheeled stretcher."
+      ],
+      "answer": 0,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "The most serious consequence of a poorly planned or rushed patient move is:",
+      "choices": [
+        "causing patient anxiety or fear.",
+        "unnecessarily wasting time.",
+        "injury to you or your patient.",
+        "confusion among team members."
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "To minimize the risk of injuring yourself when lifting or moving a patient, you should:",
+      "choices": [
+        "use a direct carry whenever possible.",
+        "flex at the waist instead of the hips.",
+        "keep the weight as close to your body as possible.",
+        "avoid the use of log rolls or body drags."
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "When a person is standing upright, the weight of anything being lifted and carried in the hands is first reflected onto the:",
+      "choices": [
+        "shoulder girdle.",
+        "spinal column.",
+        "thigh muscles.",
+        "pelvic girdle."
+      ],
+      "answer": 0,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "When carrying a patient up or down stairs, you should avoid:",
+      "choices": [
+        "the use of a long backboard or scoop stretcher.",
+        "flexing your body at the knees.",
+        "the use of more than two EMTs.",
+        "using a wheeled stretcher whenever possible."
+      ],
+      "answer": 3,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "When the shoulder girdle is aligned over the pelvis during lifting:",
+      "choices": [
+        "the risk of back injuries is significantly increased.",
+        "the hands can be held further apart from the body.",
+        "the weight is exerted straight down the vertebrae.",
+        "the muscles of the back experience increased strain."
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "When using a body drag to pull a patient who is on the ground, you should:",
+      "choices": [
+        "avoid situations involving strenuous effort lasting more than five minutes.",
+        "extend your elbows as far beyond your anterior torso as possible.",
+        "kneel to minimize the distance that you will have to lean over.",
+        "bend your back laterally to maximize your amount of pulling power."
+      ],
+      "answer": 2,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "Which is the most appropriate method to use when moving a patient from his or her bed to a wheeled stretcher?",
+      "choices": [
+        "Extremity carry",
+        "Draw sheet method",
+        "Direct carry",
+        "Log roll"
+      ],
+      "answer": 1,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "Which of the following most accurately describes the correct position of the EMTs who are executing the diamond carry technique?",
+      "choices": [
+        "One at the head, two at the feet, and a fourth EMT balancing the torso",
+        "Two at the head, one at the feet, and one on the left side of the patient's torso",
+        "Two at the head, two at the feet, and a fifth EMT balancing the torso",
+        "One at the head, one at the feet, and one on each side of the patient's torso"
+      ],
+      "answer": 3,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "Which of the following situations would require an urgent patient move?",
+      "choices": [
+        "Imminent risk of a fire or explosion in or near the patient's vehicle",
+        "Conscious patient with abrasions and a possibly fractured humerus",
+        "Stable patient who is blocking access to a critically injured patient",
+        "Semiconscious patient with shallow respirations and signs of shock"
+      ],
+      "answer": 3,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "Which of the following statements regarding patient weight distribution is correct?",
+      "choices": [
+        "The EMT at the patient's head will bear the least amount of weight.",
+        "Most of the patient's weight rests on the foot end of the stretcher.",
+        "A semi-sitting patient's weight is equally distributed on both ends.",
+        "The majority of a horizontal patient's weight is in the torso."
+      ],
+      "answer": 3,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "Which of the following statements regarding the scoop stretcher is not correct?",
+      "choices": [
+        "Both sides of the patient must be accessible for a scoop stretcher to be used.",
+        "A scoop stretcher will provide adequate immobilization of a patient's spinal column.",
+        "The construction of the scoop stretcher prohibits X-rays while the patient is on it.",
+        "You must fully secure the patient to the scoop stretcher before moving him or her."
+      ],
+      "answer": 1,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    },
+    {
+      "question": "You should not attempt to lift a patient who weighs more than 250 pounds with fewer than ________ rescuers, regardless of individual strength.",
+      "choices": [
+        "four",
+        "six",
+        "five",
+        "three"
+      ],
+      "answer": 0,
+      "explanation": "From the Chapter 8 Navigate Exam (Navigate 2, AAOS 12e). Key = live answer set, not yet checked against the graded key.",
+      "source": "Navigate Exam",
+      "topic": "Navigate Exam"
+    }
+  ]
+}

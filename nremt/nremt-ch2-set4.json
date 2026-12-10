@@ -1,0 +1,678 @@
+{
+ "questions": [
+  {
+   "columns": [
+    "Through the air",
+    "By contact"
+   ],
+   "explanation": "The choir case spread through the air — the pathogen moved from host to others without any touch. The contact events all involve hands, skin, or a contaminated object reaching the body.",
+   "format": "options-table",
+   "question": "A choir member with COVID-19 sings indoors for 2.5 hours, and most of the room later tests positive, even people who never touched him. For each event below, mark whether the illness most likely spread through the air or by contact. Three events spread through the air, and three spread by contact.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A singer infects people across the room who never touched him"
+    },
+    {
+     "answer": 1,
+     "text": "A crew member touches a contaminated rail, then rubs her eyes"
+    },
+    {
+     "answer": 0,
+     "text": "Measles virus lingers in a room's air after the patient has left"
+    },
+    {
+     "answer": 1,
+     "text": "A wrestler gives a teammate a skin infection through skin-to-skin contact"
+    },
+    {
+     "answer": 0,
+     "text": "Singing projects tiny particles that others in the room breathe in"
+    },
+    {
+     "answer": 1,
+     "text": "A toddler mouths a toy another sick child drooled on"
+    }
+   ],
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "transmission",
+   "topic_n": 19
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "transmission",
+    "immunity",
+    "incubation",
+    "contamination"
+   ],
+   "explanation": "Transmission is the way in which an infectious disease is spread, whether by contact, through the air, by vehicles such as food, or by vectors. Contamination is only the presence of organisms on an object or surface, one piece of the picture.",
+   "question": "Two illnesses are traced at the same restaurant. One spreads when diners eat scallops contaminated by a sick cook. The other spreads when a coughing server shares the dining room air with guests for hours. In both events, investigators focus on how the disease got from its source to each person who became ill. That element of an outbreak is called:",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "transmission",
+   "topic_n": 19
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "fomite transmission",
+    "transmission (vector-borne)",
+    "airborne transmission",
+    "direct contact transmission"
+   ],
+   "explanation": "A living carrier such as a mosquito is a vector, and spread by vectors is transmission.",
+   "question": "A man in Miami develops Zika after local mosquitoes bite him; he never traveled. What term describes the mosquito route that infected him?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "transmission",
+   "topic_n": 19
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "an exposure",
+    "contamination",
+    "sterilization failure",
+    "an infectious disease"
+   ],
+   "explanation": "Infectious organisms sitting on an object is contamination of that object.",
+   "question": "You find a used IV catheter left uncapped on the squad bench and lab later grows bacteria from a vial it touched. What term describes organisms present on that equipment?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "contamination",
+   "topic_n": 20
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "a sharps injury",
+    "an airborne exposure",
+    "transmission",
+    "contamination"
+   ],
+   "explanation": "The organisms were present in the product and its preparation equipment: contamination.",
+   "question": "A pharmacy's faucet and mixing container are found growing Serratia after patients get bloodstream infections from IV nutrition bags. What had happened to the product?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "contamination",
+   "topic_n": 20
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "an incubation period",
+    "a host reservoir",
+    "contamination",
+    "sterilization"
+   ],
+   "explanation": "The vial holds infectious organisms on/in an object used on patients: contamination.",
+   "question": "A clinic reuses a syringe to draw from a single-dose vial used for many patients, and hepatitis C spreads. The vial itself now carries the virus. What is that called?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "contamination",
+   "topic_n": 20
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "cumulative stress reactions",
+    "acute stress reactions",
+    "delayed stress reactions",
+    "burnout"
+   ],
+   "explanation": "The symptoms surfaced long after the event ended, which defines a delayed reaction.",
+   "question": "A firefighter felt fine after a fatal fire, but eight months later he has nightmares, avoids the station bay, and startles at tones. What type of stress reaction is this timing?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "delayed stress reactions",
+   "topic_n": 21
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "compassion fatigue",
+    "a critical incident stress reaction",
+    "acute stress reactions",
+    "delayed stress reactions"
+   ],
+   "explanation": "A reaction that emerges or peaks well after the stressful situation is a delayed stress reaction.",
+   "question": "Two years after working a mass-casualty crash, an EMT notices her symptoms peaked only recently even though she functioned well at first. What is this pattern called?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "delayed stress reactions",
+   "topic_n": 21
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "burnout",
+    "acute stress reactions",
+    "delayed stress reactions",
+    "cumulative stress reactions"
+   ],
+   "explanation": "Onset after the situation, not during it, makes it delayed rather than acute.",
+   "question": "A responder screened normal one month after a disaster but screens positive for PTSD at a one-year follow-up. Which category fits?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "delayed stress reactions",
+   "topic_n": 21
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "concealment",
+    "a staging area",
+    "a safe zone",
+    "cover"
+   ],
+   "explanation": "A barrier that actually stops rounds is cover, not mere concealment.",
+   "question": "Shots are fired at a scene. Your partner ducks behind the engine block of the ambulance while you move a patient behind a concrete pillar that stops bullets. What are you using?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "cover",
+   "topic_n": 22
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "a casualty collection point",
+    "cover",
+    "concealment",
+    "the cold zone"
+   ],
+   "explanation": "The planter is an impenetrable barrier used for protection: cover.",
+   "question": "An officer tells you a patrol car's door panel will not stop rifle fire, but the concrete planter will. Moving behind the planter is choosing what?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "cover",
+   "topic_n": 22
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "cover",
+    "the warm zone",
+    "concealment",
+    "a rally point"
+   ],
+   "explanation": "The wall is a bullet-stopping barrier protecting the team while they work: cover.",
+   "question": "During an active-shooter call, your rescue task force works behind a block wall while police provide security. The wall's tactical role is what?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "cover",
+   "topic_n": 22
+  },
+  {
+   "explanation": "Intubation manipulates the airway and produces infectious aerosols: an aerosol-generating procedure. Because the procedure fills the air with infectious aerosols, protection goes on before it starts, and the space is aired out and cleaned after it is over.",
+   "format": "build-list",
+   "options": [
+    "Take off your PPE carefully and wash your hands",
+    "Put on a fit-checked respirator and eye protection before you start",
+    "Ventilate the space and clean the surfaces afterward",
+    "Intubate the patient, with only the people needed in the room"
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "You are about to intubate a coughing patient with suspected COVID-19. Intubation is an aerosol-generating procedure, so your officer orders respirators and eye protection for everyone in the room. Put the steps in the order they should happen, from first to last.",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "aerosol-generating procedure",
+   "topic_n": 23
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "a sterile procedure",
+    "a decontamination procedure",
+    "aerosol-generating procedure",
+    "a contact precaution procedure"
+   ],
+   "explanation": "Nebulizers generate aerosols that can carry pathogens through the air.",
+   "question": "A nebulizer treatment is running on a pneumonia patient and fine mist fills the back of the unit. What kind of procedure is nebulization classified as?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "aerosol-generating procedure",
+   "topic_n": 23
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "a sharps exposure",
+    "a droplet-generating procedure",
+    "aerosol-generating procedure",
+    "a standard precautions breach"
+   ],
+   "explanation": "CPR is an airway manipulation that produces aerosols, as the definition itself names.",
+   "question": "During CPR on a patient with tuberculosis, compressions and bag-mask ventilation push air out of the airway with each cycle. Why does the crew need airborne precautions?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "aerosol-generating procedure",
+   "topic_n": 23
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "transmission-based precautions",
+    "standard precautions",
+    "body substance disposal",
+    "universal isolation"
+   ],
+   "explanation": "Applying CDC protective measures to all patients and all body fluids is standard precautions.",
+   "question": "Your service treats every patient's blood and body fluids as potentially infectious, gloves up for every IV start, and disinfects the cot after every run, no matter the diagnosis. What is this system called?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "standard precautions",
+   "topic_n": 24
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "standard precautions",
+    "transmission-based precautions",
+    "contact precautions",
+    "reverse isolation"
+   ],
+   "explanation": "Standard precautions assume any patient can carry a communicable disease, diagnosed or not.",
+   "question": "A new EMT asks why she washes hands and changes gloves between two patients who both 'look healthy.' What principle is she following?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "standard precautions",
+   "topic_n": 24
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "the OSHA bloodborne pathogens standard",
+    "transmission-based precautions",
+    "universal precautions law",
+    "standard precautions"
+   ],
+   "explanation": "The PPE, hand hygiene, and exposure rules for all patient care sit inside standard precautions.",
+   "question": "After a nurse in Dallas caught Ebola from a patient in 2014, CDC required no exposed skin and a trained observer for donning and doffing PPE. Which CDC framework was being tightened?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "standard precautions",
+   "topic_n": 24
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "incubation",
+    "immunity",
+    "contamination",
+    "transmission"
+   ],
+   "explanation": "The disease moved from one person to others through the shared air; that movement, by whatever route, is transmission. Contamination would mean organisms sitting on an object or surface, and incubation is the waiting period before symptoms, not the spread itself.",
+   "question": "An infectious singer rehearses with a choir for two hours in a closed room. Over the next week, singers who never touched him, some seated across the room, develop his illness. Which term describes how the disease spread from him to them?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "transmission",
+   "topic_n": 19
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "It spreads only by skin-to-skin contact, so gloves alone are enough",
+    "It spreads through contaminated food, so ask what the patient ate",
+    "It spreads through the air and can linger there, so a fit-tested respirator and airing out the unit matter most",
+    "It cannot spread inside an ambulance, because the compartment is small"
+   ],
+   "explanation": "Measles travels through the air and can remain suspended after the patient leaves, so respiratory protection and ventilation match its route of transmission. Gloves alone answer a contact route this disease does not need.",
+   "question": "You are transporting a patient with confirmed measles who has been coughing in the closed patient compartment. Which understanding of how this disease spreads should drive your precautions?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "transmission",
+   "topic_n": 19
+  },
+  {
+   "explanation": "Airborne transmission can move one infection through a whole room, so respiratory calls call for masking and ventilation.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "Wearing a fit-tested respirator on a respiratory call"
+    },
+    {
+     "target": 0,
+     "text": "Ventilating the room and opening doors to move the air"
+    },
+    {
+     "target": 1,
+     "text": "Wiping down the stretcher rails between patients"
+    },
+    {
+     "target": 1,
+     "text": "Wearing gloves to handle contaminated linens"
+    },
+    {
+     "target": 0,
+     "text": "Keeping your distance from a coughing patient when you can"
+    },
+    {
+     "target": 1,
+     "text": "Washing your hands after touching shared surfaces"
+    }
+   ],
+   "question": "At a 2.5-hour choir practice in Mount Vernon, Washington in 2020, one symptomatic singer infected 53 of 61 attendees, and investigators concluded that aerosols from singing spread the virus through the shared indoor air. Sort each protective action below by the route it mainly blocks.",
+   "source": "Flashcard Case Studies — Set 4",
+   "targets": [
+    "Blocks spread through the air",
+    "Blocks spread by contact"
+   ],
+   "topic": "transmission",
+   "topic_n": 19
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "No special precautions are needed as long as the patient's rash is covered with a blanket.",
+    "Wear a surgical mask only during the physical exam, then remove it for the ride to the hospital.",
+    "Use contact precautions only, since measles spreads mainly through contaminated surfaces.",
+    "Use airborne precautions and wear an N95 or respirator for any suspected measles patient."
+   ],
+   "explanation": "Measles is among the most contagious airborne diseases, so suspected cases require airborne precautions and a respirator.",
+   "question": "A measles outbreak in Gaines County, Texas in 2025 grew to 762 confirmed cases, with 99 people hospitalized and 2 children dead, as the virus spread person to person through the air in undervaccinated communities. You are dispatched to a child with a suspected measles rash and fever. What precaution does this case call for?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "transmission",
+   "topic_n": 19
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The disinfectant itself becomes infectious the moment it touches a used surface",
+    "The only problem is the chemical smell, which can irritate the next patient's airway",
+    "It is not a problem — spraying any disinfectant removes the organisms instantly, whatever the label says",
+    "The organisms on the surface were never killed, so the bench is still contaminated and can pass them to the next patient"
+   ],
+   "explanation": "Contamination means infectious organisms are present on an object or surface, and they stay present until something actually kills or removes them. Disinfectants kill by contact over time — that is what the two-minute wet time on the label is for. Wiping the bench dry in seconds cut the kill short, so living organisms remain on the surface, ready to reach the next patient. The disinfectant does not turn infectious, a quick spray does not sterilize anything instantly, and the smell is not the hazard — the surviving organisms are.",
+   "question": "Spot the mistake. After a call, an EMT sprays the squad bench with disinfectant and wipes it dry within seconds so the next patient can be loaded quickly. The product label says the surface must stay wet for two full minutes for the disinfectant to kill the organisms on it. Why is this bench still a problem for the next patient?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "contamination",
+   "topic_n": 20
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "All three findings equally",
+    "The third: the illness that developed in the wound",
+    "The first: organisms present on the equipment",
+    "The second: the blood splash onto skin"
+   ],
+   "explanation": "Contamination is the presence of infectious organisms on or in objects such as equipment. The splash is an exposure, contact with the potential to develop disease, and the wound illness is an infection, organisms invading tissue.",
+   "question": "After a call, three findings are documented. First, the patient's bacteria are found growing on the reusable laryngoscope handle. Second, blood from the patient splashed onto an EMT's unprotected skin. Third, a different patient develops a wound illness days after organisms enter his surgical incision. Which finding shows organisms present on an object, and must be corrected by disinfecting that item before it is used again?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "contamination",
+   "topic_n": 20
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Filter any cloudy medication through gauze to remove contaminants before administering it.",
+    "Never use a medication that looks off or is past date, and report suspect products immediately.",
+    "Only hospital staff need to worry about contaminated medications; EMS products are always sterile.",
+    "Inject the medication anyway if the patient is critical, since contamination is rarely harmful."
+   ],
+   "explanation": "A medication that should have been sterile carried living fungus, so suspect or expired products must never be used.",
+   "question": "A compounding pharmacy in Massachusetts shipped steroid injections contaminated with fungus, causing 753 cases of fungal meningitis and 64 deaths across 20 states after the medication was injected into patients' spines and joints. What is the EMT's takeaway from this case?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "contamination",
+   "topic_n": 20
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "One needle, one syringe, one time: never re-enter a vial with used equipment.",
+    "A syringe can be reused on the same vial as long as the needle is wiped with alcohol first.",
+    "Reusing a syringe is acceptable when the first patient has no known infectious disease.",
+    "Single-dose vials may be shared between patients if everyone receives the same medication."
+   ],
+   "explanation": "One reused syringe turned a shared vial into a contaminated vehicle for every patient after it.",
+   "question": "At a Las Vegas endoscopy clinic in 2008, nurse anesthetists reused syringes and contaminated single-dose propofol vials, spreading hepatitis C to later patients and forcing tens of thousands of former patients to be notified for testing. What rule would have prevented this?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "contamination",
+   "topic_n": 20
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The slower shifts caused a brand-new stress injury that has nothing to do with the call",
+    "Stress reactions always begin exactly six months after an event, on a fixed schedule",
+    "He was never affected by the call, so these symptoms must be coming from stress at home",
+    "His avoidance had been keeping the trauma cues away; when the cues came back, the delayed reaction surfaced"
+   ],
+   "explanation": "This is a delayed stress reaction, and the delay has a mechanism: reminders — a street, a smell, a sound — are what reactivate the brain's threat circuitry, and his busy schedule plus avoidance had kept those reminders away. Once the schedule change forced the cues back into his days, the reaction they trigger finally showed itself. There is no fixed six-month timetable, the timing tracks the returning cues rather than the slower shifts themselves, and 'he seemed fine at first' is exactly how delayed reactions hide — it never meant the call left no mark.",
+   "question": "For six months after a fatal call, an EMT seems fine. He picks up extra shifts, stays busy, and quietly avoids the neighborhood where it happened. Then a schedule change puts him on slower shifts that run through that same neighborhood — and the nightmares, jumpiness, and broken sleep begin. What best explains the timing of his symptoms?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "delayed stress reactions",
+   "topic_n": 21
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Because he was fine at first, his current problems cannot be related to the incident",
+    "Reactions can surface months after the event, so encourage him to use peer support and professional resources now",
+    "Keep the crew's distance so he can work through it alone",
+    "Wait for the anniversary, since reactions only appear on a fixed schedule"
+   ],
+   "explanation": "Stress reactions can be delayed, appearing long after the event ends. Late symptoms are still connected to the incident and still deserve support; distance and delay both work against him.",
+   "question": "Eight months after a line-of-duty death at your station, a coworker who seemed fine at first is now struggling: poor sleep, withdrawing from the crew, and snapping at his family. What should the crew understand and do?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "delayed stress reactions",
+   "topic_n": 21
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "If a responder is fine at the one-month screening, no further follow-up is ever needed.",
+    "Only responders who showed symptoms immediately are at risk for long-term problems.",
+    "Check on partners months and years after bad calls, not just the week of the call.",
+    "Stress symptoms that appear years later are unrelated to the original incident and need no support."
+   ],
+   "explanation": "Stress reactions can peak a decade after the event, so follow-up has to continue for months and years.",
+   "question": "Researchers followed 12,822 World Trade Center responders for two decades and found that for many, PTSD symptoms peaked about 10 years after 9/11 rather than right after, with about 10% still showing elevated symptoms 20 years later. What does this pattern mean for looking after your partner?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "delayed stress reactions",
+   "topic_n": 21
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Assume persistent symptoms a year later mean the responder was unfit for the work all along.",
+    "End all peer support at demobilization, since symptoms resolve on their own within weeks.",
+    "Screen responders only once, immediately after the deployment ends.",
+    "Build peer-support check-ins into the year after a disaster deployment, not just the demobilization week."
+   ],
+   "explanation": "Reactions can stay active well over a year after a response ends, so support must extend into the following year.",
+   "question": "First responders screened after Hurricane Katrina were checked again 13 to 18 months after the storm, and their PTSD and depression symptoms had not significantly decreased by the second screening. What should an agency build into its disaster response based on this?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "delayed stress reactions",
+   "topic_n": 21
+  },
+  {
+   "columns": [
+    "Cover (stops rounds)",
+    "Concealment only"
+   ],
+   "explanation": "That stopping power is exactly what makes a barrier cover: dense mass soaks up the bullet's kinetic energy and the round never reaches the person behind it. The fence and the door only hide you from view — that is concealment, and the demonstration shows rounds sail straight through it.",
+   "format": "options-table",
+   "question": "At a range demonstration, an instructor fires the same rifle round at four barriers. For each barrier below, mark whether it is cover — it stops the round — or concealment only, meaning it hides you but a round passes through. Three barriers are cover, and three are concealment only.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A filled concrete-block wall"
+    },
+    {
+     "answer": 1,
+     "text": "A wooden fence"
+    },
+    {
+     "answer": 0,
+     "text": "An engine block"
+    },
+    {
+     "answer": 1,
+     "text": "A car door panel"
+    },
+    {
+     "answer": 0,
+     "text": "A thick concrete planter"
+    },
+    {
+     "answer": 1,
+     "text": "Dense shrubbery"
+    }
+   ],
+   "source": "Flashcard Slides — Set 4",
+   "topic": "cover",
+   "topic_n": 22
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The one behind the concrete planter, because it is a barrier that can stop the rounds",
+    "Neither of them, because only distance matters, not barriers",
+    "Both of them, because anything that hides you from the shooter protects you",
+    "The one behind the car door, because metal always stops bullets"
+   ],
+   "explanation": "Protection requires an impenetrable barrier, which is cover. A car door mostly hides the EMT from sight, which is concealment, and rifle rounds can pass through it.",
+   "question": "On a shooting scene, one EMT crouches behind a car door while another crouches behind a thick concrete planter. Rifle rounds are still being fired. Which EMT is actually protected, and why?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "cover",
+   "topic_n": 22
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Stay in the open where you can see the shooter rather than hiding behind any barrier.",
+    "Use bushes and wooden fences, which stop bullets as effectively as concrete.",
+    "Crouch behind the ambulance door, since vehicle sheet metal reliably stops rifle rounds.",
+    "Put engine blocks, concrete, or earth between you and the threat, not sheet metal."
+   ],
+   "explanation": "Car doors are concealment, not cover; only bullet-stopping barriers like engine blocks and concrete protect against rifle fire.",
+   "question": "During the 1997 North Hollywood shootout, rifle rounds from two armored bank robbers penetrated patrol-car sheet metal, wounding officers who were using cars for protection. On a shooting scene, what does this case teach about protecting yourself?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "cover",
+   "topic_n": 22
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Patrol vehicles are better cover than walls, but the wall offered a clearer view of the crowd.",
+    "The wall put them closer to the shooter, which is the safest place to work from.",
+    "They moved because standing near vehicles is against policy during any shooting.",
+    "Only the masonry wall reliably stopped rounds, so they upgraded from vehicles to real cover as soon as they could."
+   ],
+   "explanation": "Responders move from concealment to real cover as soon as they can, and move patients with them.",
+   "question": "During the 2017 Route 91 Harvest festival shooting in Las Vegas, officers first took cover behind patrol vehicles under fire, then moved in pairs to a block wall for better protection. Why did they move?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "cover",
+   "topic_n": 22
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "an exposure incident",
+    "a standard precaution",
+    "an aerosol-generating procedure",
+    "a sterile procedure"
+   ],
+   "explanation": "Airway manipulation that makes the patient cough and spray fine particles creates aerosols that can carry the pathogen through the air. That is what makes the procedure aerosol-generating, and why respirators rather than plain surgical masks are required.",
+   "question": "Your paramedic partner is about to intubate a coughing patient with a severe respiratory infection while you ventilate with a bag-valve mask. Department orders require fit-tested respirators for everyone in the room during this procedure because it is classified as:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "aerosol-generating procedure",
+   "topic_n": 23
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The inhaler works faster in every patient",
+    "The nebulizer drives a plume of fine particles into the air, raising the airborne risk to the crew; the inhaler does not",
+    "The nebulizer is reserved for patients in cardiac arrest",
+    "The nebulizer delivers a weaker dose of the medication"
+   ],
+   "explanation": "Nebulizing is an aerosol-generating procedure: it puts pathogen-laden particles into the shared air of the patient compartment. The inhaler delivers the same drug without creating that plume.",
+   "question": "A patient with a contagious respiratory infection needs a breathing treatment during transport, and the medication is available either way. Why does your protocol prefer the metered-dose inhaler over the nebulizer?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "aerosol-generating procedure",
+   "topic_n": 23
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "A surgical mask alone is enough, since intubation does not expose the crew to aerosols.",
+    "Gloves are the key protection during intubation because the risk is mainly from touching the patient.",
+    "Only the person holding the laryngoscope needs protection; everyone else in the room is safe.",
+    "Wear a fit-tested respirator and eye protection for every intubation of a respiratory patient."
+   ],
+   "explanation": "Intubation aerosolizes the virus into the room, so the whole team needs a respirator and eye protection.",
+   "question": "In Toronto in 2003, healthcare workers were infected with SARS after intubating a SARS patient, and 72% of the city's SARS cases were healthcare-related. What protection does this case require for airway procedures on respiratory patients?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "aerosol-generating procedure",
+   "topic_n": 23
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Prefer a metered-dose inhaler over a nebulizer for infectious respiratory patients when protocols allow.",
+    "Run the nebulizer continuously during transport to keep the medication flowing.",
+    "Nebulizers are safer than inhalers because the mist traps the virus before it spreads.",
+    "Remove the patient's mask during nebulizer treatments so the aerosols can escape freely."
+   ],
+   "explanation": "The nebulizer turned one patient's virus into room-wide aerosols, so inhalers are preferred when protocols allow.",
+   "question": "At Hong Kong's Prince of Wales Hospital in 2003, 138 people were infected with SARS within two weeks in a ward where the index patient received jet-nebulized salbutamol treatments on an open ward. When protocols allow for an infectious respiratory patient, what should the EMT prefer?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "aerosol-generating procedure",
+   "topic_n": 23
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "HIV and hepatitis B can be identified reliably just by looking at a patient's skin and eyes",
+    "Blood becomes infectious only after the infected person develops symptoms",
+    "Infectious people can look and feel completely healthy, so appearance and a patient's own report cannot tell you whose blood is risky",
+    "Only patients who already know their diagnosis are capable of transmitting a bloodborne infection"
+   ],
+   "explanation": "That approach is standard precautions, and asymptomatic carriage is the reason it exists: because a patient can carry and transmit HIV or hepatitis B while looking perfectly healthy — sometimes without knowing it themselves — there is no reliable way to sort 'safe' patients from risky ones at the door. So the protection is applied to everyone, every time. Neither virus announces itself in the skin or eyes, carriers who do not know their status can and do transmit, and blood is infectious long before symptoms ever appear.",
+   "question": "In the mid-1980s, during the early AIDS epidemic, the CDC began telling health care workers to treat blood from every patient as potentially infectious. HIV was the driver, but hepatitis B had already shown the same pattern: people could carry either virus in their blood — and pass it on — for years without feeling sick or knowing they were infected. What scientific fact makes this treat-every-patient-the-same approach necessary?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "standard precautions",
+   "topic_n": 24
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "isolation technique",
+    "universal coverage",
+    "standard precautions",
+    "transmission-based precautions"
+   ],
+   "explanation": "The baseline used for every patient regardless of diagnosis is standard precautions. The respirator and gown added on the second call are transmission-based precautions, layered on because of the known airborne disease.",
+   "question": "Compare two calls. On the first, the crew gloves and uses eye protection for a bleeding patient with no known illnesses, as they do on every call. On the second, they add a fit-tested respirator and gown because the patient is known to have active tuberculosis. The first call's baseline approach is an example of:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "standard precautions",
+   "topic_n": 24
+  },
+  {
+   "explanation": "Standard precautions are one protective baseline for every patient, every time, in the field as well as the hospital. The baseline the guideline names — gloves, hand hygiene, sharps safety, and cleaning — applies on every single call, in that working order.",
+   "format": "build-list",
+   "options": [
+    "Clean and disinfect the equipment you used",
+    "Wash or sanitize your hands before patient contact",
+    "Take off your gloves and wash your hands again",
+    "Put on gloves before contact with blood or body fluids",
+    "Handle sharps safely while you work — used needles go straight into the sharps container"
+   ],
+   "order": [
+    1,
+    3,
+    4,
+    2,
+    0
+   ],
+   "question": "In 1996, the CDC merged universal precautions and body substance isolation into standard precautions: one protective baseline applied to every patient, every time. Put the parts of that baseline in the order you would use them on a call, from first to last.",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "standard precautions",
+   "topic_n": 24
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Buddy-check your PPE before entry and after exit, because the doffing sequence is where exposures happen.",
+    "PPE failures mean the equipment is useless, so speed matters more than technique.",
+    "Only new employees need a PPE check; experienced providers can skip the buddy check.",
+    "Once PPE is on correctly, removing it in any order is safe."
+   ],
+   "explanation": "Standard precautions fail when PPE use is sloppy, so a trained observer should watch donning and doffing.",
+   "question": "In Dallas in 2014, two nurses were infected with Ebola while caring for a patient even though both had worn PPE, and the CDC responded by requiring no exposed skin and a trained monitor to watch donning and doffing. What is the practical lesson for EMS crews?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "standard precautions",
+   "topic_n": 24
+  }
+ ]
+}

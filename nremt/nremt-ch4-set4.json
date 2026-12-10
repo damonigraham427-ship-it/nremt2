@@ -1,0 +1,204 @@
+{
+ "questions": [
+  {
+   "answer": 3,
+   "choices": [
+    "dedicated line",
+    "channel",
+    "communication",
+    "standing orders"
+   ],
+   "explanation": "standing orders: Written documents, signed by the EMS system’s medical director, that outline specific directions, permissions, and sometimes prohibitions regarding patient care; also called protocols.",
+   "question": "Which term is defined as: Written documents, signed by the EMS system’s medical director, that outline specific directions, permissions, and sometimes prohibitions regarding patient care; also called protocols.",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "standing orders",
+   "topic_n": 19
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Online medical control - the radio consultation you held with the hospital before treating",
+    "A verbal order - the physician's spoken instruction given during this call",
+    "Implied consent - the permission assumed because the patient is ill",
+    "Standing orders - the medical director's written, signed directions that permit the care in advance"
+   ],
+   "explanation": "Standing orders are written documents, signed by the medical director, that give directions and permissions in advance, so no call is needed. A verbal order and online medical control both require contacting the physician during this call, which you did not do.",
+   "question": "Your patient qualifies for a medication under your system's written care guidelines, so you give it right away without calling the hospital for permission first. You are able to do this because of:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "standing orders",
+   "topic_n": 19
+  },
+  {
+   "explanation": "A handover is the transfer of pertinent patient information and the responsibility for the patient's care to the receiving provider. Giving it in a set order — who the patient is, why they called, what happened, what you found, and what you did — keeps anything important from being left out.",
+   "format": "build-list",
+   "options": [
+    "Report your assessment findings and the patient's vital signs",
+    "Describe the treatment you provided and how the patient responded",
+    "Identify yourself and your unit, and give the patient's age and sex",
+    "State the patient's chief complaint",
+    "Give the history of the present illness and any major past medical history"
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "question": "You arrive at the emergency department and give the receiving nurse a face-to-face handover. Put the parts of the handover in the order they should be given.",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "handover",
+   "topic_n": 20
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Radio report",
+    "Patient care report",
+    "Debriefing",
+    "Handover"
+   ],
+   "explanation": "A handover is the transfer of pertinent patient information and responsibility for care, usually face-to-face as the patient moves to the next provider. The radio report happens earlier, by radio, while you are still en route; the patient care report is the written legal document.",
+   "question": "At the hospital, you stand at the bedside with the receiving nurse, walk her through your findings and treatments, and formally pass responsibility for the patient to her. This face-to-face transfer is the:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "handover",
+   "topic_n": 20
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "cellular telephone",
+    "multiplex",
+    "noise",
+    "mobile data terminal"
+   ],
+   "explanation": "noise: Anything that dampens or obscures the true meaning of a message.",
+   "question": "Which term is defined as: Anything that dampens or obscures the true meaning of a message.",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "noise",
+   "topic_n": 21
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "A mental model",
+    "Closed-ended questions",
+    "Noise",
+    "Cultural imposition"
+   ],
+   "explanation": "Anything that dampens or obscures the true meaning of a message is noise - here, the arguing, crying, and television. Closed-ended questions limit how much a patient can say, but they do not garble the message itself; a mental model is the picture in your head of the situation.",
+   "question": "You are trying to interview a patient in a crowded living room. Two relatives are arguing, a baby is crying, and the TV is blaring, and the patient keeps misunderstanding your questions. In communication terms, what is getting in the way of your message?",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "noise",
+   "topic_n": 21
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "paging",
+    "chief concern",
+    "scanner",
+    "trunking"
+   ],
+   "explanation": "chief concern: The condition requiring the most urgent intervention as determined by the provider's assessment of the patient; this is not always the same as the chief complaint.",
+   "question": "Which term is defined as: The condition requiring the most urgent intervention as determined by the provider's assessment of the patient; this is not always the same as the chief complaint.",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "chief concern",
+   "topic_n": 22
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Chief concern",
+    "Mental model",
+    "Chief complaint",
+    "Noise"
+   ],
+   "explanation": "The chief concern is the condition requiring the most urgent intervention as determined by your assessment - here, the stroke signs. The chief complaint is what the patient says is wrong, the hurting toe; the two are not always the same.",
+   "question": "A man calls 911 saying, \"My toe hurts.\" While you talk with him, you notice his face droops on one side and his speech is slurred. The problem your assessment says needs the most urgent intervention - which is not what he called about - is his:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "chief concern",
+   "topic_n": 22
+  },
+  {
+   "explanation": "Closed-ended questions can be answered in short or single-word responses, such as yes or no. Open-ended questions require the patient to provide detail to give an answer.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Does the pain get worse when you breathe in?"
+    },
+    {
+     "label": 1,
+     "text": "Tell me what happened this morning."
+    },
+    {
+     "label": 0,
+     "text": "Are you allergic to any medications?"
+    },
+    {
+     "label": 1,
+     "text": "How would you describe the pain?"
+    },
+    {
+     "label": 0,
+     "text": "Did you take your insulin today?"
+    },
+    {
+     "label": 1,
+     "text": "What were you doing when the dizziness started?"
+    }
+   ],
+   "labels": [
+    "Closed-ended question",
+    "Open-ended question"
+   ],
+   "question": "Your partner is interviewing a patient while you listen in. Label each question below with the kind of answer it allows; each label will be used more than once.",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "closed-ended questions",
+   "topic_n": 23
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Open-ended questions",
+    "Reflection",
+    "Interpretation",
+    "Closed-ended questions"
+   ],
+   "explanation": "Questions that can be answered in short or single-word responses are closed-ended questions. Open-ended questions force the patient to provide detail; reflection and interpretation are ways of responding to what a patient has said, not forms of questions.",
+   "question": "Your partner is interviewing a patient and asks, \"Does the pain get worse when you breathe in - yes or no?\" and \"Did you take your insulin today?\" Each question can be fully answered in a word or two. These are:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "closed-ended questions",
+   "topic_n": 23
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "patient care report",
+    "multiplex",
+    "mobile data terminal",
+    "dedicated line"
+   ],
+   "explanation": "mobile data terminal: A small computer terminal inside the ambulance that directly receives data from the dispatch center.",
+   "question": "Which term is defined as: A small computer terminal inside the ambulance that directly receives data from the dispatch center.",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "mobile data terminal",
+   "topic_n": 24
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Base station",
+    "Cellular telephone",
+    "Repeater",
+    "Mobile data terminal"
+   ],
+   "explanation": "The mobile data terminal is the small computer terminal inside the ambulance that directly receives data from the dispatch center. The base station is the fixed radio at headquarters; a repeater rebroadcasts signals on a second frequency; a cellular telephone communicates through cell sites.",
+   "question": "As you roll out of the station, the call address, cross streets, and callback number appear on the small computer screen mounted in the cab of your ambulance, sent straight from the dispatch center. That device is the:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "mobile data terminal",
+   "topic_n": 24
+  }
+ ]
+}

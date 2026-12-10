@@ -1,0 +1,1903 @@
+{
+  "questions": [
+    {
+      "question": "You are dispatched to an unresponsive person at an automotive garage and find a middle-aged man lying faceup on the ground by a tire rack. As you approach and look at the front side of his body, which plane of the body are you viewing?",
+      "choices": [
+        "Midsagittal plane",
+        "Sagittal plane",
+        "Coronal plane",
+        "Transverse plane"
+      ],
+      "answer": 2,
+      "explanation": "The coronal (frontal) plane divides the body into front and back portions, so looking at the patient's front side means you are viewing the coronal plane.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "After opening the garage patient's airway and confirming he is breathing on his own, you check for a pulse on the side of his neck, just beside the trachea. Which artery are you palpating?",
+      "choices": [
+        "Radial artery",
+        "Carotid artery",
+        "Femoral artery",
+        "Brachial artery"
+      ],
+      "answer": 1,
+      "explanation": "The pulse point on the side of the neck, just lateral to the trachea, is the carotid artery.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "Your rapid assessment of the unresponsive garage patient turns up marked swelling in his right thigh. Which bone sits in the region you are examining?",
+      "choices": [
+        "Tibia",
+        "Fibula",
+        "Patella",
+        "Femur"
+      ],
+      "answer": 3,
+      "explanation": "The thigh contains a single bone, the femur; the tibia and fibula are in the lower leg and the patella is the kneecap.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "While you work on the garage patient, your partner asks what mineral bone cells rely on most to build bone that is hard and resilient. Which mineral is it?",
+      "choices": [
+        "Calcium",
+        "Sodium",
+        "Potassium",
+        "Magnesium"
+      ],
+      "answer": 0,
+      "explanation": "Calcium is the predominant mineral bone cells use to create a hard and resilient structure.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "En route to the hospital you reassess the patient and note bruising and instability over his right cheekbone. What is the proper name for that bone?",
+      "choices": [
+        "Maxilla",
+        "Zygoma",
+        "Mandible",
+        "Sphenoid"
+      ],
+      "answer": 1,
+      "explanation": "The cheekbone is the zygoma; the maxilla is the upper jaw and the mandible is the lower jaw.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "On your forearm and wrist exams, you sort out which bone each finding belongs to. For each finding, mark whether it describes the radius or the ulna. Three findings describe the radius and two describe the ulna.",
+      "columns": [
+        "Radius",
+        "Ulna"
+      ],
+      "rows": [
+        {
+          "text": "The larger of the two forearm bones down at the wrist",
+          "answer": 0
+        },
+        {
+          "text": "The inner forearm bone on the side opposite the thumb",
+          "answer": 1
+        },
+        {
+          "text": "The forearm bone that sits on the thumb side",
+          "answer": 0
+        },
+        {
+          "text": "The forearm bone whose upper end forms the point of the elbow",
+          "answer": 1
+        },
+        {
+          "text": "The forearm bone that rolls around its partner when the palm turns down",
+          "answer": 0
+        }
+      ],
+      "explanation": "The radius is the larger forearm bone at the wrist and sits on the thumb side; it rolls around the ulna when the palm turns down. The ulna is the inner forearm bone on the side opposite the thumb, and its upper end forms the point of the elbow. The humerus is in the upper arm and the clavicle is the collarbone.",
+      "topic": "Skeletal system",
+      "topic_n": 2,
+      "source": "Assessment in Action — Chapter 6"
+    },
+    {
+      "question": "You check the patient's elbow as part of your assessment. The joint there only flexes and extends in one plane — it does not rotate or glide. What type of joint is the elbow?",
+      "choices": [
+        "Hinge joint",
+        "Ball-and-socket joint",
+        "Saddle joint",
+        "Immovable joint"
+      ],
+      "answer": 0,
+      "explanation": "A joint that moves in one plane, flexing and extending like the elbow, is a hinge joint; a ball-and-socket joint like the shoulder moves in many directions.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "En route, the garage patient's breathing becomes ineffective and his body can no longer move gas the way it should. What is happening at the cellular level as oxygen delivery falls off?",
+      "choices": [
+        "Cells increase aerobic metabolism and generate extra energy to compensate",
+        "Lactic acid levels fall, the blood pH rises, and the cells recover on their own",
+        "Cells shift to anaerobic metabolism, lactic acid builds up, the blood pH drops, and cells begin to die",
+        "Heart and brain cells switch to stored oxygen and can go for hours without a fresh supply"
+      ],
+      "answer": 2,
+      "explanation": "When ventilation or respiration is impaired, cells are forced from aerobic to anaerobic metabolism. Lactic acid is the by-product; once too much builds up, blood pH drops and cells die — the heart and brain survive only minutes without constant oxygen.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "Based on your findings, you suspect the garage patient has a closed head injury. His level of consciousness is fading, and his blood pressure, heart rate, and breathing are all becoming unstable. Which structure of the brain is responsible for level of consciousness and maintenance of vital signs?",
+      "choices": [
+        "Cerebrum",
+        "Brainstem",
+        "Cerebellum",
+        "Spinal cord"
+      ],
+      "answer": 1,
+      "explanation": "The brainstem is the control center for consciousness and vital signs: the midbrain governs level of consciousness, while the pons and medulla regulate blood pressure, heart rate, and respiratory rate.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "Just before you reach the hospital, you take a final set of vital signs on the garage patient. His pulse was 89 beats/min at first contact and is now 116 beats/min as his condition worsens. Which division of the autonomic nervous system is driving this stress response?",
+      "choices": [
+        "Parasympathetic nervous system",
+        "Somatic nervous system",
+        "Central nervous system",
+        "Sympathetic nervous system"
+      ],
+      "answer": 3,
+      "explanation": "The sympathetic half of the autonomic nervous system takes over in times of stress and raises the vital signs to help the body adapt; the parasympathetic half dominates during rest and relaxation.",
+      "source": "Assessment in Action — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "You are called to 340 Tulip Lane for a 45-year-old man with severe back pain who cannot sit still. You find tenderness on palpation over his right flank and suspect his right kidney. Where do the kidneys actually sit in the body?",
+      "choices": [
+        "Behind the abdominal cavity, above the level of the umbilicus",
+        "Inside the lower abdominal cavity, below the level of the umbilicus",
+        "In the chest, behind the lungs",
+        "Along the front of the pelvis, beside the bladder"
+      ],
+      "answer": 0,
+      "explanation": "The kidneys are retroperitoneal — behind the abdominal cavity — and sit above the umbilicus, which is why kidney pain shows up in the flank and back.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Urinary system anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "The same region behind the abdominal cavity that holds the kidneys holds other structures as well. Which set of structures also sits back there with the kidneys?",
+      "choices": [
+        "The heart and the lungs",
+        "The trachea and the esophagus",
+        "The adrenal glands and the pancreas",
+        "The spleen and the stomach"
+      ],
+      "answer": 2,
+      "explanation": "The adrenal glands sit on top of each kidney, and the pancreas is also retroperitoneal; the liver, gallbladder, and part of the large intestine are nearby sources to consider for right-sided pain.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Urinary system anatomy",
+      "topic_n": 5
+    },
+    {
+      "format": "build-list",
+      "question": "The Tulip Lane patient's stone is on the move. Put the structures in the order urine — and a stone traveling with it — passes through them, from where urine is made to where it leaves the body.",
+      "options": [
+        "Urinary bladder",
+        "Urethra",
+        "Kidney",
+        "Ureter"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "Urine is made in the kidney, travels down the ureter to the bladder, and leaves through the urethra. A stone on that same trip irritates the ureter as it goes, which is why the pain comes in waves, spreads toward the groin, and can put blood in the urine (hematuria), with nausea or vomiting from the pain and stress.",
+      "topic": "Urinary system anatomy",
+      "topic_n": 5,
+      "source": "Case Study — Chapter 6"
+    },
+    {
+      "question": "Put the Tulip Lane findings together: the pain started suddenly with no injury he can recall, it rises and falls in waves, he is restless and cannot find a comfortable position, and he has tenderness over his right flank. What do these clues most strongly point to?",
+      "choices": [
+        "A pulled back muscle from lifting",
+        "A slipped spinal disc",
+        "A fractured vertebra from a fall he forgot",
+        "A kidney stone"
+      ],
+      "answer": 3,
+      "explanation": "Sudden onset without trauma, spasmodic wave-like pain, restlessness, and flank tenderness are the classic presentation of a kidney stone — not of a traumatic back injury, which he would usually be able to explain and which does not come in waves.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Urinary system anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "Your partner quizzes a trainee on the ride back: the kidneys are the topmost part of which body system, and how does that system move waste out of the body?",
+      "choices": [
+        "The bladder filters blood and makes urine, which the kidneys store and release through the ureters",
+        "The ureters filter blood, and the kidneys drain the waste straight out through the skin",
+        "The kidneys filter blood and produce urine, which travels through the ureters to the bladder and leaves the body through the urethra",
+        "The kidneys store urine made by the bladder, and the urethra filters it before it leaves"
+      ],
+      "answer": 2,
+      "explanation": "The kidneys are the most superior part of the urinary system. They filter blood and produce urine; each ureter carries it to the bladder, which empties through the urethra. The system also controls fluid balance and helps control blood pH.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Urinary system anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "The Tulip Lane patient insists he must have 'hurt his back,' but he cannot name any injury. Why does your knowledge of anatomy change how you assess him?",
+      "choices": [
+        "It tells you which structures lie under the painful area — muscle, spine, or kidney — so you can direct your palpation, questions, and treatment plan",
+        "It doesn't change anything; back pain is a muscle injury until the hospital proves otherwise",
+        "It lets you skip the history, since the anatomy already tells you the diagnosis",
+        "It only matters for trauma patients, not for medical complaints like his"
+      ],
+      "answer": 0,
+      "explanation": "Back pain can come from trauma, muscle pulls, slipped discs, or kidney stones. Knowing which structures cause which symptoms lets you focus the assessment — palpation, movement, onset, and character of pain — instead of guessing.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Anatomy in assessment and communication",
+      "topic_n": 6
+    },
+    {
+      "question": "Suppose the Tulip Lane crew had decided the patient's pain was a spinal injury and treated it that way, instead of recognizing the kidney problem. What would most likely have happened to his care?",
+      "choices": [
+        "His pain would have eased faster once he was immobilized",
+        "Nothing would change, because the treatments for the two problems are interchangeable",
+        "Immobilization could have increased his pain, and pain management and position of comfort would have been delayed",
+        "He would have received an IV and morphine sooner"
+      ],
+      "answer": 2,
+      "explanation": "Treating a kidney stone like a spinal injury leads to immobilization that can worsen the pain, and it delays the care he actually needed — position of comfort, an IV, and pain management. Missing the cause can mean treating the patient incorrectly.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Anatomy in assessment and communication",
+      "topic_n": 6
+    },
+    {
+      "question": "At the hospital, the paramedic's handoff uses precise anatomic terms, and the emergency physician clearly comes away trusting the crew's knowledge. Why does speaking that shared language have that effect?",
+      "choices": [
+        "Hospital staff are required to trust any crew that uses technical words",
+        "A common terminology makes communication clearer, supports continuity of care, and builds trust and respect for the prehospital provider",
+        "Technical terms hide any uncertainty the crew has about the patient",
+        "It shortens the handoff so the crew can clear the hospital faster"
+      ],
+      "answer": 1,
+      "explanation": "Sharing the same anatomy and terminology with other providers improves communication and patient care, and it raises the level of trust and respect those providers have in you and your agency.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Anatomy in assessment and communication",
+      "topic_n": 6
+    },
+    {
+      "question": "Your partner asks you to write the narrative for the Tulip Lane call, and the report becomes part of the patient's official record. The hospital team never saw the scene. How does using correct anatomic terminology in your documentation help them?",
+      "choices": [
+        "It protects the agency from having to share the report with the hospital",
+        "It replaces the need to record his vital signs in the report",
+        "It lets the hospital bill the call at a higher level",
+        "It paints an accurate picture of what you found and where, so they can move straight to focused care instead of restarting the assessment"
+      ],
+      "answer": 3,
+      "explanation": "Good documentation paints a picture of the scene and your findings for providers who were not there. Accurate anatomic terms, the treatment given, and changes in vital signs help the hospital team continue care promptly instead of starting over.",
+      "source": "Case Study — Chapter 6",
+      "topic": "Anatomy in assessment and communication",
+      "topic_n": 6
+    },
+    {
+      "question": "A CT image shows your patient's body sliced across the waist into upper and lower sections. Which plane produced that view?",
+      "choices": [
+        "Transverse plane",
+        "Coronal plane",
+        "Sagittal plane",
+        "Midsagittal plane"
+      ],
+      "answer": 0,
+      "explanation": "The transverse plane divides the body into top and bottom parts. The coronal plane divides front from back, and the sagittal planes divide left from right.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "An MRI view shows only the right half of a patient's head, split from the left half by a front-to-back vertical cut. Which plane is this?",
+      "choices": [
+        "Transverse plane",
+        "Sagittal plane",
+        "Coronal plane",
+        "Anatomic plane"
+      ],
+      "answer": 1,
+      "explanation": "A sagittal plane divides the body into left and right parts; when the cut runs exactly down the midline it is the midsagittal plane.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "Directional terms only work if everyone pictures the patient the same way. Your patient stands facing you, arms at his sides, while you describe his injuries for the run report. For that description to be based on the anatomic position, his palms must be facing:",
+      "choices": [
+        "Forward, the same direction he is facing",
+        "Backward, toward the backs of his legs",
+        "Inward, pressed against his thighs",
+        "Upward, toward the ceiling"
+      ],
+      "answer": 0,
+      "explanation": "The anatomic position is standing, facing forward, arms at the sides, with the palms, head, and feet all facing forward. Every directional term in a report is based on that position, no matter how the patient was actually found.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient is stabbed just to the right of the umbilicus. Working from that surface landmark to judge what lies underneath it, the structure most likely injured is the:",
+      "choices": [
+        "Small intestine",
+        "Liver",
+        "Spleen",
+        "Urinary bladder"
+      ],
+      "answer": 0,
+      "explanation": "Topographic anatomy is the study of the superficial landmarks of the body that serve as guides to the structures lying beneath them. At the level of the umbilicus the abdomen is filled mainly by loops of small intestine; the liver sits higher on the right, the spleen higher on the left, and the bladder lower in the pelvis.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "Your partner documents a bruise as 'just inferior to the umbilicus.' Where is that bruise?",
+      "choices": [
+        "Just below the navel",
+        "Just below the kneecap",
+        "Just below the tip of the sternum",
+        "Just below the chin"
+      ],
+      "answer": 0,
+      "explanation": "The umbilicus is the navel, or belly button, so the bruise is just below the belly button.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient struck his forehead on the windshield and also has a wound at the very back of his head. The forehead bone and the most posterior skull bone are the:",
+      "choices": [
+        "Parietal and temporal bones",
+        "Frontal and occipital bones",
+        "Temporal and frontal bones",
+        "Occipital and parietal bones"
+      ],
+      "answer": 1,
+      "explanation": "The frontal bones form the forehead and the occipital bone is the most posterior bone of the cranium. The parietal bones lie between the temporal and occipital regions, and the temporal bones form the temples at the sides.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "format": "dd-sort",
+      "question": "Facial fractures from the crash are being sorted by bone. Drag each finding to the bone it belongs to.",
+      "targets": [
+        "Maxillae",
+        "Mandible",
+        "Zygomas"
+      ],
+      "items": [
+        {
+          "text": "Holds the upper teeth and helps form the floor of the eye socket",
+          "target": 0
+        },
+        {
+          "text": "The lower jaw — the only facial bone that moves when a patient talks or chews",
+          "target": 1
+        },
+        {
+          "text": "The cheekbone, bruised and unstable after a blow to the side of the face",
+          "target": 2
+        },
+        {
+          "text": "Forms the upper jaw",
+          "target": 0
+        },
+        {
+          "text": "Fractured by a blow to the chin, leaving the lower teeth misaligned",
+          "target": 1
+        }
+      ],
+      "explanation": "The maxillae are the upper jawbones; they hold the upper teeth and assist in forming the orbit (eye socket), the nasal cavity, and the palate. The mandible is the lower jaw — the only facial bone that moves. The zygomas are the cheekbones.",
+      "topic": "Skeletal system",
+      "topic_n": 2,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "A trauma patient has a depressed fracture of the skull vault, and the trauma surgeon is most worried about the brain tissue directly beneath it and about pressure at the base of the skull, where the brain connects to the spinal cord. The vault that encloses the brain, and the large opening at its base, are the:",
+      "choices": [
+        "Maxilla and foramen magnum",
+        "Orbit and cranium",
+        "Calvarium and foramen ovale",
+        "Cranium and foramen magnum"
+      ],
+      "answer": 3,
+      "explanation": "The cranium encloses the brain and is composed of eight bones. The foramen magnum is the large opening at the base of the skull through which the brain connects to the spinal cord.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A diver who hit his head may have injured the vertebrae in his neck, while a fall patient hurt the vertebrae between the neck and the lower back, where the ribs attach. Those two regions are the:",
+      "choices": [
+        "Cervical and thoracic spine",
+        "Lumbar and cervical spine",
+        "Thoracic and sacral spine",
+        "Cervical and lumbar spine"
+      ],
+      "answer": 0,
+      "explanation": "The cervical spine is the first seven vertebrae, in the neck. The thoracic spine is the 12 vertebrae between the cervical and lumbar regions, with a pair of ribs attached to each; the lumbar spine is the lowest five nonfused vertebrae.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient fell backward onto concrete and now has pain and tenderness along the midline of his back, from his neck down to his tailbone. The midline structure you are palpating — stacked bones separated by tough, elastic disks, ending in the fused sacrum and the tailbone — is the:",
+      "choices": [
+        "Pelvic girdle",
+        "Vertebral column",
+        "Rib cage",
+        "Appendicular skeleton"
+      ],
+      "answer": 1,
+      "explanation": "The vertebral column is formed by the 33 vertebrae separated by intervertebral disks. The sacrum is five fused sacral vertebrae, and the coccyx — the last three or four vertebrae — is the tailbone.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A crash patient has an unstable pelvis that seems to 'open' when you gently press on it, and the crew is worried about bleeding inside the ring. On each side, that ring is formed by the fusion of which three bones?",
+      "choices": [
+        "Sacrum, coccyx, and pubis",
+        "Femur, ilium, and ischium",
+        "Ilium, ischium, and pubis",
+        "Ilium, pubis, and sacrum"
+      ],
+      "answer": 2,
+      "explanation": "Each side of the pelvic ring is formed by the fusion of the ilium, the ischium, and the pubis. The sacrum joins the ring to the vertebral column at the sacroiliac joint but is not one of the three fused hip bones.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "After a head-on crash, a patient's leg is shortened and turned inward, and he cannot move it. The ball at the top of his femur has been driven out of the cup-shaped socket in his pelvis where it normally sits. That socket is the:",
+      "choices": [
+        "Glenoid cavity",
+        "Pubic symphysis",
+        "Sacroiliac joint",
+        "Acetabulum"
+      ],
+      "answer": 3,
+      "explanation": "The femoral head fits snugly into the acetabulum, the depression where the pelvis's three component bones join. The pelvic girdle connects the legs to the axial skeleton, and the sacroiliac joint connects the pelvis to the vertebral column.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "One patient from a crash has a fractured skull, two broken ribs, and a fractured vertebra. Every one of those bones belongs to the same division of the skeleton — the:",
+      "choices": [
+        "Axial skeleton",
+        "Appendicular skeleton",
+        "Pectoral girdle",
+        "Pelvic girdle"
+      ],
+      "answer": 0,
+      "explanation": "The axial skeleton comprises the skull, vertebral column, and rib cage — the central axis of the body. The appendicular skeleton comprises the arms, legs, pelvis, and shoulder girdle.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A cyclist goes over the handlebars and lands on his shoulder, fracturing both his collarbone and his shoulder blade. Unlike the pelvis, this girdle anchors the arm to the trunk through the collarbone alone, which is one reason it gives way so often in falls. The girdle made up of the clavicles and scapulae is the:",
+      "choices": [
+        "Pelvic girdle",
+        "Pectoral girdle",
+        "Thoracic cage",
+        "Vertebral column"
+      ],
+      "answer": 1,
+      "explanation": "The pectoral girdle supports the arms and comprises the clavicles and scapulae. The clavicle (collarbone) sits lateral to the sternum and anterior to the scapula (shoulder blade).",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient fell on an outstretched arm. The bone of the upper arm, and the inner forearm bone on the side opposite the thumb, are the:",
+      "choices": [
+        "Radius and ulna",
+        "Humerus and radius",
+        "Humerus and ulna",
+        "Clavicle and ulna"
+      ],
+      "answer": 2,
+      "explanation": "The humerus is the supporting bone of the upper arm. In the forearm, the ulna is the inner bone on the side opposite the thumb; the radius is on the thumb side.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "You splint a crushed hand. From the wrist outward, the small wrist bones, the bones of the hand, and the finger bones are the:",
+      "choices": [
+        "Tarsals, metatarsals, and phalanges",
+        "Carpals, phalanges, and metacarpals",
+        "Metacarpals, carpals, and phalanges",
+        "Carpals, metacarpals, and phalanges"
+      ],
+      "answer": 3,
+      "explanation": "The carpals are the small bones of the wrist, the metacarpals are the bones of the hand between the carpals and the fingers, and the phalanges are the bones of the fingers and toes.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient has a deformity of the lower leg. The larger shinbone and the smaller bone on the lateral side of the lower leg are the:",
+      "choices": [
+        "Tibia and fibula",
+        "Tibia and femur",
+        "Femur and fibula",
+        "Fibula and patella"
+      ],
+      "answer": 0,
+      "explanation": "The tibia is the shinbone, the larger of the two lower leg bones. The fibula is the smaller lower leg bone, located on the lateral side.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "You are sorting the bones of the foot after a fall. For each description, mark whether the bone is one of the tarsals or one of the metatarsals. Three descriptions are tarsals and two are metatarsals.",
+      "columns": [
+        "Tarsals",
+        "Metatarsals"
+      ],
+      "rows": [
+        {
+          "text": "The heel bone, fractured when a patient jumps and lands on his feet",
+          "answer": 0
+        },
+        {
+          "text": "The navicular, one of the small bones of the ankle and midfoot",
+          "answer": 0
+        },
+        {
+          "text": "The long bones that form the forefoot, between the ankle bones and the toes",
+          "answer": 1
+        },
+        {
+          "text": "The ankle bone that sits on top of the heel bone and meets the lower leg",
+          "answer": 0
+        },
+        {
+          "text": "The bones just behind the toes that you feel along the top of the foot",
+          "answer": 1
+        }
+      ],
+      "explanation": "The calcaneus is the heel bone, and it is a tarsal. The tarsals — including the calcaneus, the talus at the ankle, and the navicular — sit between the lower leg bones and the metatarsals of the foot. The metatarsals form the forefoot, just behind the toes. The malleolus is the rounded bony prominence on either side of the ankle, not a foot bone itself.",
+      "topic": "Skeletal system",
+      "topic_n": 2,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "Clear, slippery fluid leaks from a deep laceration over a patient's knee, and the wound probes straight into the joint. That fluid normally sits inside the joint capsule, secreted by its lining to lubricate the joint surfaces. It is:",
+      "choices": [
+        "Cerebrospinal fluid",
+        "Plasma",
+        "Synovial fluid",
+        "Lymph"
+      ],
+      "answer": 2,
+      "explanation": "The joint capsule is the fibrous sac enclosing a joint; its lining, the synovial membrane, secretes synovial fluid, the small amount of liquid that lubricates the joint.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A weightlifter feels a pop where a muscle meets bone, while a football player's sprain damaged the tissue connecting bone to bone. The tissue that attaches muscle to bone is a:",
+      "choices": [
+        "Ligament",
+        "Cartilage band",
+        "Joint capsule",
+        "Tendon"
+      ],
+      "answer": 3,
+      "explanation": "Tendons are fibrous connective tissue that attach muscle to bone. Ligaments are bands of fibrous tissue that connect bones to bones and support and strengthen a joint — the tissue injured in a sprain.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "An older patient with years of knee pain is told the smooth, pearly covering on the ends of her femur and tibia has worn thin, so the bone ends now grind against each other instead of gliding. That covering is:",
+      "choices": [
+        "Articular cartilage",
+        "Synovial membrane",
+        "Periosteum",
+        "Ligament"
+      ],
+      "answer": 0,
+      "explanation": "Articular cartilage is the pearly white layer of specialized cartilage covering the contact surfaces on the ends of bones. Cartilage in general forms the support structure of the skeletal system and provides cushioning.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "At the place where two bones come into contact, your patient bends his elbow to bring his hand toward his shoulder, then straightens it again. Bending and straightening a joint are called:",
+      "choices": [
+        "Rotation and circumduction",
+        "Flexion and extension",
+        "Abduction and adduction",
+        "Pronation and supination"
+      ],
+      "answer": 1,
+      "explanation": "A joint is the place where two bones come into contact. Flexion is the bending of a joint and extension is its straightening.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient is unconscious and under anesthesia, yet his intestines keep squeezing food along in waves the whole time. That is possible because the wall of the gastrointestinal tract is made of muscle that works entirely without conscious control —:",
+      "choices": [
+        "Skeletal muscle",
+        "Cardiac muscle",
+        "Smooth muscle",
+        "Voluntary muscle"
+      ],
+      "answer": 2,
+      "explanation": "Smooth muscle is involuntary muscle and constitutes the bulk of the gastrointestinal tract. Skeletal muscle is striated, voluntary muscle attached to bones; voluntary muscle is under direct control of the brain, and involuntary muscle is under no conscious control.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient cannot straighten his elbow after an injury to the muscle in the back of the upper arm. That muscle is the:",
+      "choices": [
+        "Biceps",
+        "Quadriceps",
+        "Deltoid",
+        "Triceps"
+      ],
+      "answer": 3,
+      "explanation": "The triceps is the muscle in the back of the upper arm and extends the elbow. The biceps is the large muscle covering the front of the humerus.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A football player takes a helmet directly to the front of his knee and fractures the small, specialized bone that sits inside the tendon of his quadriceps muscle. That bone is the:",
+      "choices": [
+        "Patella",
+        "Calcaneus",
+        "Malleolus",
+        "Fabella"
+      ],
+      "answer": 0,
+      "explanation": "The patella is the kneecap, a specialized bone lying within the tendon of the quadriceps muscle.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient who has lost a lot of blood is cool and clammy, with a rapid, weak pulse and growing confusion. His tissues are not getting the circulation they need to keep his cells working. This failure state is called:",
+      "choices": [
+        "Hypoxia",
+        "Shock (hypoperfusion)",
+        "Respiratory compromise",
+        "Diffusion failure"
+      ],
+      "answer": 1,
+      "explanation": "Perfusion is the flow of blood through body tissues and vessels. Shock — also called hypoperfusion — is the condition in which the circulatory system fails to provide sufficient circulation to maintain normal cellular function, and it shows up as cool, clammy skin, a rapid weak pulse, and altered mentation.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "One patient's cells are releasing energy from glucose with plenty of oxygen available. Another patient's cells, in a limb with almost no blood flow, are releasing energy from glucose without oxygen. Different pathways, but both are part of the single overall process that supplies cells with energy from nutrients —:",
+      "choices": [
+        "Oncotic pressure",
+        "Diffusion",
+        "Cellular metabolism",
+        "Ventilation"
+      ],
+      "answer": 2,
+      "explanation": "Cellular metabolism is the set of chemical reactions that supplies cells with energy, including both aerobic and anaerobic metabolism. Metabolism in general is the biochemical process that produces energy from nutrients within the cells.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "During a long, difficult resuscitation, a patient's cells keep burning through their stored energy currency faster than the failing circulation can replace it, and one by one the cellular pumps that keep cells alive shut down. The energy-storing nucleotide being depleted is:",
+      "choices": [
+        "DNA",
+        "Hemoglobin",
+        "Lactic acid",
+        "Adenosine triphosphate (ATP)"
+      ],
+      "answer": 3,
+      "explanation": "Adenosine triphosphate (ATP) is the nucleotide involved in energy metabolism and is used to store energy for the cells. When ATP runs out, the pumps that maintain the cell's internal environment fail.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "Fluid is pushed within a capillary by the pressure of water against the vessel walls, and drawn in by the pull created by plasma proteins. The protein-driven pull is called:",
+      "choices": [
+        "Oncotic pressure",
+        "Hydrostatic pressure",
+        "Systemic vascular resistance",
+        "Diffusion"
+      ],
+      "answer": 0,
+      "explanation": "Oncotic pressure is the pressure drawing water into the capillary as a result of the presence of plasma proteins. Hydrostatic pressure is the pressure of water against the walls of its container.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "A burn patient's arm swells steadily over the first hours of care. The swelling is fluid that has leaked out of his capillaries and collected in the spaces between his cells — not inside the cells themselves. That compartment is the:",
+      "choices": [
+        "Intracellular space",
+        "Interstitial space",
+        "Pleural space",
+        "Peritoneal space"
+      ],
+      "answer": 1,
+      "explanation": "The interstitial space is the space in between the cells. The intracellular space is the space within the cells themselves.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "Your patient takes in about 500 mL of air with each breath and breathes 12 times per minute. His minute volume is:",
+      "choices": [
+        "500 mL",
+        "5,000 mL",
+        "6,000 mL",
+        "12,500 mL"
+      ],
+      "answer": 2,
+      "explanation": "Minute volume is the volume of air moved in and out of the lungs per minute: tidal volume (the air moved in one breath, here 500 mL) multiplied by the respiratory rate (12) equals 6,000 mL.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "During lung testing, a patient breathes out as hard and as completely as he possibly can — yet the technician tells him roughly a liter of air still remains in his lungs that no effort can expel. That remaining air is the:",
+      "choices": [
+        "Tidal volume",
+        "Expiratory reserve volume",
+        "Inspiratory reserve volume",
+        "Residual volume"
+      ],
+      "answer": 3,
+      "explanation": "Residual volume is the air that remains in the lungs after maximal expiration. The expiratory reserve is the extra air that can be exhaled after a normal breath out, and the inspiratory reserve is the extra air that can be inhaled after a normal breath in.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "A well-meaning rescuer ventilates a patient through an extra-long length of tubing. Even if the chest rises, part of every breath just fills the tubing and the patient's trachea and bronchi, where no gas exchange can happen. The portions of the airway that hold air but cannot take part in gas exchange are called:",
+      "choices": [
+        "Dead space",
+        "Pleural space",
+        "Interstitial space",
+        "Residual volume"
+      ],
+      "answer": 0,
+      "explanation": "Dead space is any portion of the airway that contains air but cannot participate in gas exchange, such as the trachea and bronchi. Added tubing increases dead space and wastes part of every breath.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient with a pulmonary embolism has good chest rise and clear breath sounds, and you are giving him oxygen — yet his oxygen level stays low. Which statement best explains what is happening in the affected part of his lung?",
+      "choices": [
+        "Air reaches the alveoli, but blood flow past those alveoli is blocked, so gas exchange cannot take place there",
+        "Blood flows past the alveoli normally, but no air reaches them because the bronchus is blocked",
+        "Air and blood both reach the alveoli, but the alveolar walls have thickened so gases cannot cross",
+        "Air and blood both reach the alveoli normally, but his blood cannot carry the oxygen it picks up"
+      ],
+      "answer": 0,
+      "explanation": "The V/Q ratio compares how much gas is being moved with how much blood is flowing around the alveoli. An embolism blocks the blood side of that match: the alveoli are ventilated but not perfused, so their air never exchanges gas, and the oxygen level stays low despite good air movement.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "You give a hypoxic patient supplemental oxygen, raising the oxygen concentration inside her alveoli — and more oxygen moves into her blood. That works because oxygen moves from where it is more concentrated to where it is less concentrated, a process called:",
+      "choices": [
+        "Perfusion",
+        "Ventilation",
+        "Diffusion",
+        "Peristalsis"
+      ],
+      "answer": 2,
+      "explanation": "Diffusion is the movement of a gas from an area of higher concentration to an area of lower concentration. Ventilation is the exchange of air between the lungs and the environment, and respiration is the overall process of exchanging oxygen and carbon dioxide.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient with chronic lung disease who retains carbon dioxide has grown drowsy and hard to rouse. His blood gas shows a carbon dioxide level well above normal. The abnormality behind his drowsiness is:",
+      "choices": [
+        "Hypoxia",
+        "Cyanosis",
+        "Apnea",
+        "Hypercapnia"
+      ],
+      "answer": 3,
+      "explanation": "Hypercapnia (also called hypercarbia) is an abnormally high level of carbon dioxide in the bloodstream, and rising carbon dioxide depresses the level of consciousness. Hypoxia is a deficient oxygen concentration in the tissues.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "Over the past hour, a patient with severe asthma has become exhausted. His breathing is shallower, his oxygen level is falling, and he can no longer move gas well enough to meet his body's needs — though he is still breathing on his own. This state is called:",
+      "choices": [
+        "Respiratory compromise",
+        "Hyperventilation",
+        "Dead space",
+        "Agonal breathing"
+      ],
+      "answer": 0,
+      "explanation": "Respiratory compromise is the inability of the body to move gas effectively. Left uncorrected, it forces cells into anaerobic metabolism and they begin to die.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "format": "dd-label",
+      "question": "Two abnormal breathing patterns keep showing up on calls. Label each finding with the pattern it describes; each label is used more than once.",
+      "labels": [
+        "Labored breathing",
+        "Agonal gasps"
+      ],
+      "items": [
+        {
+          "text": "The muscles of the neck, chest, back, and abdomen are visibly helping to expand the chest",
+          "label": 0
+        },
+        {
+          "text": "Minutes after a collapse, an unresponsive patient takes an occasional slow, gasping breath",
+          "label": 1
+        },
+        {
+          "text": "Breathing takes obvious extra effort because air movement into the lungs is impaired",
+          "label": 0
+        },
+        {
+          "text": "Isolated gasps in a patient in cardiac arrest — not effective breathing",
+          "label": 1
+        },
+        {
+          "text": "The patient is working hard with every breath just to move air",
+          "label": 0
+        }
+      ],
+      "explanation": "Labored breathing is the use of muscles of the chest, back, and abdomen to assist in expanding the chest; it occurs when air movement into the lungs is impaired and extra effort is needed. Agonal gasps are an abnormal pattern of slow, gasping breaths, sometimes seen in patients in cardiac arrest — they are not effective breathing.",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "Minutes after a collapse, an unresponsive patient takes only occasional slow, gasping breaths. This abnormal pattern, sometimes seen in cardiac arrest, is:",
+      "choices": [
+        "Labored breathing",
+        "Hypercapnia",
+        "Agonal gasps",
+        "Kussmaul respirations"
+      ],
+      "answer": 2,
+      "explanation": "Agonal gasps are an abnormal breathing pattern characterized by slow, gasping breaths, sometimes seen in patients in cardiac arrest. They are not effective breathing.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient with chronic lung disease has lived with low blood oxygen for years, and his body has adapted so that the low oxygen level itself — rather than carbon dioxide — is now the main signal telling him to breathe. His crew is careful about how much oxygen they give him for exactly this reason. His breathing is driven by a:",
+      "choices": [
+        "Hypercapnic drive",
+        "Oncotic drive",
+        "Dead space effect",
+        "Hypoxic drive"
+      ],
+      "answer": 3,
+      "explanation": "Hypoxic drive is a condition in which chronically low levels of oxygen in the blood stimulate the respiratory drive; it is seen in patients with chronic lung diseases.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "You squeeze the bag-mask device and watch your apneic patient's chest rise, then fall as air leaves. Before any oxygen can reach his blood, air first has to move into and out of the lungs — and that movement of air between the lungs and the environment, which you are now doing for him, is called:",
+      "choices": [
+        "Ventilation",
+        "Respiration",
+        "Diffusion",
+        "Perfusion"
+      ],
+      "answer": 0,
+      "explanation": "Ventilation is the exchange of air between the lungs and the environment, whether done spontaneously by the patient or with assistance. Respiration is the broader process of exchanging oxygen and carbon dioxide.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Respiratory compromise and metabolism",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient suffers both a brain injury and a spinal cord injury in the same crash. A surgeon remarks that both injuries damage the same division of the nervous system — the one made up of the brain and spinal cord. That division is the:",
+      "choices": [
+        "Peripheral nervous system",
+        "Central nervous system",
+        "Autonomic nervous system",
+        "Somatic nervous system"
+      ],
+      "answer": 1,
+      "explanation": "The central nervous system is the brain and spinal cord. The peripheral nervous system consists of the 31 pairs of spinal nerves and 12 pairs of cranial nerves, and the nervous system as a whole controls virtually all activities of the body.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "A nerve impulse travels through one neuron and on to the next. Put the parts in the order the impulse passes through them, from where the signal is first received to where it is handed off.",
+      "options": [
+        "Axon",
+        "Dendrites of the next neuron",
+        "Dendrites",
+        "Cell body"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "The dendrites receive the signal, the impulse passes through the cell body, and the axon — the long fiber that leaves the cell body — carries it away to the dendrites (receivers) of other neurons. Neurons are the functional units of the nervous system — the nerve cells themselves.",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "A patient touches a hot pan and jerks his hand away. The nerves that carried the sensations of heat and pain from his hand to the central nervous system are:",
+      "choices": [
+        "Motor nerves",
+        "Cranial nerves",
+        "Autonomic nerves",
+        "Sensory nerves"
+      ],
+      "answer": 3,
+      "explanation": "Sensory nerves carry sensations such as touch, taste, smell, heat, cold, and pain from the body to the central nervous system. Motor nerves carry information from the central nervous system out to the muscles.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "After a stroke, a patient can move his mouth and tongue normally but cannot put his thoughts into words, and his reasoning seems slowed. The damage is in the largest subdivision of the brain, where perception and thought are handled — the:",
+      "choices": [
+        "Cerebrum",
+        "Brainstem",
+        "Cerebellum",
+        "Medulla"
+      ],
+      "answer": 0,
+      "explanation": "The cerebrum is the largest subdivision of the brain and handles higher functions such as perception and thought. The brain as a whole is the controlling organ of the body and the center of consciousness.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "A stroke patient can move his arms and legs, but his movements are clumsy and uncoordinated, especially fine movements of his fingers. The 'little brain' that coordinates voluntary movement of large and small muscle groups is the:",
+      "choices": [
+        "Cerebrum",
+        "Cerebellum",
+        "Pons",
+        "Midbrain"
+      ],
+      "answer": 1,
+      "explanation": "The cerebellum is one of the three major subdivisions of the brain; it coordinates the voluntary movement of large muscle groups and provides coordination of small muscle groups.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "On a side-view MRI of a patient with a brainstem injury, you identify the segments in order from top to bottom: the midbrain first, then a segment carrying important crossing nerve fibers, then the lowest segment, which runs straight into the spinal cord. Those second and third segments are the:",
+      "choices": [
+        "Cerebellum and pons",
+        "Midbrain and pons",
+        "Pons and medulla oblongata",
+        "Medulla and cerebrum"
+      ],
+      "answer": 2,
+      "explanation": "The pons lies below the midbrain and above the medulla and contains important nerve fibers. The medulla oblongata is the lowermost part of the brainstem, continuous with the spinal cord; the midbrain helps regulate the level of consciousness.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "format": "options-table",
+      "question": "Two brain structures keep coming up in your head-injury assessments. For each description, mark whether it belongs to the reticular activating system or the cerebellum. Three descriptions belong to the reticular activating system and two belong to the cerebellum.",
+      "columns": [
+        "Reticular activating system",
+        "Cerebellum"
+      ],
+      "rows": [
+        {
+          "text": "Keeps a patient awake and maintains his level of arousal",
+          "answer": 0
+        },
+        {
+          "text": "Coordinates movement — when it is injured, a patient's movements turn clumsy and uncoordinated",
+          "answer": 1
+        },
+        {
+          "text": "Sits in the upper brainstem",
+          "answer": 0
+        },
+        {
+          "text": "Fine-tunes balance and voluntary movement",
+          "answer": 1
+        },
+        {
+          "text": "When it fails, a head-injured patient cannot stay awake even with stimulation",
+          "answer": 0
+        }
+      ],
+      "explanation": "The reticular activating system, located in the upper brainstem, is responsible for maintenance of consciousness, specifically one's level of arousal. The cerebellum handles coordination — balance and fine, voluntary movement — which is why cerebellar injury shows up as clumsy, uncoordinated movement rather than loss of consciousness.",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "A diver's spine fractures and dislocates, crushing the structure that runs inside the spinal canal. He loses all movement and sensation below the injury, because that structure carries virtually every nerve message between the brain and the rest of the body. It is the:",
+      "choices": [
+        "Spinal cord",
+        "Peripheral nerve trunk",
+        "Cerebrospinal fluid",
+        "Vertebral column"
+      ],
+      "answer": 0,
+      "explanation": "The spinal cord is an extension of the brain composed of virtually all the nerves carrying messages between the brain and the rest of the body; it lies inside and is protected by the spinal canal.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "After a skull fracture, clear, watery fluid keeps draining from a patient's ear. Lab testing confirms it is the same fluid that is made in the brain's ventricles and normally flows around the brain and spinal cord, bathing and cushioning them. That fluid is:",
+      "choices": [
+        "Plasma",
+        "Cerebrospinal fluid",
+        "Lymph",
+        "Synovial fluid"
+      ],
+      "answer": 1,
+      "explanation": "Cerebrospinal fluid is produced in the ventricles of the brain and flows in the subarachnoid space, bathing the meninges and the brain and spinal cord.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "At rest after a large meal, a healthy patient's body focuses on digestion and relaxation. The autonomic division in control then — and the separate system that governs voluntary movement — are the:",
+      "choices": [
+        "Sympathetic and somatic systems",
+        "Parasympathetic and sympathetic systems",
+        "Parasympathetic and somatic systems",
+        "Somatic and autonomic systems"
+      ],
+      "answer": 2,
+      "explanation": "The parasympathetic nervous system controls vegetative functions such as digestion of food and relaxation. The somatic nervous system regulates activities over which there is voluntary control, while the sympathetic division handles active, stressful responses.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient in shock is given a drug that mimics norepinephrine-type stimulation, and his heart starts beating harder and faster — exactly the effect the medics wanted. The receptors producing that increase in the rate and force of contraction are the:",
+      "choices": [
+        "Alpha-adrenergic receptors",
+        "Oncotic receptors",
+        "Cholinergic receptors",
+        "Beta-adrenergic receptors"
+      ],
+      "answer": 3,
+      "explanation": "Beta-adrenergic receptors, when stimulated, increase the force of contraction and heart rate. Alpha-adrenergic receptors cause constriction of blood vessels. 'Adrenergic' pertains to nerves that release the neurotransmitter norepinephrine.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "The medication that increases heart rate and blood pressure but also eases breathing problems, and the neurotransmitter sometimes used in shock to constrict blood vessels, are:",
+      "choices": [
+        "Epinephrine and norepinephrine",
+        "Norepinephrine and epinephrine",
+        "Epinephrine and insulin",
+        "Norepinephrine and plasma"
+      ],
+      "answer": 0,
+      "explanation": "Epinephrine increases heart rate and blood pressure and eases breathing by decreasing airway resistance. Norepinephrine is a neurotransmitter and drug used in shock that produces vasoconstriction through its alpha-stimulator properties.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Brain and nervous system control",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient writhes with flank pain as a kidney stone drops out of the kidney and into the ureter. The stone started in the cone-shaped collecting area inside the kidney, where urine gathers before funneling into the ureter. That area is the:",
+      "choices": [
+        "Urinary bladder",
+        "Renal pelvis",
+        "Urethra",
+        "Renal capsule"
+      ],
+      "answer": 1,
+      "explanation": "The renal pelvis is the cone-shaped area that collects urine from the kidneys and funnels it through the ureter into the bladder.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Urinary system anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A postoperative patient cannot urinate, and you can feel a firm, rounded fullness low in his abdomen, just behind the pubic symphysis. It is the smooth-muscle sac that collects and stores urine, now overfull. That sac is the:",
+      "choices": [
+        "Ureter",
+        "Renal pelvis",
+        "Urinary bladder",
+        "Prostate gland"
+      ],
+      "answer": 2,
+      "explanation": "The urinary bladder is a sac of smooth muscle behind the pubic symphysis (the bony prominence at the midline of the lower abdomen) that collects and stores urine. It empties through the urethra.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Urinary system anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A heart attack kills a patch of the heart's thick muscular wall — the layer that actually does the pumping — and that section of wall no longer contracts. That muscle layer is called the:",
+      "choices": [
+        "Cardiac skeleton",
+        "Pericardium",
+        "Endocardial sac",
+        "Myocardium"
+      ],
+      "answer": 3,
+      "explanation": "The myocardium is the heart muscle — the thick muscular wall that does the pumping. When part of it dies in a heart attack, that section of wall can no longer contract.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "format": "build-list",
+      "question": "Follow a drop of blood through the heart and lungs. Put the stops in order, starting where blood returning from the body enters the heart and ending with the chamber that pumps blood out to the body.",
+      "options": [
+        "Left ventricle",
+        "Pulmonary arteries",
+        "Right atrium",
+        "Aorta",
+        "Right ventricle",
+        "Left atrium"
+      ],
+      "order": [
+        2,
+        4,
+        1,
+        5,
+        0,
+        3
+      ],
+      "explanation": "Blood returning from the body enters the right atrium, passes down to the right ventricle, and is pumped through the pulmonary arteries to the lungs. It comes back to the left atrium, drops into the left ventricle, and is pumped out the aorta to the body. The atria are the two upper chambers that receive blood; the ventricles are the two lower chambers that pump it out.",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "After a heart attack damages the small muscles inside a ventricle, the mitral valve leaflets start bulging backward into the atrium every time the ventricle contracts, because the thin bands of fibrous tissue that anchor the leaflets can no longer hold them. Those bands are the:",
+      "choices": [
+        "Ligaments",
+        "Chordae tendineae",
+        "Tunica media",
+        "Trabeculae"
+      ],
+      "answer": 1,
+      "explanation": "The chordae tendineae are thin bands of fibrous tissue that attach to the valves in the heart and prevent them from inverting.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "Blood leaving the right ventricle flows through the pulmonary arteries and their branches, across the lungs, and returns through the pulmonary veins to the left atrium. That loop is the:",
+      "choices": [
+        "Systemic circulation",
+        "Portal circulation",
+        "Pulmonary circulation",
+        "Coronary circulation"
+      ],
+      "answer": 2,
+      "explanation": "That right-heart-to-lungs-to-left-heart loop is the pulmonary circulation. Systemic circulation is the portion of the circulatory system outside the heart and lungs, and the circulatory system overall is the network of arteries, arterioles, capillaries, venules, and veins.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient describes tearing pain that started in his chest and now bores through to his back. Imaging shows a split in the wall of the main artery that leaves the left side of the heart carrying freshly oxygenated blood to the body. That artery is the:",
+      "choices": [
+        "Pulmonary artery",
+        "Superior vena cava",
+        "Carotid artery",
+        "Aorta"
+      ],
+      "answer": 3,
+      "explanation": "The aorta is the main artery leaving the left side of the heart and carrying freshly oxygenated blood to the body.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "Which pairing is correct — the artery carrying oxygen-poor blood from the right ventricle to the lungs, and the veins returning oxygenated blood from the lungs to the left atrium?",
+      "choices": [
+        "Pulmonary artery and pulmonary veins",
+        "Aorta and vena cava",
+        "Pulmonary veins and pulmonary artery",
+        "Hepatic artery and pulmonary veins"
+      ],
+      "answer": 0,
+      "explanation": "The pulmonary artery is the major artery leading from the right ventricle to the lungs and carries oxygen-poor blood. The four pulmonary veins return oxygenated blood from the lungs to the left atrium.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "The two largest veins in the body — one carrying blood from the upper extremities, head, and neck, the other from the lower extremities and pelvis — are the:",
+      "choices": [
+        "Aorta and pulmonary vein",
+        "Superior and inferior vena cava",
+        "Jugular and femoral veins",
+        "Portal and hepatic veins"
+      ],
+      "answer": 1,
+      "explanation": "The superior vena cava drains the upper extremities, head, and neck; the inferior vena cava drains the lower extremities and pelvis. Both return blood to the right atrium.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "Oxygen and carbon dioxide can only trade places between blood and tissue where the vessel walls are thin enough to let them cross. That exchange happens at the level of the tiniest vessels, which sit between the arterioles and the venules — the:",
+      "choices": [
+        "Venules",
+        "Arterioles",
+        "Capillary vessels",
+        "Tunica media"
+      ],
+      "answer": 2,
+      "explanation": "Capillary vessels are the tiny blood vessels between the arterioles and venules that permit transfer of oxygen, carbon dioxide, nutrients, and waste between body tissues and the blood. Arterioles are the smallest branches of arteries leading to that capillary network.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient in shock is cold and clamped down: his vessels have narrowed hard. The narrowing is done by smooth muscle contracting in the middle — and thickest — layer of the vessel walls. That layer is the:",
+      "choices": [
+        "Endothelium",
+        "Tunica intima",
+        "Tunica adventitia",
+        "Tunica media"
+      ],
+      "answer": 3,
+      "explanation": "The tunica media is the middle and thickest layer of a blood vessel wall; its smooth muscle lets the vessel constrict and dilate.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "When you palpate a patient's wrist, the wave of pressure you feel each time the heart contracts and forces blood out of the left ventricle is the:",
+      "choices": [
+        "Pulse",
+        "Blood pressure",
+        "Stroke volume",
+        "Cardiac output"
+      ],
+      "answer": 0,
+      "explanation": "The pulse is the wave of pressure created as the heart contracts and forces blood out of the left ventricle into the arteries.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "You wrap the cuff on a patient's arm and inflate it until the tapping sounds disappear, then note the two numbers as you let the air out. Those numbers report how hard the blood pushes against the walls of the arteries as it passes through them. The vital sign you have just measured is the patient's:",
+      "choices": [
+        "Pulse",
+        "Blood pressure",
+        "Systemic vascular resistance",
+        "Minute volume"
+      ],
+      "answer": 1,
+      "explanation": "Blood pressure is the pressure blood exerts against the walls of the arteries; a sphygmomanometer is the device used to measure it.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "On a cardiac monitor, the period of contraction of the ventricles and the period of their relaxation are called:",
+      "choices": [
+        "Diastole and systole",
+        "Depolarization and repolarization",
+        "Systole and diastole",
+        "Inspiration and expiration"
+      ],
+      "answer": 2,
+      "explanation": "Systole is the contraction, or period of contraction, of the heart — especially the ventricles. Diastole is the relaxation, or period of relaxation, of the heart.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient's heart pumps 70 mL of blood forward with each ventricular contraction and beats 80 times per minute. His cardiac output is:",
+      "choices": [
+        "700 mL per minute",
+        "56,000 mL per minute",
+        "150 mL per minute",
+        "5,600 mL per minute"
+      ],
+      "answer": 3,
+      "explanation": "Cardiac output is the volume of blood circulated by the heart in 1 minute: stroke volume (the volume pumped with each contraction, 70 mL) multiplied by heart rate (beats per minute, 80) equals 5,600 mL per minute.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with a severe infection has vessels that have dilated widely all over his body. His heart is pumping a normal amount of blood, but his pressure keeps falling because there is so little opposition to flow inside his vessels. The property that has dropped — the opposition blood must overcome to move within the vessels — is:",
+      "choices": [
+        "Systemic vascular resistance",
+        "Oncotic pressure",
+        "Hydrostatic pressure",
+        "Stroke volume"
+      ],
+      "answer": 0,
+      "explanation": "Systemic vascular resistance is the resistance blood must overcome to move within the blood vessels; it rises when vessels constrict and falls when they dilate, as in this patient's widespread vasodilation.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "format": "dd-sort",
+      "question": "A tube of a patient's blood settles and separates in the lab. Sort each part of the blood into the group it belongs to.",
+      "targets": [
+        "Plasma",
+        "Formed elements"
+      ],
+      "items": [
+        {
+          "text": "The straw-yellow fluid that rises to the top when the tube settles",
+          "target": 0
+        },
+        {
+          "text": "Red blood cells, which carry oxygen on hemoglobin",
+          "target": 1
+        },
+        {
+          "text": "White blood cells (leukocytes), which defend the body against infection",
+          "target": 1
+        },
+        {
+          "text": "Platelets, the tiny disc-shaped elements that start a clot",
+          "target": 1
+        },
+        {
+          "text": "The fluid portion that carries the cells, nutrients, and cellular waste around the body",
+          "target": 0
+        }
+      ],
+      "explanation": "Plasma is the fluid portion of blood that carries the blood cells and nutrients and transports cellular waste. The formed elements are the cells and cell pieces riding in it: red blood cells (erythrocytes) carry oxygen, white blood cells (leukocytes) defend the body against infection, and platelets start the formation of a blood clot.",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "A carbon monoxide patient's skin looks cherry-red, yet his tissues are starving for oxygen, because the CO has grabbed onto the oxygen-carrying protein inside his red blood cells and will not let go. Those cells, and that protein, are the:",
+      "choices": [
+        "Leukocytes and plasma",
+        "Platelets and fibrin",
+        "Erythrocytes and hemoglobin",
+        "Lymphocytes and albumin"
+      ],
+      "answer": 2,
+      "explanation": "Red blood cells (erythrocytes) carry oxygen to the tissues; hemoglobin is the oxygen-carrying protein found inside them. Carbon monoxide binds that hemoglobin far more tightly than oxygen does.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with a worsening infection has a lab result showing a markedly high count of the blood cells whose job is to defend the body against infection. Those cells — the leukocytes — are the:",
+      "choices": [
+        "Red blood cells",
+        "Erythrocytes",
+        "Platelets",
+        "White blood cells"
+      ],
+      "answer": 3,
+      "explanation": "White blood cells (leukocytes) defend the body against infection, which is why their count climbs during a serious infection. Red blood cells (erythrocytes) carry oxygen, and platelets start clot formation.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with a low count of the smallest formed elements in his blood keeps oozing from a small cut long after it should have stopped, because there are too few of the tiny, disc-shaped elements that start a clot. Those elements are:",
+      "choices": [
+        "Platelets",
+        "Leukocytes",
+        "Erythrocytes",
+        "Lymph nodes"
+      ],
+      "answer": 0,
+      "explanation": "Platelets are tiny, disc-shaped formed elements essential to the initial formation of a blood clot.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "To control bleeding in the thigh, you press on the major artery of the thigh, which is a continuation of the external iliac artery and supplies blood to the lower extremity. That vessel is the:",
+      "choices": [
+        "Popliteal artery",
+        "Femoral artery",
+        "Posterior tibial artery",
+        "Dorsalis pedis artery"
+      ],
+      "answer": 1,
+      "explanation": "The femoral artery is the major artery of the thigh. The posterior tibial and dorsalis pedis arteries are pulse points in the foot.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "To control bleeding in the arm, you press on the major vessel of the upper extremities that supplies blood to the arm. That vessel is the:",
+      "choices": [
+        "Radial artery",
+        "Carotid artery",
+        "Brachial artery",
+        "Axillary vein"
+      ],
+      "answer": 2,
+      "explanation": "The brachial artery is the major vessel supplying the arm. The radial artery is its continuation into the forearm, palpable at the wrist on the thumb side.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "Checking circulation in an injured foot, you palpate just behind the inner ankle bone and on the front of the foot between the first and second metatarsals. Those two pulse points are the:",
+      "choices": [
+        "Femoral and popliteal arteries",
+        "Peroneal and plantar arteries",
+        "Radial and ulnar arteries",
+        "Posterior tibial and dorsalis pedis arteries"
+      ],
+      "answer": 3,
+      "explanation": "The posterior tibial artery sits just behind the medial malleolus and supplies the foot; the dorsalis pedis artery runs on the anterior surface of the foot between the first and second metatarsals.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7
+    },
+    {
+      "question": "A paramedic student is quizzed on a call: the nose, pharynx, trachea, bronchi, lungs, and diaphragm all take part in breathing, so they all belong to one body system. That system is the:",
+      "choices": [
+        "Respiratory system",
+        "Circulatory system",
+        "Musculoskeletal system",
+        "Endocrine system"
+      ],
+      "answer": 0,
+      "explanation": "The respiratory system consists of all the structures that contribute to breathing, including the upper and lower airways.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    },
+    {
+      "question": "You slide a breathing tube past a patient's vocal cords and into the main trunk that carries air down to and from the lungs — the windpipe. The tube's tip now sits in the:",
+      "choices": [
+        "Esophagus",
+        "Trachea",
+        "Bronchus",
+        "Pharynx"
+      ],
+      "answer": 1,
+      "explanation": "The trachea is the windpipe, the main trunk for air passing to and from the lungs.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    },
+    {
+      "format": "options-table",
+      "question": "Two airway structures sit close together at the top of the trachea. For each description, mark whether it describes the epiglottis or the cricoid cartilage. Three descriptions fit the epiglottis and two fit the cricoid cartilage.",
+      "columns": [
+        "Epiglottis",
+        "Cricoid cartilage"
+      ],
+      "rows": [
+        {
+          "text": "The thin, leaf-shaped flap that folds down during swallowing to keep food and liquid out of the airway",
+          "answer": 0
+        },
+        {
+          "text": "The firm ridge of cartilage you palpate just below the Adam's apple before a surgical airway",
+          "answer": 1
+        },
+        {
+          "text": "The structure you gently lift during intubation so you can see the vocal cords behind it",
+          "answer": 0
+        },
+        {
+          "text": "The cartilage that forms the lower part of the larynx",
+          "answer": 1
+        },
+        {
+          "text": "The valve that lets air into the trachea but blocks food and liquid from entering",
+          "answer": 0
+        }
+      ],
+      "explanation": "The epiglottis is the thin, leaf-shaped valve that allows air into the trachea but prevents food and liquid from entering during swallowing — lifting it during intubation exposes the vocal cords. The cricoid cartilage forms the lower part of the larynx, just below the thyroid cartilage (the Adam's apple); the cricothyroid membrane connects the two.",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "A nasal airway slides through the nose into the part of the pharynx that lies above the level of the palate. Food, meanwhile, passes from the back of the mouth down the tubular part of the pharynx that leads toward the esophagus and trachea. Those two parts, in that order, are the:",
+      "choices": [
+        "Oropharynx and nasopharynx",
+        "Nasopharynx and larynx",
+        "Laryngopharynx and trachea",
+        "Nasopharynx and oropharynx"
+      ],
+      "answer": 3,
+      "explanation": "The nasopharynx is the part of the pharynx above the level of the roof of the mouth (palate). The oropharynx is the tubular structure extending vertically from the back of the mouth to the esophagus and trachea.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    },
+    {
+      "question": "Before performing a surgical airway, you palpate the front of the neck: first the firm prominence of cartilage at the upper larynx — the Adam's apple — then the firm ridge of cartilage just below it. In order, the two cartilages under your fingers are the:",
+      "choices": [
+        "Thyroid cartilage and cricoid cartilage",
+        "Cricoid cartilage and thyroid cartilage",
+        "Epiglottis and thyroid cartilage",
+        "Thyroid cartilage and epiglottis"
+      ],
+      "answer": 0,
+      "explanation": "The thyroid cartilage forms the upper part of the larynx (the Adam's apple) and the cricoid cartilage forms its lower part. The cricothyroid membrane is the thin sheet of fascia connecting the two.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    },
+    {
+      "question": "The oxygen you give a patient does him no good until it reaches the tiny air sacs deep in the lungs, where it can finally cross into the blood — and where carbon dioxide crosses back. Those air sacs are the:",
+      "choices": [
+        "Bronchioles",
+        "Alveoli",
+        "Pleura",
+        "Capillaries"
+      ],
+      "answer": 1,
+      "explanation": "The alveoli are the air sacs of the lungs where oxygen and carbon dioxide exchange with the blood in the surrounding capillaries.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    },
+    {
+      "question": "Air from a punctured lung leaks into the potential space between the membranes that cover the lung and line the chest wall, and the lung starts to collapse. Those membranes, and the space between them, are the:",
+      "choices": [
+        "Pericardium and pericardial space",
+        "Diaphragm and thoracic space",
+        "Pleura and pleural space",
+        "Mediastinum and pleural sac"
+      ],
+      "answer": 2,
+      "explanation": "The pleura are the serous membranes covering the lungs and lining the thorax. The pleural space is the potential space between the parietal and visceral pleura — 'potential' because under normal conditions the space does not exist.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    },
+    {
+      "question": "A patient with a spinal cord injury high in the neck has lost the use of the muscular dome under his chest — the muscle whose contraction normally pulls air into the lungs — and he cannot breathe on his own. That muscle is the:",
+      "choices": [
+        "Peritoneum",
+        "Intercostal sheet",
+        "Pleura",
+        "Diaphragm"
+      ],
+      "answer": 3,
+      "explanation": "The diaphragm is the muscular dome separating the thorax from the abdominal cavity; its contraction drives inhalation.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    },
+    {
+      "format": "build-list",
+      "question": "A bite of food is on its way through the digestive tract. Put the stops in order, from swallowing to the end of the line.",
+      "options": [
+        "Stomach",
+        "Pharynx",
+        "Large intestine",
+        "Esophagus",
+        "Small intestine"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "explanation": "Food passes from the pharynx down the esophagus — the collapsible tube whose wavelike smooth-muscle contractions (peristalsis) propel contents along — into the stomach, then through the small intestine, and finally the large intestine. Digestion itself is the processing of food that nourishes the individual cells of the body.",
+      "topic": "Digestive system",
+      "topic_n": 9,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "After emergency surgery removes most of the digestive tube between a patient's stomach and his cecum — the long, coiled section made up of the duodenum, jejunum, and ileum — he can no longer absorb most nutrients from food. The removed tube is the:",
+      "choices": [
+        "Large intestine",
+        "Small intestine",
+        "Colon",
+        "Rectum"
+      ],
+      "answer": 1,
+      "explanation": "The small intestine runs from the stomach to the cecum and comprises the duodenum, jejunum, and ileum, and it is where most nutrient absorption happens. The large intestine encircles the abdomen around the small bowel.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Digestive system",
+      "topic_n": 9
+    },
+    {
+      "question": "A teenager with worsening pain low on the right side of his abdomen is taken to surgery, where the surgeon removes a small, inflamed, tube-shaped structure hanging off the lower border of the first part of the large intestine, right where the ileum empties into it. Those two structures are the:",
+      "choices": [
+        "Colon, with the gallbladder attached",
+        "Rectum, with the appendix attached",
+        "Cecum, with the appendix attached",
+        "Ileum, with the cecum attached"
+      ],
+      "answer": 2,
+      "explanation": "The cecum is the first part of the large intestine, and the appendix is the small tubular structure attached to its lower border in the right lower quadrant. The rectum is the lowermost end of the colon.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Digestive system",
+      "topic_n": 9
+    },
+    {
+      "question": "A patient gets sharp pain under her right ribs after fatty meals, and ultrasound shows stones in the small sac tucked under her liver. The sac collects bile the liver makes and discharges it into the duodenum when she eats. It is the:",
+      "choices": [
+        "Pancreas",
+        "Appendix",
+        "Spleen",
+        "Gallbladder"
+      ],
+      "answer": 3,
+      "explanation": "The gallbladder is the sac on the undersurface of the liver that collects bile from the liver and discharges it into the duodenum through the bile ducts. The liver itself is the large solid organ in the right upper quadrant that produces bile.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Digestive system",
+      "topic_n": 9
+    },
+    {
+      "question": "A patient with severe upper abdominal pain boring through to his back has inflammation of the flat, solid organ that lies below the liver and stomach. The same organ makes most of his digestive enzymes — and the insulin his body needs. It is the:",
+      "choices": [
+        "Pancreas",
+        "Spleen",
+        "Gallbladder",
+        "Adrenal gland"
+      ],
+      "answer": 0,
+      "explanation": "The pancreas produces most digestive enzymes and the hormone insulin. (It also sits in the retroperitoneal space, behind the abdominal cavity.)",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Digestive system",
+      "topic_n": 9
+    },
+    {
+      "question": "Shortly after a big meal, a patient vomits up a soupy mixture of partially digested food blended with stomach secretions — the same mixture that would normally leave the stomach and enter the small intestine. That mixture is called:",
+      "choices": [
+        "Bile",
+        "Chyme",
+        "Mucus",
+        "Plasma"
+      ],
+      "answer": 1,
+      "explanation": "Chyme is the substance that leaves the stomach — a combination of the eaten foods with added stomach secretions.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Digestive system",
+      "topic_n": 9
+    },
+    {
+      "question": "A patient with a partial-thickness burn has blistering and strong pain: the burn went through the thin outer layer of skin, whose sealed cells form a watertight cover, and into the inner layer packed with hair follicles, sweat glands, nerve endings, and blood vessels. Those two layers, outer and inner, are the:",
+      "choices": [
+        "Dermis and epidermis",
+        "Stratum corneum and germinal layer",
+        "Epidermis and dermis",
+        "Subcutaneous tissue and dermis"
+      ],
+      "answer": 2,
+      "explanation": "The epidermis is the outer layer of skin; the dermis is the inner layer, containing hair follicles, sweat glands, nerve endings, and blood vessels — which is why a burn reaching the dermis is painful.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "question": "A deep abrasion heals from the bottom up, because new skin cells are made in the deepest layer of the epidermis. The scrape also tore into the largely fatty tissue directly under the dermis, the tissue that insulates the body. Those two structures are the:",
+      "choices": [
+        "Subcutaneous tissue and germinal layer",
+        "Stratum corneum and dermis",
+        "Germinal layer and sebaceous layer",
+        "Germinal layer and subcutaneous tissue"
+      ],
+      "answer": 3,
+      "explanation": "The germinal layer is the deepest layer of the epidermis, where new skin cells form; the stratum corneum is the outermost, dead layer. Subcutaneous tissue lies directly under the dermis and insulates the body.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "question": "A patient with a bad cold constantly blows watery secretion from the passages of his nose. Those passages communicate with the outside environment, and they are lined by membranes that keep themselves lubricated with exactly that kind of watery secretion. The linings, and the secretion, are the:",
+      "choices": [
+        "Mucous membranes and mucus",
+        "Serous membranes and lymph",
+        "Synovial membranes and synovial fluid",
+        "Pleura and pleural fluid"
+      ],
+      "answer": 0,
+      "explanation": "Mucous membranes line body cavities and passages that communicate directly or indirectly with the environment, and mucus is the watery secretion that lubricates the body openings.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "question": "After a pelvic injury, a patient leaks urine constantly because the ring of muscle that normally squeezes shut the external urinary opening was damaged. Muscles that encircle a duct, tube, or opening and constrict it by contracting — at the urinary opening, the lower rectum, and elsewhere — are called:",
+      "choices": [
+        "Valves",
+        "Sphincters",
+        "Peristaltic rings",
+        "Diaphragms"
+      ],
+      "answer": 1,
+      "explanation": "Sphincters are muscles that encircle and, by contracting, constrict a duct, tube, or opening.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "question": "After a meal, a gland releases insulin into the bloodstream; the insulin travels to cells all over the body and changes how they handle sugar. Insulin belongs to the class of substances made in specialized glands, carried in the blood to other organs or groups of cells, where they regulate activity —:",
+      "choices": [
+        "Enzymes",
+        "Antibodies",
+        "Hormones",
+        "Electrolytes"
+      ],
+      "answer": 2,
+      "explanation": "Hormones are formed in specialized organs or glands and carried to another organ or group of cells. The endocrine system is the complex message and control system that integrates many body functions, including the release of hormones.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "question": "Chewing a cracker, a patient notices it start to taste sweet before he even swallows: a substance in his saliva is already breaking the starch down into sugar. That can happen because substances of that kind do what?",
+      "choices": [
+        "Speed up the rate of specific biochemical reactions in the body",
+        "Carry messages from glands to distant organs in the blood",
+        "Store energy for the cells in the form of a nucleotide",
+        "Draw water into capillaries by the pull of plasma proteins"
+      ],
+      "answer": 0,
+      "explanation": "Enzymes are substances designed to speed up the rate of specific biochemical reactions — here, a salivary enzyme breaking starch into sugar. Hormones carry messages in the blood, ATP stores cellular energy, and oncotic pressure is the protein pull on capillary water.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "question": "The primary female reproductive organs that produce an ovum (egg), and the tubes connecting them to the uterus where fertilization of the ovum usually occurs, are the:",
+      "choices": [
+        "Ovaries and fallopian tubes",
+        "Fallopian tubes and ovaries",
+        "Uterus and ovaries",
+        "Ovaries and cervix"
+      ],
+      "answer": 0,
+      "explanation": "The ovaries produce the ovum; the fallopian tubes connect each ovary with the uterus and are the primary location for fertilization. The vagina is the outermost cavity of the reproductive tract — the lower part of the birth canal.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "question": "An older man strains to urinate and can only produce a weak dribble. His doctor explains that the gland surrounding his urethra right where it leaves the bladder has enlarged with age and is squeezing the urethra nearly shut. That gland is the:",
+      "choices": [
+        "Testicle",
+        "Prostate gland",
+        "Seminal vesicle",
+        "Cowper gland"
+      ],
+      "answer": 1,
+      "explanation": "The prostate gland surrounds the male urethra at the bladder outlet and secretes part of the semen. The testicles produce hormones and sperm, and the seminal vesicles are storage sacs for sperm and seminal fluid.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skin, endocrine, and reproductive systems",
+      "topic_n": 10
+    },
+    {
+      "format": "dd-label",
+      "question": "You are reviewing the lymph system with a trainee. Label each description as a lymph node or a lymph vessel; each label is used more than once.",
+      "labels": [
+        "Lymph nodes",
+        "Lymph vessels"
+      ],
+      "items": [
+        {
+          "text": "Small, oval-shaped structures along the vessels that filter the fluid draining from the tissues",
+          "label": 0
+        },
+        {
+          "text": "The thin-walled channels that carry lymph away from the tissues",
+          "label": 1
+        },
+        {
+          "text": "Palpable in clusters along the vessels in the neck and groin",
+          "label": 0
+        },
+        {
+          "text": "Carry the straw-colored fluid that brings nutrients and hormones to the cells and carries waste away",
+          "label": 1
+        },
+        {
+          "text": "Filter lymph as it passes through on its way back toward the blood",
+          "label": 0
+        }
+      ],
+      "explanation": "Lymph nodes are tiny, oval-shaped structures located along the lymph vessels that filter lymph — the thin, straw-colored fluid that carries nutrients and hormones to the cells and carries waste products away. The vessels are the channels the lymph travels through; the nodes are the filters sitting along them.",
+      "topic": "Cardiovascular system and blood",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 6"
+    },
+    {
+      "question": "During chest compressions, you are careful to keep your hands off the narrow, cartilaginous lower tip of the sternum, where pressure could cause injury. That tip is the:",
+      "choices": [
+        "Manubrium",
+        "Clavicle",
+        "Costal cartilage",
+        "Xiphoid process"
+      ],
+      "answer": 3,
+      "explanation": "The xiphoid process is the narrow, cartilaginous lower tip of the sternum.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Planes and assessment landmarks",
+      "topic_n": 1
+    },
+    {
+      "question": "A driver who hit the steering wheel has a fractured breast bone. Your exam notes describe the flat bone in the center of the chest — its upper quarter is the manubrium, and its lower tip is the xiphoid process. That bone is the:",
+      "choices": [
+        "Sternum",
+        "Clavicle",
+        "Scapula",
+        "Xiphoid process"
+      ],
+      "answer": 0,
+      "explanation": "The sternum is the breast bone; its upper quarter is the manubrium, and its lower tip is the xiphoid process.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Skeletal system",
+      "topic_n": 2
+    },
+    {
+      "question": "You press gently into a patient's belly, in the big cavity below the diaphragm, checking the organs of digestion and excretion for tenderness and guarding. That cavity is the:",
+      "choices": [
+        "Thorax",
+        "Abdomen",
+        "Cranium",
+        "Retroperitoneum"
+      ],
+      "answer": 1,
+      "explanation": "The abdomen is the body cavity below the diaphragm containing many of the major organs of digestion and excretion. The thorax is the chest cavity above the diaphragm.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Digestive system",
+      "topic_n": 9
+    },
+    {
+      "question": "A stab wound has entered the chest cavity — the one holding the heart, lungs, esophagus, and great vessels, sealed off from the belly by the diaphragm. That cavity is the:",
+      "choices": [
+        "Abdomen",
+        "Pleural space",
+        "Thorax",
+        "Peritoneal cavity"
+      ],
+      "answer": 2,
+      "explanation": "The thorax is the chest cavity containing the heart, lungs, esophagus, and great vessels; the thoracic cage (the rib cage) protects it.",
+      "source": "Flashcards — Chapter 6",
+      "topic": "Airway and respiratory anatomy",
+      "topic_n": 8
+    }
+  ]
+}

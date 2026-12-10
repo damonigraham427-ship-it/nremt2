@@ -1,0 +1,574 @@
+{
+ "questions": [
+  {
+   "answer": 0,
+   "choices": [
+    "The supraglottic device sits above the vocal cords and seals around the opening of the larynx, so it moves air into the trachea without passing through the cords — and placing it is an Advanced EMT skill, while endotracheal intubation belongs to the paramedic level",
+    "In a true emergency any provider may use any airway device; she simply picked the faster one",
+    "The supraglottic device works by sliding directly into the trachea, just with a shorter tube than an endotracheal tube",
+    "An Advanced EMT may place an endotracheal tube as long as a paramedic is on the way to check the placement"
+   ],
+   "explanation": "A supraglottic airway does not enter the trachea at all. It sits above the glottis and seals around the laryngeal opening, so ventilations are directed down into the trachea without the tube passing through the vocal cords or needing a laryngoscope to see them. That is the mechanism that makes it an Advanced EMT skill: the National EMS Scope of Practice Model assigns supraglottic airways to the AEMT level, while endotracheal intubation — placing a tube through the cords under direct vision — stays at the paramedic level. An emergency never expands anyone's scope (choice B), the device does not work by entering the trachea (choice C), and a paramedic being en route does not lend the AEMT paramedic skills (choice D).",
+   "question": "An Advanced EMT is riding with an EMT partner when they reach an unconscious patient whose airway is snoring and unprotected. The paramedic unit is still 15 minutes out. The AEMT places a supraglottic airway device and the patient's breathing eases. Her partner asks why she was allowed to use that device but could not have placed an endotracheal tube even if one had been in the kit. What is the best explanation?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Interpret the rhythm herself and direct her EMT partner to give the cardiac medications under her orders",
+    "Place the endotracheal tube herself, because a delayed paramedic makes it an emergency exception to her scope",
+    "Hold off on the IV and the medications she is authorized to give until the paramedic arrives to supervise her",
+    "Manage the airway with the skills her level authorizes and request a paramedic intercept for the intubation and rhythm interpretation"
+   ],
+   "explanation": "The AEMT level adds IV therapy and certain emergency medications to the EMT level, but endotracheal intubation and rhythm interpretation stay at the paramedic level — and a long paramedic response does not expand anyone's scope. She should work to the top of her own level: not above it (choice A has her interpreting the rhythm and directing cardiac medications, and choice B has her placing the tube — both paramedic skills), and not below it (choice C holds back the IV and the medications she is authorized to give). Requesting a paramedic intercept brings the paramedic-level skills to the patient while she keeps working at her own level.",
+   "question": "An AEMT is first on scene with an EMT partner at a serious crash. She starts an IV and gives a medication from the list her level is authorized for. The patient then clearly needs an endotracheal tube placed and his heart rhythm interpreted, and the paramedic unit is still several minutes away. What should she do?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "I place endotracheal tubes, interpret cardiac rhythms, and give the full range of cardiac medications",
+    "I am usually first on scene and provide CPR, bleeding control, and basic first aid until the ambulance arrives",
+    "I take vital signs, give oxygen, ventilate with a bag-mask device, and help patients take their own prescribed medications",
+    "I start IV lines, give a limited set of emergency medications, and can place a supraglottic airway device"
+   ],
+   "explanation": "The Advanced EMT sits one step above the EMT: IV access, a limited medication list, and advanced airway adjuncts such as a supraglottic airway — but not the endotracheal tube or rhythm interpretation, which mark the paramedic in the first choice. The second choice is the emergency medical responder, who is usually first on scene with CPR, bleeding control, and basic first aid. The third choice is the EMT's basic life support skill set — it includes helping patients take their own prescribed medications, but no IV access and no emergency medications of its own. Only the fourth description combines IV lines, a limited medication set, and a supraglottic airway without crossing into paramedic skills.",
+   "question": "Four providers each describe the most advanced care they are trained and authorized to give. Which one is describing the Advanced EMT level?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Basic life support only buys time; survival is really decided by how quickly the paramedic's IV medications reach the heart",
+    "Survival is decided in the first minutes: without compressions and defibrillation, the chance of survival falls about 10% for every minute that passes, and studies have not shown the advanced interventions improving survival over strong basic life support",
+    "The paramedic's drugs restart the heart, but only after the EMT crew has kept the patient oxygenated for exactly 10 minutes first",
+    "AEDs and bag-mask ventilation work because they need no medical direction, unlike paramedic skills"
+   ],
+   "explanation": "In cardiac arrest, the heart and brain are dying minute by minute — roughly a 10% drop in survival for each minute without CPR and defibrillation. The EMT's compressions, AED, and bag-mask ventilation attack that clock directly, which is why research (like the pediatric airway trial in this set) keeps finding that excellent basic life support, not the advanced procedure, is what moves survival. The EMT level itself grew out of that math: after the 1966 white paper 'Accidental Death and Disability: The Neglected Disease of Modern Society' exposed how many victims died for lack of trained help at the scene, the first EMT curricula were built around exactly these time-critical basic skills.",
+   "question": "Your EMT crew reaches a man in cardiac arrest four minutes before the paramedic unit. Your partner starts compressions and applies the AED while you manage the airway with a bag-mask device. Later, a trainee asks why those basic-level skills — not the paramedic's IV drugs and intubation — are what usually decide whether this patient survives. Which answer is correct?",
+   "source": "Emergency Care and Transportation of the Sick and Injured, 12e, Ch. 1",
+   "topic": "emergency medical technician",
+   "topic_n": 14
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The gag means the oral airway is too small — try a larger one and reinsert it",
+    "Gagging proves the patient is waking up — stop airway care and wait for him to talk",
+    "His gag reflex is intact, so his airway reflexes are working — remove the oral airway and use a nasal airway instead, which is usually tolerated",
+    "The gag reflex is absent, so it is safe to leave the oral airway in place"
+   ],
+   "explanation": "The snoring means the tongue is falling back against the airway — the problem the adjunct exists to fix. The gag reflex runs through the glossopharyngeal and vagus nerves; if the patient gags, those protective reflexes are present, and forcing an oral airway in can trigger vomiting and aspiration. A patient who gags needs the oral airway out. A nasopharyngeal airway still sits past the tongue but is usually tolerated with a gag present. The rule follows from the mechanism: the adjunct has to match the reflexes the patient actually has.",
+   "question": "At a collapse in a grocery store, you find an unresponsive man breathing with loud snoring sounds. You insert an oropharyngeal airway, but he gags and coughs on it. What does that reaction tell you, and what should you do next?",
+   "source": "Emergency Care and Transportation of the Sick and Injured, 12e, Ch. 1",
+   "topic": "emergency medical technician",
+   "topic_n": 14
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Assist with the nitroglycerin, because his blood pressure is high enough to tolerate it",
+    "Assist with half the dose, since the erectile-dysfunction pill was taken hours ago",
+    "Give the nitroglycerin but skip medical control, because it is the patient's own prescription",
+    "Do not assist with the nitroglycerin and contact medical control — combined with an erectile-dysfunction drug, nitroglycerin can drop his blood pressure dangerously"
+   ],
+   "explanation": "Assisting with a prescribed medication is an EMT skill, but it is never automatic — the EMT checks the conditions first. Nitroglycerin relaxes blood vessels and lowers blood pressure; erectile-dysfunction drugs act on the same pathway, and the two together can cause a severe, sudden pressure drop. A normal blood pressure reading does not cancel that interaction, and halving the dose does not remove it. The medication is withheld and medical control — the physician authority the EMT practices under — makes the call.",
+   "question": "A 58-year-old man with crushing chest pain asks you to help him take his prescribed nitroglycerin. While you check his blood pressure, he mentions he took a pill for erectile dysfunction this morning. His pressure is 128/82. What should you do?",
+   "source": "Emergency Care and Transportation of the Sick and Injured, 12e, Ch. 1",
+   "topic": "emergency medical technician",
+   "topic_n": 14
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "It squeezes blood vessels outside the heart, raising the pressure that pushes blood into the coronary arteries while the chest recoils — and that coronary flow is what gives the heart a chance to restart",
+    "It directly triggers the heart's pacemaker cells so the heart begins beating on its own",
+    "It breaks apart the clot blocking the coronary artery so normal blood flow returns",
+    "It carries extra oxygen into the blood, taking over the job of ventilations"
+   ],
+   "explanation": "Epinephrine does not restart the heart, dissolve clots, or carry oxygen. Its alpha-1 effect constricts peripheral blood vessels, which raises aortic pressure during the relaxation phase of compressions. That pressure — coronary perfusion pressure — is what drives blood through the coronary arteries while CPR is running, and a heart that stays perfused during compressions is the one that can come back once a shockable rhythm is treated. That is the pharmacology side of advanced life support: drugs picked for a measurable mechanical effect, layered on top of the compressions and defibrillation basic life support already provides.",
+   "question": "Your BLS crew is doing compressions and has already shocked a man in cardiac arrest twice. The ALS unit arrives, starts an IV, and gives epinephrine while compressions continue. Your partner whispers, “Good — that drug will get his heart started again.” What is the epinephrine actually doing during those compressions?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "columns": [
+    "Basic life support",
+    "Advanced life support"
+   ],
+   "explanation": "The chain of survival is front-loaded: the brain and heart are injured minute by minute without circulation, and a shock's chance of working falls steeply with every minute of delay. Advanced life support adds real tools — advanced airway management, vascular access, cardiac medications — but research on ALS systems, including the OPALS study in Ontario, shows those tools cannot rescue a patient whose first minutes were lost. Tiering works because BLS delivers the time-critical interventions fast and ALS layers the advanced ones on top of them. It is the same logic behind requesting an ALS intercept for a deteriorating patient instead of simply waiting: bring the higher level of care to the patient, on top of the basic care already running.",
+   "format": "options-table",
+   "question": "A city runs a tiered system: a BLS fire crew is sent first to every cardiac arrest, with an ALS ambulance following. Sort the interventions from one arrest into the level that performs them: three are basic life support, and two are advanced life support.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Chest compressions started in the first minutes"
+    },
+    {
+     "answer": 0,
+     "text": "A shock delivered with an AED"
+    },
+    {
+     "answer": 1,
+     "text": "An advanced airway placed by the ALS crew on its arrival"
+    },
+    {
+     "answer": 0,
+     "text": "Ventilation with a bag-mask device"
+    },
+    {
+     "answer": 1,
+     "text": "IV medications given by the ALS crew"
+    }
+   ],
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Most of those early deaths came from ventricular fibrillation, and a shock only works if it lands within minutes — so the defibrillator had to travel to the patient instead of the patient traveling to it",
+    "Hospital defibrillators of that era were too weak to work, and the ambulance carried a stronger one",
+    "Patients were refusing hospital transport, so care of any kind had to happen at home",
+    "It let ambulances bypass the emergency department and admit patients directly to a hospital ward"
+   ],
+   "explanation": "Pantridge's insight was about time and rhythm. The killer in the first hour or two after a heart attack is usually ventricular fibrillation — electrical chaos in the heart that only a prompt shock can fix, and “prompt” means minutes, not the length of a ride to the hospital. His mobile coronary care unit, launched in Belfast in 1966, was the founding move of advanced life support: take hospital-level interventions — defibrillation first, then advanced airway management, IV access, and cardiac medications — out to the patient. Basic life support (CPR, basic airway, oxygen) buys time; ALS exists to deliver the definitive interventions inside the window that BLS buys.",
+   "question": "In the 1960s, many heart attack patients died in the first hour or two, often before they ever reached a hospital. In Belfast, Dr. Frank Pantridge put a defibrillator and trained staff into an ambulance so coronary care could start at the patient's side instead of at the hospital door. Why did moving the defibrillator out of the hospital matter so much?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "4 → 2 → 3 → 1",
+    "4 → 3 → 2 → 1",
+    "2 → 4 → 1 → 3",
+    "4 → 1 → 3 → 2"
+   ],
+   "explanation": "Location comes first because nothing can be sent anywhere without it. The interrogation has to come before the response is chosen — until the set questions reveal what the problem is, the dispatcher has no basis for picking a unit. Coaching comes once units are rolling, so the caller is never kept on the phone while help sits still. Sending units before questioning (4 → 3 → 2 → 1) guesses at the response, and coaching before dispatch (4 → 1 → 3 → 2) delays the very help the caller is waiting for.",
+   "question": "A call comes in about a man who has collapsed. Put the EMD's work in the order the system is built to do it: (1) coach the caller through CPR by phone, (2) question the caller with the structured protocol to pin down the problem, (3) select the response the answers call for and send it, (4) answer the call and confirm the location.",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Send the close ALS unit to the chest pain and the farther unit to the ankle, because the response is matched to what the questioning reveals",
+    "Send the close unit to whichever caller got through first, and the farther unit to the other caller",
+    "Send both units to the chest pain and let the ankle caller wait until a third unit frees up",
+    "Send the close unit to the ankle, because that call can be cleared faster"
+   ],
+   "explanation": "Matching the response to the problem is the EMD's first job, and the interrogation exists to make that match possible. The questions just uncovered a possible heart attack and a minor injury, so the closest advanced unit goes to the chest pain. First-come order and clearing the easy call fast both throw away the severity the questioning revealed, and sending both units to one call leaves the other patient with no response at all.",
+   "question": "Two calls land on the same EMD at the same moment. Her structured questioning shows the first caller is a 58-year-old man with crushing chest pain and sweaty skin; the second is a teenager with a twisted ankle who is alert and in no distress. One ALS unit is close by and a second unit is farther out. What does the EMD system have her do?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Continuous quality improvement",
+    "Emergency medical dispatch",
+    "Online medical direction",
+    "Public safety access point"
+   ],
+   "explanation": "Emergency medical dispatch is the system that lets a call-taker do two jobs at once: select the appropriate units for a call and give the caller vital instructions until crews arrive — here, driven by a structured interrogation protocol. A public safety access point is the center itself, the place where 911 calls are answered, not the dispatch method; both centers in the stem are access points, but only the second is practicing EMD. Online medical direction is a physician directing field providers, and quality improvement reviews care afterward.",
+   "question": "Two 911 centers answer the same kinds of calls. At the first, call-takers write down the address and send an ambulance. At the second, call-takers work from a structured medical protocol: they question the caller with set questions, choose the response the answers call for, and coach the caller through care until the crew arrives. The second center is using:",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "EMT transport first, then the 911 call, then first response, then hospital care",
+    "911 call and dispatch, then first response with CPR and the AED, then EMT care and transport, then hospital care",
+    "Hospital care first, then dispatch, then EMT transport, then first response",
+    "First response first, then the 911 call, then hospital care, then EMT transport"
+   ],
+   "explanation": "Each link depends on the one before it: nobody responds until the call is answered and units are sent, first responders start the time-critical care, the EMT crew continues it and moves the patient, and the hospital finishes it. That linked chain — dispatch, response, field care, transport, hospital — is the EMS system working as one system instead of separate crews.",
+   "question": "A man collapses in a Houston grocery store. A bystander calls 911 and the dispatcher coaches CPR while sending units. Firefighters arrive first and start compressions with an AED. An EMT crew takes over care and transports him, and the hospital team is ready when he arrives. Which choice puts this chain of care in the order it actually has to happen?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The hospital's newest scanner, which found the clot faster than an older machine would have",
+    "The crew's decision to drive faster than normal on the way in",
+    "Every part of the system doing its piece without delay — brain tissue dies minute by minute during a stroke, so the call, the dispatch, the crew's stroke check, and the hospital being warned ahead added up to treatment in time",
+    "The patient's age, since younger stroke patients recover no matter how long treatment takes"
+   ],
+   "explanation": "A stroke is a blocked brain artery, and brain cells past the blockage die as the minutes pass — time is the real enemy. No single provider saved this patient: the bystander's call, dispatch sending a crew, the crew recognizing the stroke signs and warning the hospital, and the hospital team standing ready are one coordinated system, and the system's total speed is what the brain experiences.",
+   "question": "An EMT crew picks up a man whose face is drooping and whose right arm drifts down when he holds both arms up. They call the stroke center ahead so the hospital team is waiting, and he gets treatment fast enough to walk out of the hospital two days later. The neurologist says the outcome was decided before the ambulance ever reached the hospital. What decided it?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "He is right; prevention work belongs only to hospital social workers",
+    "Prevention only counts as EMS work when a physician orders it for one named patient",
+    "The agency does the work for billing reasons, not as part of its EMS role",
+    "Preventing injuries before they happen is one of the EMS system's recognized jobs — the same system that answers the call also works on public health and injury prevention in its community"
+   ],
+   "explanation": "Chapter 1 places EMS inside public health: the system that treats injuries also works to keep them from happening, through injury prevention and community education. The car-seat checks and fall-prevention visits are that prevention role, run by the same agencies, crews, and medical oversight as the 911 response — not a side project.",
+   "question": "Between calls, your EMS agency runs child car-seat checks and visits older residents to fix loose rugs and poor lighting before anyone falls. A new EMT says, \"That's not EMS — our job starts when the 911 call comes in.\" Why is he wrong?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Keeping the old level forever would have defeated the point of one national set of levels, but the providers' training and experience still met the EMT requirements — so they kept practicing at the level they could document",
+    "The NREMT needed to reduce the number of certified providers, and stepping I/85s down was the fastest way to shrink the workforce",
+    "EMT-I/85 training had been found unsafe, so the level had to end, but a legal settlement barred removing anyone's certification entirely",
+    "States refused to recognize the Advanced EMT level, so the NREMT compromised by moving everyone it could down to EMT"
+   ],
+   "explanation": "The transition policy balanced two pressures. The Scope of Practice Model existed to replace a patchwork of intermediate levels with one national structure, so the I/85 level could not survive indefinitely. But the providers holding it were trained, experienced, and still fully qualified at the EMT level — discarding them would have punished people for a paperwork deadline and drained the workforce. Recertification as EMTs is the outcome both pressures point to: the old level ends, the provider keeps practicing at the level his documented training supports.",
+   "question": "In 2011 the NREMT adopted a transition policy after the National EMS Scope of Practice Model created the Advanced EMT level to replace the many EMT-Intermediate levels. Providers at the old EMT-I/85 level who missed their transition deadlines (2015-2017) were recertified as EMTs — not allowed to keep the I/85 level, and not stripped of certification altogether. Why did the policy land on that middle outcome?",
+   "source": "Case Studies — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Intubation doubled survival compared with BVM alone",
+    "BVM alone doubled survival compared with intubation",
+    "Survival was similar (30% BVM vs. 26% intubation), with no significant difference",
+    "Neither group had any survivors"
+   ],
+   "explanation": "The JAMA 2000 trial found no significant survival difference, showing core EMT ventilation skills are what count.",
+   "question": "In a Los Angeles and Orange County trial (1994-1997), 830 children who needed airway help received bag-valve-mask (BVM) ventilation only on odd days, or BVM followed by field intubation on even days. What did the study find about survival to hospital discharge?",
+   "source": "Case Studies — Set 3",
+   "topic": "emergency medical technician",
+   "topic_n": 14
+  },
+  {
+   "explanation": "OPALS (NEJM, 2004) found survival tied to witnessed arrest, bystander CPR, and rapid defibrillation — the early links of the chain of survival. ALS interventions act minutes later in that chain, after prolonged no-flow time has already done its damage, so performing them correctly still could not move the number. Nothing in the study suggests the paramedics performed badly, the rapid-defibrillation program stayed in place (ALS was added to it), and survival plainly is not fixed — the early interventions are exactly what changes it.",
+   "format": "build-list",
+   "options": [
+    "The ALS crew adds an advanced airway and IV drugs",
+    "A bystander starts CPR",
+    "The arrest is witnessed and 911 is called",
+    "Hospital post-arrest care begins",
+    "The first defibrillation shock is delivered"
+   ],
+   "order": [
+    2,
+    1,
+    4,
+    0,
+    3
+   ],
+   "question": "In the OPALS study in Ontario, adding paramedic ALS — intubation and IV drugs — in 17 cities that already had rapid defibrillation barely moved cardiac arrest survival: 5.0% before ALS versus 5.1% after. Put the links of the chain of survival in the order they happen for an out-of-hospital cardiac arrest.",
+   "source": "Case Studies — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Treat the sounds as agonal gasps, tell the caller this is cardiac arrest, and coach her through compressions",
+    "Accept that he is breathing and have her watch him closely until the crew arrives",
+    "Have her roll him onto his side so the snorting airway stays open on its own",
+    "Ask her to count the snorts for a full minute before deciding anything"
+   ],
+   "explanation": "Those snorts are agonal gasps — a brainstem reflex that can keep firing for minutes after the heart has stopped. They move almost no air, but they fool callers into reporting \"breathing,\" which is the most common reason cardiac arrest goes unrecognized on the phone. The protocol exists to override that false report: collapse plus gasping is treated as arrest until proven otherwise, and compressions start on the dispatcher's word. King County, Washington built its survival rates on exactly this recognition problem — its dispatchers were coaching CPR by phone as early as 1985.",
+   "question": "A caller tells the EMD her husband collapsed and is \"still breathing — he makes a snorting sound every few seconds.\" She is holding off on CPR because she takes the sounds to mean his heart is working. What does the EMD's protocol have her do?",
+   "source": "Case Studies — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "It holds — IV access and medication administration are a single skill, so being cleared for one automatically clears her for the other",
+    "It fails — each skill and each medication is authorized separately by provider level, so IV access does not extend her medication list beyond the limited set assigned to the Advanced EMT level",
+    "It fails only because of paperwork — she may give the medication as long as she documents that the IV was started legally",
+    "It holds if the patient is critical enough, because a serious emergency expands a provider's scope"
+   ],
+   "explanation": "A scope of practice is a list of specific skills and specific medications assigned to each level, not a ladder where one advanced skill unlocks everything beside it. At the Advanced EMT level, IV therapy and 'certain emergency medications' are separate entries on that list: she is authorized for the line and for her level's limited medication set, but the medication this patient needs sits on the paramedic list. The National EMS Scope of Practice Model and the state rules built on it draw that line medication by medication — which is also why a state board, not the individual provider, decides when a drug moves onto the AEMT list. Emergencies never expand scope (choice D), and documentation cannot cure an unauthorized act (choice C).",
+   "question": "An Advanced EMT has started an IV on a patient. The next medication the patient needs is one her level is not authorized to give, but she argues that since she is allowed to start IVs, she should be allowed to push any medication through the line. Why does that argument fail?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The basic-level provider, the EMT",
+    "The first responder who arrived before the crew",
+    "Only the highest-level provider, the paramedic",
+    "The intermediate-level provider, the AEMT"
+   ],
+   "explanation": "The AEMT is trained in specific parts of advanced care, including IV therapy and certain emergency medications. That sits above the EMT's basic skills and below the paramedic's full scope, which this patient does not need.",
+   "question": "Your crew has three providers: one trained at the basic level, one at the intermediate level, and one at the highest level. The patient needs an IV started and an approved IV medication given, but does not need intubation or rhythm interpretation. Who is the lowest-level provider on the crew who can do this?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "They can — a medical director's protocol is the highest authority on what his own medics may give",
+    "An AEMT's drug authority is set by the state EMS board; a medical director may narrow what his own medics do below that scope, but he cannot expand it past what the board has set",
+    "They can, as long as the medication is approved for AEMTs in at least one other state",
+    "Only the NREMT can add the medication, because it certifies AEMTs nationally"
+   ],
+   "explanation": "Scope of practice flows downward from the state. Ohio's EMS board — the EMFTS Board — sets the ceiling for each provider level, which is why expansions of Ohio AEMT practice have come as board actions. A medical director works underneath that ceiling: he can restrict his own medics further, but no local protocol can legalize a drug the board has not authorized for that level. The NREMT certifies individuals; it does not set any state's scope of practice.",
+   "question": "An Ohio AEMT learns that AEMTs in a neighboring state may give a medication Ohio has not approved for the AEMT level. Her medical director thinks it is a good idea and offers to add it to the agency's protocols. Why can the two of them not simply do that?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "ALS agencies could close until more paramedics were hired",
+    "EMTs could perform all paramedic skills without extra certification",
+    "Paramedic staffing rules were suspended statewide with no reporting",
+    "An ALS agency could keep operating with an AEMT or a paramedic on duty, under a temporary staffing waiver"
+   ],
+   "explanation": "The deck's Kentucky case says the emergency regulation let ALS agencies operate with an AEMT or a paramedic on duty under temporary waivers, keeping advanced care available during the shortage.",
+   "question": "In 2024, Kentucky had only 2,474 of its 4,292 certified paramedics working for an ambulance service, while state rules required Class I ALS agencies to keep a paramedic on duty at all times. What did the Kentucky Board of EMS emergency regulation allow?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Emergency medical technician",
+    "Advanced EMT",
+    "Paramedic",
+    "Advanced life support"
+   ],
+   "explanation": "The deck defines the emergency medical technician as the provider trained in basic life support, including AED use, a definitive airway adjunct, and assisting with certain medications.",
+   "question": "Which term is defined as: \"An individual who has training in basic life support, including automated external defibrillation, use of a definitive airway adjunct, and assisting patients with certain medications\"?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical technician",
+   "topic_n": 14
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Applying an AED to a pulseless, apneic patient",
+    "Placing an endotracheal tube and administering IV cardiac medications",
+    "Assisting a patient with his own prescribed nitroglycerin",
+    "Ventilating an apneic patient with a bag-mask device"
+   ],
+   "explanation": "An EMT is trained in basic life support: AED use, airway adjuncts, bag-mask ventilation, and assisting with prescribed medications. Endotracheal intubation and IV cardiac drugs belong to higher provider levels.",
+   "question": "Which of the following actions is OUTSIDE an EMT's scope of practice?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical technician",
+   "topic_n": 14
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Whether ambulances should carry obstetric equipment",
+    "Whether dispatchers should code cafe calls as high priority",
+    "An EMT's ethical duty to act, even when not assigned to a call",
+    "Whether EMTs may treat patients inside private businesses"
+   ],
+   "explanation": "The deck says the Brooklyn case raised questions about an EMT's ethical duty to act even when not assigned to a call, since training creates ethical expectations.",
+   "question": "In Brooklyn in 2009, two uniformed FDNY EMTs on dispatch duty were asked to help Eutisha Rennix, a pregnant woman who had fallen ill in a cafe. One called 911, but both left without ever checking on her, and she and her baby died. What issue did this case raise?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "emergency medical technician",
+   "topic_n": 14
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Request an ALS intercept so a higher-level crew can meet you and provide those interventions",
+    "Continue to the most distant hospital without asking for help",
+    "Stop the ambulance and wait on scene until he stabilizes on his own",
+    "Attempt the IV medications yourselves after a quick online search"
+   ],
+   "explanation": "When a patient needs care above your level, the move is to bring that level to the patient with an ALS intercept. Attempting advanced skills you are not trained or authorized for puts the patient at risk.",
+   "question": "You are a basic-level crew transporting a patient whose condition is deteriorating. He now needs IV medications and an advanced airway that your crew cannot provide. What is the best move?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "explanation": "IV access, rhythm interpretation, and IV medications are ALS interventions. BLS measures have already been tried, and an AED shock treats arrest rhythms, not worsening chest pain in a patient with a pulse.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Oxygen given to the patient"
+    },
+    {
+     "label": 0,
+     "text": "Aspirin given by mouth"
+    },
+    {
+     "label": 1,
+     "text": "IV access started"
+    },
+    {
+     "label": 1,
+     "text": "Cardiac monitoring with rhythm interpretation"
+    },
+    {
+     "label": 1,
+     "text": "IV medications administered"
+    },
+    {
+     "label": 0,
+     "text": "CPR with an AED if he arrests"
+    }
+   ],
+   "labels": [
+    "Basic life support",
+    "Advanced life support"
+   ],
+   "question": "A chest-pain patient is getting worse despite oxygen and aspirin. Label each part of his care below as basic life support or advanced life support. Each label is used more than once.",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "A skill moving from the ALS level down to the EMT level",
+    "EMTs being removed from anaphylaxis care",
+    "Auto-injectors being banned in Pennsylvania",
+    "ALS agencies replacing EMTs on all allergy calls"
+   ],
+   "explanation": "The deck calls the Pennsylvania program a clear example of a skill moving from the ALS level to the EMT level, as the advanced life support definition describes.",
+   "question": "Because epinephrine auto-injectors are expensive for BLS agencies to stock, Pennsylvania's 2023 BLS protocols let trained EMTs give 1 mg/mL epinephrine by syringe and vial (\"Check and Inject\"), with added training and medical director authorization. What does this case illustrate?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Emergency medical services",
+    "Public safety access point",
+    "Emergency medical dispatch",
+    "Continuous quality improvement"
+   ],
+   "explanation": "The deck defines emergency medical dispatch as the system that helps dispatchers select appropriate units and provides callers vital instructions until EMS crews arrive.",
+   "question": "Which term is defined as: \"A system that assists dispatchers in selecting appropriate units to respond to a particular call for assistance and provides callers with vital instructions until the arrival of EMS crews\"?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "On-line medical control",
+    "Emergency medical services",
+    "Emergency medical dispatch",
+    "Advanced life support"
+   ],
+   "explanation": "The second call is emergency medical dispatch: the call-taker selected the unit to send and coached a layperson through care — here, AED use — before any crew arrived. The first call is the contrast: on-line medical control is a physician giving direct orders to a trained provider in the field, which is why that choice tempts, but no physician and no provider are on the second call. Emergency medical services is the whole response system, and advanced life support is a level of field care, not a dispatch function.",
+   "question": "Two phone calls happen on the same shift. In the first, an EMT on scene radios a physician, who listens to her report and gives her a direct order for a medication. In the second, a call-taker sends the closest unit to a collapsed office worker and talks a security guard through switching on the AED by the elevator and placing its pads while help is still minutes out. Which system is at work in the second call?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The dispatcher is effectively the first provider on the scene: coached compressions start minutes before any crew arrives, and treating dispatch as a clinical skill — with protocols, training, and feedback — measurably raises survival",
+    "The bundle mainly improved documentation, so the same care was finally being counted correctly",
+    "Survival rose because callers were kept on the phone longer, which delayed ambulances and calmed bystanders down",
+    "The results show T-CPR only helps when the caller already knows CPR, so dispatcher coaching matters little"
+   ],
+   "explanation": "In the minutes before an ambulance arrives, the only provider a cardiac arrest patient has is the caller — and the dispatcher is that caller's coach: recognizing the arrest, starting compressions, keeping them going. Phoenix treated that coaching the way a system treats any clinical skill, with standard protocols, deliberate training, and feedback from real cases. Delivery rose, first compressions came sooner, and more patients survived. The dispatcher is a working link in the chain of survival, not a switchboard in front of it.",
+   "question": "Two metro Phoenix dispatch centers adopted a telephone CPR (T-CPR) bundle — protocols, training, data review, and feedback — and researchers studied 2,334 cardiac arrests from before and after. Afterward, T-CPR delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%. What do these results show about the dispatcher's place in a cardiac arrest?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The AEDs at the field were not maintained",
+    "The callers refused to follow instructions",
+    "Ambulances were sent to the wrong address",
+    "EMD protocols for recognizing arrest and coaching CPR were not applied"
+   ],
+   "explanation": "The deck says the Cumberland case shows what happens when EMD protocols for recognizing arrest and coaching CPR aren't applied.",
+   "question": "In Cumberland, Rhode Island in 2018, Rena Fleury collapsed at her son's football game. At least four people called 911, but the call takers did not recognize cardiac arrest or give phone CPR instructions, and she received no CPR for up to five minutes despite two nearby AEDs. What failed in this case?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Emergency medical dispatch",
+    "Emergency medical services",
+    "Advanced life support",
+    "Community paramedicine"
+   ],
+   "explanation": "The deck defines emergency medical services as the multidisciplinary system combining several professionals and agencies to provide prehospital emergency care.",
+   "question": "Which term is defined as: \"A multidisciplinary system that represents the combined efforts of several professionals and agencies to provide prehospital emergency care to the sick and injured\"?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The receiving hospital's trauma surgery team",
+    "The EMS system, the coordinated network of agencies that has to work as one",
+    "One EMT's clinical assessment skills",
+    "A single agency's scheduling office"
+   ],
+   "explanation": "EMS is the combined effort of several professionals and agencies, so a breakdown in coordination between them is a system failure. The documentation error is an individual failure; the radio problem is not.",
+   "question": "After a multi-car crash, a review finds that one EMT made a documentation error. It also finds that dispatch, fire, police, and the hospital each used different radio channels and never shared information during the response. The radio problem is best described as a failure of:",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "It exposed that ambulances were ill-equipped and often staffed by poorly trained personnel, and made 29 recommendations (11 for EMS), becoming the founding document of the modern US EMS system",
+    "It created the 911 system and the first paramedic curriculum",
+    "It required all ambulance attendants to become paramedics by 1970",
+    "It moved federal EMS leadership into the Department of Health and Human Services"
+   ],
+   "explanation": "The deck calls the 1966 White Paper the founding document of the modern US EMS system; it called ambulances ill-equipped and poorly staffed and recommended ambulance standards, state regulation, and one national emergency number.",
+   "question": "In 1966 the National Academy of Sciences/National Research Council published \"Accidental Death and Disability,\" known as the White Paper. What did it do?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The first 911 call center in Haleyville, Alabama",
+    "Freedom House Ambulance Service in Pittsburgh",
+    "Federal EMS leadership in NHTSA (part of the Department of Transportation), which wrote the first standard EMT curriculum and model state EMS legislation",
+    "The EMS Systems Act's 300 regional EMS programs"
+   ],
+   "explanation": "The deck's Highway Safety Act case says the Act put federal EMS leadership in NHTSA within DOT, and NHTSA wrote the 70-hour basic EMT curriculum — the first standard EMT training in the US.",
+   "question": "Congress answered the White Paper with the Highway Safety Act of 1966. What did the Act establish?",
+   "source": "Flashcard Case Studies — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17
+  }
+ ]
+}

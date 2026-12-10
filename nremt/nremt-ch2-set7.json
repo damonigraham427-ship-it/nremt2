@@ -1,0 +1,352 @@
+{
+ "questions": [
+  {
+   "columns": [
+    "Vector-borne",
+    "Food or water"
+   ],
+   "explanation": "The tick is an animal that carried the organism to the patient, which is exactly how vector-borne spread works.",
+   "format": "options-table",
+   "question": "A hiker in Connecticut finds a deer tick attached to his leg, and a week later testing shows a bacterial infection the tick carried. For each event below, mark whether the illness most likely spread by a vector — an animal or insect that carried it — or through food or water. Three events are vector-borne, and three spread through food or water.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A deer tick bite is followed by a bull's-eye rash and swollen knees"
+    },
+    {
+     "answer": 1,
+     "text": "Potato salad left out all afternoon makes everyone who ate it sick"
+    },
+    {
+     "answer": 0,
+     "text": "Mosquito bites during peak mosquito season are followed by encephalitis cases across the county"
+    },
+    {
+     "answer": 1,
+     "text": "Campers drink untreated stream water and develop diarrhea"
+    },
+    {
+     "answer": 0,
+     "text": "A flea bite spreads plague to a camper"
+    },
+    {
+     "answer": 1,
+     "text": "Undercooked chicken at a cookout sickens the guests"
+    }
+   ],
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "vector-borne transmission",
+   "topic_n": 36
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "vector-borne transmission",
+    "indirect contact",
+    "direct contact",
+    "bloodborne transmission"
+   ],
+   "explanation": "The mosquitoes are the living carriers moving the virus from person to person, so the spread is vector-borne.",
+   "question": "After a summer of heavy rain, mosquitoes multiply around a Florida neighborhood. Several residents with no travel history develop dengue fever, and trapped mosquitoes test positive for the virus. What type of transmission is responsible?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "vector-borne transmission",
+   "topic_n": 36
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "airborne transmission",
+    "vector-borne transmission",
+    "indirect contact",
+    "foodborne transmission"
+   ],
+   "explanation": "The ticks on the dogs are the animal vectors that delivered the bacteria to the child.",
+   "question": "Your crew responds to a home where the family's free-roaming dogs sleep indoors covered in ticks. A child in the home has a high fever and a spotted rash and is diagnosed with Rocky Mountain spotted fever. The organism reached the child through which route?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "vector-borne transmission",
+   "topic_n": 36
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Patient A only — his condition is produced by organisms growing and spreading in his tissues.",
+    "Both patients — any condition serious enough to need hospital care qualifies.",
+    "Patient B only — any long-term condition that damages the body counts.",
+    "Neither patient — a condition only counts if it can pass from one person to another."
+   ],
+   "explanation": "Patient A's illness is caused by organisms invading and multiplying in his body — that is what makes a disease infectious. Diabetes involves no organism at all, and a disease does not have to spread between people to be infectious; that extra feature is what 'communicable' adds.",
+   "question": "An EMT student is sorting out two patients. Patient A has bacteria that entered a foot wound and are multiplying and spreading through the tissue, causing fever. Patient B has diabetes: his body no longer regulates blood sugar, and no organism is involved. Which patient has a condition caused by the growth and spread of harmful organisms within the body?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "infectious disease",
+   "topic_n": 37
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "foodborne poisoning",
+    "allergic reaction",
+    "infectious disease",
+    "genetic disorder"
+   ],
+   "explanation": "A harmful organism spreading within each patient's body caused the illness, making each case an infectious disease.",
+   "question": "Your crew transports three residents from the same nursing home in one shift, all with vomiting and diarrhea traced to a norovirus multiplying in their digestive tracts. Each resident's condition is an example of what?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "infectious disease",
+   "topic_n": 37
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "chronic disease",
+    "traumatic injury",
+    "metabolic disorder",
+    "infectious disease"
+   ],
+   "explanation": "Bacteria growing and spreading within the body's tissues created a new condition, which is an infectious disease.",
+   "question": "A diabetic patient has a foot wound, but the redness, swelling, and fever come from bacteria invading and multiplying in the tissue rather than from the injury itself. What type of medical condition has developed in the wound?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "infectious disease",
+   "topic_n": 37
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "compassion fatigue",
+    "acute stress reaction",
+    "burnout",
+    "posttraumatic stress disorder"
+   ],
+   "explanation": "Exhaustion plus cynicism plus reduced performance building up from long-term job stress is the classic picture of burnout.",
+   "question": "A paramedic with 12 years on the job has felt drained for months. She has become cynical about patients, dreads every shift, and her assessments are not as sharp as they used to be after years of mandatory overtime. What has she developed?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "burnout",
+   "topic_n": 38
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "critical incident stress",
+    "compassion fatigue",
+    "delayed stress reaction",
+    "burnout"
+   ],
+   "explanation": "His detachment and cynicism, exhaustion, and declining work quality all grew out of chronic job stress, matching burnout rather than a single bad call.",
+   "question": "An EMT who once volunteered for every community event now feels emotionally numb, snaps at frequent-flyer patients, and is making documentation errors after two years of short staffing and back-to-back shifts. His supervisor should recognize which condition?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "burnout",
+   "topic_n": 38
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "acute stress reaction",
+    "posttraumatic stress disorder",
+    "burnout",
+    "cumulative stress reaction"
+   ],
+   "explanation": "Long-term job stress has produced the three defining features: exhaustion, cynicism, and reduced performance.",
+   "question": "After years of night shifts and rising call volume, a medic tells his partner, 'I just don't care anymore, and I'm not the clinician I was.' He is tired all the time and his performance reviews have slipped. What is the most likely explanation?",
+   "source": "Quiz-Style Slides — Set 7",
+   "topic": "burnout",
+   "topic_n": 38
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Mouse → hiker → deer tick",
+    "Hiker → deer tick → mouse",
+    "Mouse → deer tick → hiker",
+    "Deer tick → mouse → hiker"
+   ],
+   "explanation": "Follow the stem in order: the mouse carries the bacterium first (it is the reservoir), the larval tick picks it up while feeding on the mouse, and the molted nymph delivers it to the hiker. The tick is the middle link — a living carrier that moves a pathogen from a reservoir to a new host — which is what makes this vector-borne transmission. The other sequences break the order the stem lays out: the tick cannot pass on what it has not yet picked up, and the hiker is the end of this chain, not a link passing the bacterium onward.",
+   "question": "Lyme disease follows a chain. White-footed mice carry the bacterium Borrelia burgdorferi in their blood without becoming ill. Larval deer ticks feed on the mice and pick up the bacterium, then molt into nymphs. The following spring, a nymph no bigger than a poppy seed bites a hiker, who develops a bull's-eye rash weeks later. Which sequence correctly maps the bacterium's journey to the hiker?",
+   "source": "Flashcard Slides — Set 7",
+   "topic": "vector-borne transmission",
+   "topic_n": 36
+  },
+  {
+   "explanation": "Encephalitis in mosquito season arrives by biting insects, so protection targets the bite: repellent, covered skin, and a check afterward. Masks, boiled water, and avoiding touch aim at airborne, waterborne, and contact routes — none of which delivered this disease.",
+   "format": "build-list",
+   "options": [
+    "Check yourself for ticks and bites after outdoor calls",
+    "Apply insect repellent and cover exposed skin before heading out",
+    "Stay alert for biting insects while working outdoors",
+    "Watch for fever or headache in the days after a bite"
+   ],
+   "order": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "question": "Your county reports a cluster of encephalitis cases during peak mosquito season, and your crews run frequent calls at parks, camps, and outdoor events. Put the crew's bite-protection routine in the order it should happen, from first to last.",
+   "source": "Flashcard Slides — Set 7",
+   "topic": "vector-borne transmission",
+   "topic_n": 36
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Crews should assume encephalitis clusters are spread person to person and wear respirators on every outdoor call.",
+    "Crews should focus on the sick birds as the direct source and handle dead birds without gloves to speed up the scene.",
+    "Crews should avoid outdoor scenes entirely during mosquito season until public health clears the area.",
+    "Crews should treat clusters of encephalitis in mosquito season as a possible arbovirus event and use repellent and skin coverage on outdoor scenes."
+   ],
+   "explanation": "Mosquitoes acting as vectors carried West Nile virus from birds to people, so repellent and skin coverage protect crews during mosquito season.",
+   "question": "In August 1999, an outbreak of encephalitis struck Queens, New York City, at the same time as a large die-off of crows and exotic birds at the Bronx Zoo. Investigators identified West Nile virus, never before recorded in the Western Hemisphere; 62 human cases were confirmed and 7 people died. The virus was carried from infected birds to humans by Culex pipiens mosquitoes. What should EMS crews take from this case?",
+   "source": "Flashcard Case Studies — Set 7",
+   "topic": "vector-borne transmission",
+   "topic_n": 36
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Ask outdoor and rural patients about recent air travel and check their temperature before anything else.",
+    "Assume joint swelling in children is always a sports injury and skip questions about insect exposure.",
+    "Check only the patient's scalp for ticks, since ticks never attach anywhere else on the body.",
+    "Ask outdoor and rural patients about tick exposure and check for attached ticks and the bull's-eye rash during assessment."
+   ],
+   "explanation": "Lyme disease is spread by tick bites, so asking about tick exposure and checking for ticks and the bull's-eye rash catches it early.",
+   "question": "In late 1975, mothers in Lyme, Connecticut reported an unusual cluster of children with swollen joints diagnosed as juvenile arthritis. Yale researchers linked the illness to bites from deer ticks, and in 1982 the bacterium Borrelia burgdorferi was identified inside the ticks. What should this case prompt an EMT to do when assessing outdoor and rural patients?",
+   "source": "Flashcard Case Studies — Set 7",
+   "topic": "vector-borne transmission",
+   "topic_n": 36
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The virus sat dormant on his skin and only became active when he touched his face",
+    "Nothing at all — an infectious disease only begins at the moment symptoms appear",
+    "The virus was invading his cells and multiplying, and the disease process was well underway before any symptoms appeared",
+    "His immune system had already destroyed the virus, so the later fever and rash must be an unrelated illness"
+   ],
+   "explanation": "That silent stretch is the incubation period, and it is not empty time: the measles virus was invading cells, copying itself, and spreading — the defining process of an infectious disease, an organism growing and spreading within the body. Symptoms are the late announcement, not the start. The virus was not destroyed (he went on to develop measles), it was never just sitting on his skin, and the illness clearly began before he felt it.",
+   "question": "A crew transports a man with measles. An EMT who was exposed feels completely fine for ten days — then develops fever, a cough, and the rash. During those ten silent days, what was actually happening in his body?",
+   "source": "Flashcard Slides — Set 7",
+   "topic": "infectious disease",
+   "topic_n": 37
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The wound illness is communicable but not infectious, because it came from the environment.",
+    "The two words mean exactly the same thing, so both illnesses are both.",
+    "Neither illness is infectious, because an infectious disease must spread between people.",
+    "Both illnesses are infectious, but only the cold is communicable, because communicable means the disease can spread from one person to another."
+   ],
+   "explanation": "Infectious means the disease is caused by organisms growing and spreading in the body — true of both patients here. Communicable is narrower: the disease can also pass from person to person, which the wound infection cannot do.",
+   "question": "Consider two illnesses. In the first, soil bacteria enter a deep puncture wound and multiply there; this illness does not pass from one person to another. In the second, a cold virus spreads easily from person to person through coughs. Which statement about the two is correct?",
+   "source": "Flashcard Slides — Set 7",
+   "topic": "infectious disease",
+   "topic_n": 37
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The crew should enter the building's mechanical areas to inspect the cooling tower themselves before reporting anything.",
+    "Clusters of severe pneumonia linked to one building or water system should be reported early, because the pattern is the clue to the organism.",
+    "Each pneumonia patient should be treated as an isolated case, since patients from the same building rarely share a cause.",
+    "Patients should be told the illness is most likely a common cold virus and does not need follow-up."
+   ],
+   "explanation": "The Legionnaires' outbreak was solved by recognizing the pattern of cases linked to one building, so early reporting of clusters is the clue to the organism.",
+   "question": "In July 1976, attendees of the American Legion convention at a Philadelphia hotel developed a severe, mysterious pneumonia; 182 people became ill and 29 died. Investigators eventually found a previously unknown bacterium, Legionella pneumophila, breeding in the hotel's air-conditioning cooling tower and spreading through the building in water droplets. What is the key lesson for an EMT who notices several patients with severe pneumonia tied to the same building?",
+   "source": "Flashcard Case Studies — Set 7",
+   "topic": "infectious disease",
+   "topic_n": 37
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Infection control begins only after arrival at the hospital, when the receiving facility takes over screening.",
+    "Crews should refuse transport for any patient with a fever until a physician clears them by phone.",
+    "Travel history and dispatch screening are infection control: identify the risk before the patient is in your ambulance.",
+    "The ambulance should be returned to service immediately after any transport to keep the fleet available."
+   ],
+   "explanation": "The Dallas Ebola transport showed that travel history and dispatch screening identify the risk before the patient is in the ambulance.",
+   "question": "On September 28, 2014, a Dallas Fire-Rescue crew transported Thomas Eric Duncan, who became the first Ebola case diagnosed in the United States. The three crew members were placed in home isolation for 21 days, and the ambulance stayed in service for about 48 hours before it was quarantined, exposing gaps in notification. What does this case teach about infection control before the patient is ever loaded?",
+   "source": "Flashcard Case Studies — Set 7",
+   "topic": "infectious disease",
+   "topic_n": 37
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "A complete inability to feel emotion, at work and at home alike",
+    "A sudden onset of symptoms over a single weekend of shifts",
+    "A collapse in his sense of personal accomplishment — he no longer believes his work is competent or worthwhile",
+    "Nightmares and a startle response tied to one specific call"
+   ],
+   "explanation": "Burnout, in the classic three-part description, is emotional exhaustion plus depersonalization (the cynicism both medics share) plus a reduced sense of personal accomplishment. Medic A shows the first two; Medic B adds the third — he has lost faith in his own competence — and that is what completes the picture. Nightmares and startle tied to one call point toward a trauma reaction instead, burnout builds gradually rather than over one weekend, and total emotional numbness everywhere is broader than what defines this syndrome.",
+   "question": "Two medics work at the same station through the same brutal year. Medic A is exhausted and has grown cynical about patients, but he still trusts his skills and takes pride in a good save. Medic B is just as exhausted and cynical — and on top of that he has stopped believing he is any good at the job, second-guessing every assessment and saying, 'I'm just not the clinician I used to be.' Which added feature in Medic B completes the classic three-part picture psychologists use to define burnout?",
+   "source": "Flashcard Slides — Set 7",
+   "topic": "burnout",
+   "topic_n": 38
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Write him up for his attitude and warn him that his next evaluation will reflect it.",
+    "Move him to the busiest station in the system so he can rebuild his stamina.",
+    "Tell him every medic feels this way eventually and he just needs to push through it.",
+    "Talk with him privately, connect him with peer support or counseling resources, and look at workload changes such as schedule relief."
+   ],
+   "explanation": "This pattern is an occupational hazard to manage, not a discipline problem: support, resources, and workload relief address it. Punishing it or piling on more work drives it deeper and pushes a good medic out.",
+   "question": "A supervisor notices a veteran medic has become exhausted, cynical about patients, and sloppy on assessments over the past year. What is the best response?",
+   "source": "Flashcard Slides — Set 7",
+   "topic": "burnout",
+   "topic_n": 38
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Assume burnout only affects new providers, so experienced EMTs do not need to monitor themselves.",
+    "Treat a positive burnout screening as a personal weakness that should be hidden from supervisors and partners.",
+    "Screen yourself honestly for burnout signs; at these rates it is an occupational hazard to manage, not a personal failure.",
+    "Wait until symptoms disappear on their own, since burnout screening has no value for working crews."
+   ],
+   "explanation": "With nearly 90% of surveyed EMS providers screening positive, burnout is an occupational hazard to manage, not a personal failure.",
+   "question": "The SNIPS study surveyed 1,112 US EMS providers in 2021 and found that almost 90% screened positive for burnout, with about 41.5% reporting mental health concerns at some point in their EMS careers; EMTs and women screened positive at higher rates than paramedics and men. How should an EMT view these findings?",
+   "source": "Flashcard Case Studies — Set 7",
+   "topic": "burnout",
+   "topic_n": 38
+  },
+  {
+   "explanation": "FDNY's experience shows burnout can overwhelm an entire service, so peer support and counseling should be used early, before it goes unaddressed.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "Crews describing exhaustion and dread"
+    },
+    {
+     "target": 1,
+     "text": "Peer support used early, before a crisis"
+    },
+    {
+     "target": 0,
+     "text": "Record call volume with no recovery time"
+    },
+    {
+     "target": 1,
+     "text": "A department more than doubling its peer counselors, from 20 to 45"
+    },
+    {
+     "target": 0,
+     "text": "EMS workers dying by suicide during the peak"
+    },
+    {
+     "target": 1,
+     "text": "Counseling resources offered to providers themselves"
+    }
+   ],
+   "question": "During the spring 2020 COVID-19 peak, FDNY EMS handled a record of more than 6,500 calls in a single day, and three FDNY EMS workers died by suicide within a three-month period as crews described exhaustion and dread. Sort each item below into the group where it belongs.",
+   "source": "Flashcard Case Studies — Set 7",
+   "targets": [
+    "What burnout looks like",
+    "What fights burnout"
+   ],
+   "topic": "burnout",
+   "topic_n": 38
+  }
+ ]
+}

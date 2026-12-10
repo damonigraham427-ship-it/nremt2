@@ -1,0 +1,192 @@
+{
+ "questions": [
+  {
+   "answer": 3,
+   "choices": [
+    "channel",
+    "mental model",
+    "simplex",
+    "open-ended questions"
+   ],
+   "explanation": "open-ended questions: Questions for which the patient must provide detail to give an answer.",
+   "question": "Which term is defined as: Questions for which the patient must provide detail to give an answer.",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "open-ended questions",
+   "topic_n": 25
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "An open-ended question",
+    "Noise",
+    "Ethnocentrism",
+    "A closed-ended question"
+   ],
+   "explanation": "An open-ended question requires the patient to provide detail to answer, which is why her story filled in gaps you did not know to ask about. A closed-ended question would have gotten a word or two; noise is anything that obscures a message; ethnocentrism is judging another culture by your own values.",
+   "question": "You sit down with a patient and ask, \"Tell me what happened this morning.\" She answers with a full story, including details you would never have thought to ask about. You got that detail because you used:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "open-ended questions",
+   "topic_n": 25
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "telemetry",
+    "communication",
+    "cellular telephone",
+    "rapport"
+   ],
+   "explanation": "telemetry: A process in which electronic signals are converted into coded, audible signals; these signals can then be transmitted by radio or telephone to a receiver with a decoder at the hospital.",
+   "question": "Which term is defined as: A process in which electronic signals are converted into coded, audible signals; these signals can then be transmitted by radio or telephone to a receiver with a decoder at the hospital.",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "telemetry",
+   "topic_n": 26
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Trunking",
+    "Telemetry",
+    "Paging",
+    "A verbal radio report"
+   ],
+   "explanation": "Telemetry is the process of converting electronic signals into coded, audible signals that a receiver with a decoder can turn back into data. A verbal radio report is you speaking the findings yourself; trunking assigns frequencies from a pool; paging sends alerts to receivers.",
+   "question": "You attach the ECG, and the monitor converts the tracing into coded, audible signals that travel by radio to the hospital, where a decoder turns them back into the tracing for the physician. Sending patient data this way is called:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "telemetry",
+   "topic_n": 26
+  },
+  {
+   "columns": [
+    "Dedicated line",
+    "Not a dedicated line"
+   ],
+   "explanation": "A dedicated line is a special telephone line that is used for specific point-to-point communications; it is also known as a hot line. A personal cell phone, a shared radio channel, and a one-way page do not connect two set points over a line reserved for that purpose.",
+   "format": "options-table",
+   "question": "Your agency is reviewing the communication links it uses with the hospital. For each link below, mark whether it is a dedicated line or not a dedicated line. Two of the five are dedicated lines; three are not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A special telephone in the emergency department's EMS room connects point-to-point directly to the dispatch center and is used only for that link"
+    },
+    {
+     "answer": 1,
+     "text": "A crew member uses her personal cell phone to call in a report to the hospital"
+    },
+    {
+     "answer": 0,
+     "text": "A hot line reserved only for EMS-to-hospital communications, kept open for that single purpose"
+    },
+    {
+     "answer": 1,
+     "text": "A shared radio channel that any fire, police, or EMS unit can transmit on"
+    },
+    {
+     "answer": 1,
+     "text": "A one-way paging alert sent out to on-call crews"
+    }
+   ],
+   "source": "Flashcard Slides — Set 5",
+   "topic": "dedicated line",
+   "topic_n": 27
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Cellular telephone",
+    "Dedicated line",
+    "Trunked channel",
+    "Base station"
+   ],
+   "explanation": "A dedicated line is a special telephone line used for specific point-to-point communications - a hot line that connects two points and nothing else. A cellular telephone communicates through cell sites and can reach many numbers; a base station is radio hardware; a trunked channel is assigned from a shared pool of frequencies.",
+   "question": "From the emergency department's EMS room, you pick up a special telephone that connects you point-to-point, straight to your dispatch center and nowhere else. This telephone line is a:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "dedicated line",
+   "topic_n": 27
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "patient care report",
+    "base station",
+    "chief complaint",
+    "mental model"
+   ],
+   "explanation": "chief complaint: The reason a patient called for help; also, the patient’s response to questions such as “What’s wrong?” or “What happened?”",
+   "question": "Which term is defined as: The reason a patient called for help; also, the patient’s response to questions such as “What’s wrong?” or “What happened?”",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "chief complaint",
+   "topic_n": 28
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Mental model",
+    "Handover",
+    "Chief complaint",
+    "Chief concern"
+   ],
+   "explanation": "The chief complaint is the reason the patient called for help - her own response to \"What's wrong?\" or \"What happened?\" The chief concern is the condition your assessment finds most urgent, which is not always the same as the complaint.",
+   "question": "You ask a patient, \"What's wrong today?\" and she answers, \"I've had chest pressure since breakfast.\" For your report, her answer - the reason she called for help, in her own words - is recorded as her:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "chief complaint",
+   "topic_n": 28
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "documentation",
+    "trunking",
+    "mission-critical communications",
+    "ethnocentrism"
+   ],
+   "explanation": "ethnocentrism: When a person considers his or her own cultural values as more important when interacting with people from another culture.",
+   "question": "Which term is defined as: When a person considers his or her own cultural values as more important when interacting with people from another culture.",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "ethnocentrism",
+   "topic_n": 29
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Ethnocentrism",
+    "Cultural imposition",
+    "Noise",
+    "Rapport"
+   ],
+   "explanation": "Considering your own cultural values more important - judging another culture's ways as simply wrong - is ethnocentrism. Cultural imposition goes a step further: actually forcing your beliefs, values, and practices on the patient.",
+   "question": "A crew member rolls his eyes at a family's healing customs and tells them, \"Your way of doing this is just wrong - ours is the right way.\" His attitude is an example of:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "ethnocentrism",
+   "topic_n": 29
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "duplex",
+    "communication",
+    "therapeutic communication",
+    "noise"
+   ],
+   "explanation": "communication: The transmission of information to another person—verbally or through body language.",
+   "question": "Which term is defined as: The transmission of information to another person—verbally or through body language.",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "communication",
+   "topic_n": 30
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Communication",
+    "Trunking",
+    "A handover",
+    "Telemetry"
+   ],
+   "explanation": "Communication is the transmission of information to another person, verbally or through body language - your posture sent a message without a single word. Telemetry sends coded patient data to a hospital; a handover transfers care to another provider; trunking assigns radio frequencies.",
+   "question": "Mid-interview, you cross your arms, sigh, and glance at the door. You have not said a word, but the patient stops talking and looks away, clearly reading your body language. What just took place?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "communication",
+   "topic_n": 30
+  }
+ ]
+}

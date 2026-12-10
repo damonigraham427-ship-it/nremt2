@@ -1,0 +1,450 @@
+{
+ "questions": [
+  {
+   "answer": 0,
+   "choices": [
+    "HIPAA",
+    "EMTALA",
+    "The OSHA bloodborne pathogens standard",
+    "The Stark Law"
+   ],
+   "explanation": "HIPAA limits use and disclosure of protected health information to those with a legitimate need related to care, payment, or operations.",
+   "question": "A coworker who was not on your call asks you to pull up the electronic report of a well-known local athlete you transported so he can see what happened. You refuse because he has no role in the patient's care. Which federal law are you following?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "HIPAA",
+   "topic_n": 56
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The Communications Decency Act",
+    "EMTALA",
+    "The Freedom of Information Act",
+    "HIPAA"
+   ],
+   "explanation": "Posting an identifiable patient's image is an unauthorized disclosure of protected health information under HIPAA.",
+   "question": "After a dramatic rescue, you post a photo of the injured patient on your personal social media account without the patient's permission. Which federal law have you most likely violated?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "HIPAA",
+   "topic_n": 56
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The Federal Trade Commission Act",
+    "The Patient Safety and Quality Improvement Act",
+    "The Sarbanes-Oxley Act",
+    "HIPAA"
+   ],
+   "explanation": "The HHS Office for Civil Rights enforces HIPAA's Privacy and Security Rules, including against ambulance services.",
+   "question": "Your ambulance service loses an unencrypted laptop containing 500 patient care reports, and federal regulators investigate the service's privacy and security practices. Which law gives those regulators their enforcement authority?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "HIPAA",
+   "topic_n": 56
+  },
+  {
+   "explanation": "Mandatory reporting is the legal duty to notify the appropriate authorities in specific situations — suspected child or elder abuse or neglect, injuries caused by weapons or crimes, and attempted suicide. Suspicion, not proof, triggers the duty, and each new sign is reported even if a report was already made.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "A 6-year-old with bruises in different stages of healing, whose caregiver's explanation keeps changing"
+    },
+    {
+     "target": 0,
+     "text": "An elderly patient from a nursing home with untreated pressure injuries, severe dehydration, and signs of long neglect"
+    },
+    {
+     "target": 0,
+     "text": "A patient with a gunshot wound who asks you not to tell anyone how he was injured"
+    },
+    {
+     "target": 1,
+     "text": "A competent adult patient who privately admits he sometimes feels depressed"
+    },
+    {
+     "target": 0,
+     "text": "A child with fresh, suspicious injuries, when you learn a report about the family was already filed last month"
+    },
+    {
+     "target": 1,
+     "text": "A patient who complains that his neighbor's dog barks all night"
+    }
+   ],
+   "question": "Sort each situation by the EMT's legal duty. Every situation is used once.",
+   "source": "Quiz-Style Slides — Set 11",
+   "targets": [
+    "Mandatory report — notify the authorities",
+    "No mandatory report"
+   ],
+   "topic": "mandatory reporting",
+   "topic_n": 57
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "scope of practice",
+    "duty to act",
+    "mandatory reporting",
+    "standard of care"
+   ],
+   "explanation": "Suspected elder abuse or neglect is one of the specific situations the law requires EMTs to report.",
+   "question": "You transport an elderly patient from a nursing home with untreated pressure injuries, severe dehydration, and signs of long neglect. State law requires you to notify adult protective services. What is this requirement called?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "mandatory reporting",
+   "topic_n": 57
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Good Samaritan protection",
+    "implied consent",
+    "mandatory reporting",
+    "expressed consent"
+   ],
+   "explanation": "Weapon and crime-related injuries are mandatory-report situations; the report must be made even if the patient objects.",
+   "question": "A patient with a gunshot wound asks you not to tell anyone how he was injured. Your state's law requires reporting of injuries caused by weapons to law enforcement. What duty overrides the patient's request?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "mandatory reporting",
+   "topic_n": 57
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "continuity of care",
+    "chain of evidence",
+    "chain of command",
+    "chain of survival"
+   ],
+   "explanation": "The signed record of every person who collected, handled, and transferred the item is the chain of evidence (chain of custody).",
+   "question": "At a shooting scene, you cut off the victim's shirt to treat him. An officer asks you to hand the shirt to the evidence technician and sign a form listing everyone who handled it. What is that form maintaining?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "chain of evidence",
+   "topic_n": 58
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "evidence-based practice",
+    "continuity of care",
+    "chain of command",
+    "chain of evidence"
+   ],
+   "explanation": "Undocumented movement of evidence breaks the unbroken record needed for the evidence to stay usable in court.",
+   "question": "During CPR at a stabbing scene, you move a knife aside and later kick a shell casing without noticing. At trial, the defense argues the physical evidence cannot be trusted. What has your scene disturbance damaged?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "chain of evidence",
+   "topic_n": 58
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "chain of evidence",
+    "chain of command",
+    "evidence-based practice",
+    "chain of survival"
+   ],
+   "explanation": "Labeling, sealing, and documenting each transfer keeps the record of custody unbroken from discovery to court.",
+   "question": "You find a bullet casing in the ambulance after transporting a gunshot patient. You place it in a labeled bag, seal it, and document the time, where you found it, and the officer you gave it to. What are you preserving?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "chain of evidence",
+   "topic_n": 58
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "patient care documentation",
+    "quality improvement review",
+    "medical control authorization",
+    "incident report"
+   ],
+   "explanation": "Courts treat the patient care report as a reflection of the care itself, so gaps are read as care that was not done.",
+   "question": "Your patient care report for a chest pain call is missing the second set of vital signs and has several blank fields. In the malpractice trial two years later, the plaintiff's attorney argues the missing entries prove the reassessment never happened. What legal record is he attacking?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "patient care documentation",
+   "topic_n": 59
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "run summary log",
+    "incident report",
+    "patient care documentation",
+    "quality assurance review"
+   ],
+   "explanation": "The patient care report is the written or electronic legal record of the call and of the care given.",
+   "question": "A new EMT asks why the crew spends so long writing a neat, complete, accurate report after every call instead of just noting the basics. The best answer is that the report is a legal document that stands as the record of the care provided. What is this record called?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "patient care documentation",
+   "topic_n": 59
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "quality improvement review",
+    "patient care documentation",
+    "incident report",
+    "medical direction record"
+   ],
+   "explanation": "Altering the patient care report is falsification of the legal record of the call, independent of the quality of the care.",
+   "question": "After a call goes badly, a paramedic quietly rewrites the report to add an intervention that was never performed. Beyond the care itself, what has the paramedic falsified, creating separate criminal and licensure exposure?",
+   "source": "Quiz-Style Slides — Set 11",
+   "topic": "patient care documentation",
+   "topic_n": 59
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "gross negligence",
+    "torts",
+    "HIPAA",
+    "ethics"
+   ],
+   "explanation": "HIPAA: The federal law, enacted in 1996, that protects the privacy and security of a patient's health information and limits how EMS personnel may use or share it.",
+   "question": "Which term is defined as: The federal law, enacted in 1996, that protects the privacy and security of a patient's health information and limits how EMS personnel may use or share it.",
+   "source": "Flashcard Slides — Set 11",
+   "topic": "HIPAA",
+   "topic_n": 56
+  },
+  {
+   "columns": [
+    "Permitted under HIPAA",
+    "HIPAA violation"
+   ],
+   "explanation": "HIPAA, enacted in 1996, protects the privacy and security of a patient's health information and limits how EMS personnel may use or share it. Sharing for continuing care is permitted; curiosity access and disclosure to outsiders are violations even if nothing is ever printed.",
+   "format": "options-table",
+   "question": "Six things are done with patient information. Three are permitted under HIPAA, the federal law protecting patient health information, and three are violations. Classify each one.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Sending the run report to the hospital team that will continue the patient's care"
+    },
+    {
+     "answer": 1,
+     "text": "Handing the same report to a newspaper reporter for a story"
+    },
+    {
+     "answer": 1,
+     "text": "Opening a celebrity patient's record out of curiosity, with no role in the care"
+    },
+    {
+     "answer": 0,
+     "text": "Discussing a case for teaching with all identifying information removed"
+    },
+    {
+     "answer": 1,
+     "text": "Pulling up a well-known athlete's report at a coworker's request so he can see what happened"
+    },
+    {
+     "answer": 0,
+     "text": "Giving the receiving nurse a full report at handoff"
+    }
+   ],
+   "source": "Flashcard Slides — Set 11",
+   "topic": "HIPAA",
+   "topic_n": 56
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Report a lost device to regulators only if a patient complains about it.",
+    "Secure and encrypt laptops and tablets carrying patient reports; an unencrypted device lost from a moving unit is a reportable HIPAA breach.",
+    "Wipe the device remotely and say nothing, since there is no proof anyone accessed the data.",
+    "Keep paper backup copies of every report in the ambulance so electronic devices are not needed."
+   ],
+   "explanation": "EMTs must secure laptops and tablets carrying patient reports; an unencrypted device lost on the road is a reportable breach.",
+   "question": "In December 2012, an unencrypted laptop carrying patient care reports fell off the back bumper of a moving ambulance and was never recovered; 500 patients were affected. Federal investigators later found the ambulance company had done no risk analysis and had no security training program, and the company paid a $65,000 HIPAA settlement. What should the EMTs and their service have done to prevent this?",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "HIPAA",
+   "topic_n": 56
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Employees may view any record at their own facility as long as they do not copy it.",
+    "Accessing a patient's record out of curiosity, with no role in that patient's care, is a HIPAA violation even if nothing is ever shared.",
+    "Curiosity access is acceptable for training purposes as long as the employee is credentialed.",
+    "Viewing a record only becomes a violation if the information is printed or shared outside the facility."
+   ],
+   "explanation": "EMTs should open or discuss a patient's information only when their job requires it; curiosity alone makes the access illegal.",
+   "question": "From 2005 to 2008, employees at a large hospital system repeatedly opened the electronic records of celebrity patients they were not treating, just to look. Nothing was ever shared outside the hospital, but federal investigators still found HIPAA violations and the system paid an $865,500 settlement. Why was the employees' conduct a violation?",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "HIPAA",
+   "topic_n": 56
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "mandatory reporting",
+    "dependent lividity",
+    "emergency",
+    "morality"
+   ],
+   "explanation": "mandatory reporting: The legal duty of an EMT to notify the appropriate authorities in specific situations, such as suspected child or elder abuse or neglect, injuries caused by weapons or crimes, and attempted suicide.",
+   "question": "Which term is defined as: The legal duty of an EMT to notify the appropriate authorities in specific situations, such as suspected child or elder abuse or neglect, injuries caused by weapons or crimes, and attempted suicide.",
+   "source": "Flashcard Slides — Set 11",
+   "topic": "mandatory reporting",
+   "topic_n": 57
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The suspected elder neglect",
+    "Both — everything learned on a call must be reported",
+    "The adult's private admission about his feelings",
+    "Neither — patient information is always confidential, no exceptions"
+   ],
+   "explanation": "Mandatory reporting is the legal duty of an EMT to notify the appropriate authorities in specific situations, such as suspected child or elder abuse or neglect, injuries caused by weapons or crimes, and attempted suicide. A competent adult's private feelings are not on that list.",
+   "question": "On two calls, an EMT learns things in confidence. On the first, she finds an elderly woman filthy, dehydrated, and uncared-for by the relative responsible for her. On the second, a competent adult patient privately admits he sometimes feels depressed. Which situation legally requires the EMT to notify the appropriate authorities?",
+   "source": "Flashcard Slides — Set 11",
+   "topic": "mandatory reporting",
+   "topic_n": 57
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Telling a supervisor is not enough; the report must reach the proper authority as the law requires, because handing it up the chain can leave the duty unmet.",
+    "A report to any supervisor fully satisfies the legal duty to report suspected abuse.",
+    "An internal report protects the child as long as administrators keep it documented.",
+    "Only the person who personally witnessed the abuse can be charged for failing to report it."
+   ],
+   "explanation": "EMTs must make the report to the proper authority themselves; assuming someone else reported it can leave the duty unmet.",
+   "question": "In 2001, a graduate assistant witnessed a coach sexually abusing a boy in a team shower and reported it to the head coach, who passed it along to two university administrators. No one reported it to police or child welfare authorities, and the administrators were later charged with failure to report suspected child abuse. What does this case teach an EMT about mandatory reporting?",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "mandatory reporting",
+   "topic_n": 57
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Report every new sign of abuse you see, even if you believe a report was already made; repeated, specific reports create the record that forces action.",
+    "Report again only if you personally witness the abuse taking place.",
+    "Skip the report, since duplicate reports only slow down the agency's response.",
+    "Document the injuries in the patient care report and leave any reporting to the hospital social worker."
+   ],
+   "explanation": "Mandatory reporting only protects a child when each professional reports fully; report every new sign, even if a report was already made.",
+   "question": "An 8-year-old boy's teacher repeatedly reported his visible injuries to the county child abuse hotline, and dozens of complaints reached the child welfare agency, yet he was never removed from the home and was later tortured and killed. You now transport a child with fresh, suspicious injuries and learn a report was already filed last month. What should you do?",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "mandatory reporting",
+   "topic_n": 57
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "consent",
+    "patient care documentation",
+    "chain of evidence",
+    "Good Samaritan laws"
+   ],
+   "explanation": "chain of evidence: The documented, unbroken record of everyone who collected, handled, and transferred physical evidence from a crime scene, maintained so the evidence stays usable in court.",
+   "question": "Which term is defined as: The documented, unbroken record of everyone who collected, handled, and transferred physical evidence from a crime scene, maintained so the evidence stays usable in court.",
+   "source": "Flashcard Slides — Set 11",
+   "topic": "chain of evidence",
+   "topic_n": 58
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The documented record of who handled the evidence was broken — an unlogged handoff leaves a gap in its history",
+    "Only the first officer's name matters, not later transfers",
+    "Nothing — evidence speaks for itself regardless of handling",
+    "The casing should have been kept in the ambulance"
+   ],
+   "explanation": "The chain of evidence is the documented, unbroken record of everyone who collected, handled, and transferred physical evidence from a crime scene, maintained so the evidence stays usable in court. A transfer nobody signed for is a break in that chain — and a reason a court may doubt the evidence.",
+   "question": "At a shooting scene, an officer hands your EMT a shell casing in a sealed bag. Your EMT passes it to a second officer at the hospital, but nobody signs or logs the transfer. Months later, the defense attacks the casing in court. What went wrong?",
+   "source": "Flashcard Slides — Set 11",
+   "topic": "chain of evidence",
+   "topic_n": 58
+  },
+  {
+   "explanation": "An unsecured scene and a moved body break the evidence record before collection even begins, and no later documentation can restore it. Limit entry, disturb nothing care does not require, and give investigators an exact account of every disturbance.",
+   "format": "build-list",
+   "options": [
+    "Tell investigators exactly what you touched or moved",
+    "Limit entry — keep everyone out who is not needed",
+    "Note precisely what was touched or moved, and by whom",
+    "Touch or move only what patient care requires"
+   ],
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "Your crew is called to a house where a child has died under suspicious circumstances and police are treating it as a crime scene. Put the crew's scene-preservation steps in order.",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "chain of evidence",
+   "topic_n": 58
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "DNA found at a scene always proves the person was physically present there.",
+    "Paramedics should refuse to treat a second patient on the same shift to prevent any transfer.",
+    "Reusable equipment only needs cleaning when it is visibly soiled with blood.",
+    "EMTs must clean or replace equipment between patients and be aware that their own movements can transfer evidence into or out of a scene."
+   ],
+   "explanation": "EMS equipment carried one patient's DNA onto a victim, creating physical evidence that pointed at an innocent man.",
+   "question": "A homeless man's DNA was found under the fingernails of a home-invasion murder victim, and he was charged with murder and jailed for about five months. Hospital records then proved he had been in a hospital bed at the time of the killing; investigators concluded the same paramedics had treated him hours earlier and that a pulse oximeter clipped to both men's fingers had likely transferred his DNA to the victim. What lesson does this hold for EMTs?",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "chain of evidence",
+   "topic_n": 58
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Neither — reports are informal notes, not legal records",
+    "The second — the report is treated as the record of the care itself, so a late, incomplete report reads as inadequate care",
+    "The first — writing at the hospital looks rushed",
+    "Both equally — all reports carry the same weight"
+   ],
+   "explanation": "Patient care documentation is the written or electronic legal record of an EMS call, and courts treat it as a reflection of the care itself. A report reconstructed from memory days later, with gaps, invites the conclusion that the care had gaps too.",
+   "question": "Two EMTs finish their reports differently. One completes his at the hospital while the call is fresh. The other, busy, writes hers from memory two days later and leaves out a medication time she can't recall. If both reports end up in court, which EMT has the bigger problem — and why?",
+   "source": "Flashcard Slides — Set 11",
+   "topic": "patient care documentation",
+   "topic_n": 59
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Destroy the report and start a fresh one",
+    "Erase it completely so no one sees the mistake",
+    "Draw a single line through the error, initial it, and write the correction — the original entry stays readable",
+    "Leave it — errors in a legal record can never be changed"
+   ],
+   "explanation": "The patient care report is a legal record of the call. Errors are corrected with a single line through the entry, initialed, so the original remains readable — erasing or destroying entries looks like falsifying the record.",
+   "question": "An EMT spots a wrong time in a completed run report. One partner suggests erasing it and writing over it so \"it looks clean.\" What is the proper way to fix the error?",
+   "source": "Flashcard Slides — Set 11",
+   "topic": "patient care documentation",
+   "topic_n": 59
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "EMTs must document only what was actually done; a report that describes care never given is falsification, with legal and career consequences.",
+    "Minor exaggerations in a report are acceptable when the overall care was appropriate.",
+    "The report should describe the care that protocol says should have been given on the call.",
+    "In court, only the patient's outcome matters, not whether the report was accurate."
+   ],
+   "explanation": "The falsified report, not just the care, drove the firings and the state investigation; once the record was proven false, the service's account of the whole call collapsed.",
+   "question": "In 2008, a 48-year-old man with chest pain and shortness of breath was walked down three flights of stairs by paramedics, but his patient care report stated he had been carried down in a stair chair. His daughter spotted the false entry in his records, both paramedics admitted the stair chair was never used, and both were fired after a state investigation. What rule of documentation did they break?",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "patient care documentation",
+   "topic_n": 59
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Never alter a submitted report without a transparent, dated correction; an unexplained change reads in court as a cover-up.",
+    "Correcting a report the next day is acceptable as long as the final version looks consistent.",
+    "Reports may be rewritten after a bad outcome to clarify what the crew intended to do.",
+    "Only the first version of a report can ever be used against a provider in court."
+   ],
+   "explanation": "The altered and inaccurate report became central evidence against the crew: what was documented, and then changed, showed the care did not match the record.",
+   "question": "In 2020, responders worked a 20-year-old woman for about 30 minutes and a physician pronounced her dead by phone; funeral home staff later found her alive in a body bag. State regulators found the lead paramedic had given the physician inaccurate vital sign information, stopped resuscitation six minutes before he had permission, and changed his report when it was uploaded a second time the next day. Both paramedics' licenses were suspended. What does the altered report teach about patient care documentation?",
+   "source": "Flashcard Case Studies — Set 11",
+   "topic": "patient care documentation",
+   "topic_n": 59
+  }
+ ]
+}
