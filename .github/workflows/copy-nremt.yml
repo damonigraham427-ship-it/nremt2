@@ -11,8 +11,12 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-      - name: Confirm main is still e3beb2a
-        run: '[ "$(git rev-parse --short HEAD)" = "e3beb2a" ] || { echo "main has moved from e3beb2a"; exit 1; }'
+          fetch-depth: 0
+      - name: Confirm main still contains e3beb2a
+        run: |
+          set -e
+          git merge-base --is-ancestor e3beb2a HEAD
+          test "$(git diff --name-only e3beb2a HEAD)" = ".github/workflows/copy-nremt.yml"
       - name: Check out old nremt repo at bfd2bbf
         uses: actions/checkout@v4
         with:
