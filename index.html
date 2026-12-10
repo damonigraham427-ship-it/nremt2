@@ -4,16 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NREMT</title>
-<link rel="stylesheet" href="nremt/style.css?v=7">
 <style>
-.pamphlet-nav{display:flex;gap:0.5rem;justify-content:center;margin:1rem 0 0.5rem;flex-wrap:wrap;}
+body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padding:0 1em;color:#222;line-height:1.6;}
+a{color:#0969da;}
+ul{list-style:none;padding:0;}
+li{margin:0.6em 0;}
+/* Drop-down tabs, matching the master portal's Page 1 news feed. */
+.emt-tab{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:0.9rem 0;}
+.emt-tab>summary{cursor:pointer;font-weight:700;list-style:none;}
+.emt-tab>summary::-webkit-details-marker{display:none;}
+.emt-tab>summary .plus{display:inline-block;width:1.25rem;font-weight:700;}
+.emt-tab ul{margin:0.5rem 0 0.25rem;}
+.emt-tab li{margin:0.25rem 0;}
+/* Page selector, matching the master portal's pamphlet tabs. */
+.pamphlet-nav{display:flex;gap:0.5rem;justify-content:center;margin:1rem 0 0.5rem;}
 .pamphlet-tab{appearance:none;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font:inherit;cursor:pointer;text-decoration:none;color:#222;}
 .pamphlet-tab[aria-current="page"]{background:#fff;border-color:#1d4ed8;color:#1d4ed8;font-weight:700;}
 .pamphlet-tab:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px;}
 </style>
 </head>
 <body>
-<main>
 <p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a></p>
 <h1>NREMT</h1>
 <nav class="pamphlet-nav" aria-label="Pages">
@@ -22,13 +32,499 @@
 <a class="pamphlet-tab" href="page3.html">Page 3</a>
 <a class="pamphlet-tab" href="page4.html">Page 4</a>
 </nav>
-<h2>My Book List</h2>
-<div id="book-list">
-<button class="nav-card" style="border-top-color:#0f766e" onclick="location.href='nremt/topics.html?form=exam'">Baseline book<small>New Chapter 1 · the main book · scroll format</small></button>
-<button class="nav-card" style="border-top-color:#2563eb" onclick="location.href='nremt/diagnostic.html'">Application book<small>Diagnostic Chapter 1 + Chapter 1 Draft 2 · the extra books · scroll format</small></button>
-<button class="nav-card" style="border-top-color:#b45309" onclick="location.href='nremt/missed.html'">Questions I Missed<small>by chapter · by test section · latest attempt only</small></button>
-</div>
-</main>
-<script src="nremt/sync.js?v=13"></script>
+<details class="emt-tab" id="chapter-1">
+<summary><span class="plus">+</span> Chapter 1 &mdash; EMS Systems &mdash; 238</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=1">238 questions</a></li>
+<li><strong>Case Studies:</strong> <a href="nremt/ch-mainline.html?ch=1&amp;section=Case%20Studies">18 questions</a></li>
+<li><strong>Flashcard Slides:</strong> <a href="nremt/ch-mainline.html?ch=1&amp;section=Flashcard%20Slides">58 questions</a></li>
+<li><strong>Flashcard Case Studies:</strong> <a href="nremt/ch-mainline.html?ch=1&amp;section=Flashcard%20Case%20Studies">46 questions</a></li>
+<li><strong>Quiz-Style Slides:</strong> <a href="nremt/ch-mainline.html?ch=1&amp;section=Quiz-Style%20Slides">81 questions</a></li>
+<li><strong>Questions:</strong> <a href="nremt/ch-mainline.html?ch=1&amp;section=Questions">35 questions</a></li>
+<li><strong>Case Study &amp; Assessment in Action (separate file):</strong> <a href="nremt/exam.html?exam=nremt-ch1-cases.json">14 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=1">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=1">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-2">
+<summary><span class="plus">+</span> Chapter 2 &mdash; Workforce Safety and Wellness &mdash; 349</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=2">349 questions</a></li>
+<li><strong>Flashcard Slides:</strong> <a href="nremt/ch-mainline.html?ch=2&amp;section=Flashcard%20Slides">99 questions</a></li>
+<li><strong>Flashcard Case Studies:</strong> <a href="nremt/ch-mainline.html?ch=2&amp;section=Flashcard%20Case%20Studies">100 questions</a></li>
+<li><strong>Quiz-Style Slides:</strong> <a href="nremt/ch-mainline.html?ch=2&amp;section=Quiz-Style%20Slides">150 questions</a></li>
+<li><strong>Case Study &amp; Assessment in Action (separate file):</strong> <a href="nremt/exam.html?exam=nremt-ch2-cases.json">16 questions</a></li>
+<li><strong>Macro Exam (duplicate pool):</strong> <a href="nremt/exam.html?exam=nremt-ch2-macro.json">357 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=2&amp;section=Skill%20Sheets">2 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=2">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=2">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-3">
+<summary><span class="plus">+</span> Chapter 3 &mdash; Medical, Legal, and Ethical Issues &mdash; 413</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=3">413 questions</a></li>
+<li><strong>Flashcard Slides:</strong> <a href="nremt/ch-mainline.html?ch=3&amp;section=Flashcard%20Slides">118 questions</a></li>
+<li><strong>Flashcard Case Studies:</strong> <a href="nremt/ch-mainline.html?ch=3&amp;section=Flashcard%20Case%20Studies">118 questions</a></li>
+<li><strong>Quiz-Style Slides:</strong> <a href="nremt/ch-mainline.html?ch=3&amp;section=Quiz-Style%20Slides">177 questions</a></li>
+<li><strong>Case Study &amp; Assessment in Action (separate file):</strong> <a href="nremt/exam.html?exam=nremt-ch3-cases.json">16 questions</a></li>
+<li><strong>Macro Exam (duplicate pool):</strong> <a href="nremt/exam.html?exam=nremt-ch3-macro.json">422 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=3">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=3">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-4">
+<summary><span class="plus">+</span> Chapter 4 &mdash; Communication and Documentation &mdash; 72</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=4">72 questions</a></li>
+<li><strong>Flashcard Slides:</strong> <a href="nremt/ch-mainline.html?ch=4&amp;section=Flashcard%20Slides">72 questions</a></li>
+<li><strong>Case Study &amp; Assessment in Action (separate file):</strong> <a href="nremt/exam.html?exam=nremt-ch4-cases.json">18 questions</a></li>
+<li><strong>Macro Exam (duplicate pool):</strong> <a href="nremt/exam.html?exam=nremt-ch4-macro.json">98 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=4">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=4">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-5">
+<summary><span class="plus">+</span> Chapter 5 &mdash; Medical Terminology &mdash; 21</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=5">21 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=5&amp;section=Case%20Study">14 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=5&amp;section=Assessment%20in%20Action">7 questions</a></li>
+<li><strong>Terminology Homework:</strong> <a href="nremt/exam.html?exam=nremt-ch5-terminology.json">41 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=5">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=5">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-6">
+<summary><span class="plus">+</span> Chapter 6 &mdash; The Human Body &mdash; 122</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=6">122 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=6&amp;section=Case%20Study">9 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=6&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=6&amp;section=Flashcards">103 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=6">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=6">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-7">
+<summary><span class="plus">+</span> Chapter 7 &mdash; Life Span Development &mdash; 28</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=7">28 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=7&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=7&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=7&amp;section=Flashcards">10 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=7">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=7">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-8">
+<summary><span class="plus">+</span> Chapter 8 &mdash; Lifting and Moving Patients &mdash; 47</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=8">47 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=8&amp;section=Case%20Study">6 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=8&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=8&amp;section=Flashcards">11 questions</a></li>
+<li><strong>Navigate Exam:</strong> <a href="nremt/ch-mainline.html?ch=8&amp;section=Navigate%20Exam">20 questions</a></li>
+<li><strong>Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=8&amp;section=Skill%20Sheets">12 skills</a></li>
+<li><strong>Skill Sheets MCQ:</strong> <a href="nremt/ch-mainline.html?ch=8&amp;section=Skill%20Sheets&amp;part=mcq">15 questions</a></li>
+<li><strong>Slides:</strong> <a href="https://docs.google.com/presentation/d/1vBokoBgUBp1mKpAkvEdwCT98fvOLdoQ_/edit?slide=id.p11#slide=id.p11" target="_blank" rel="noopener">Slides &mdash; Chapter 8</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=8">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=8">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-9">
+<summary><span class="plus">+</span> Chapter 9 &mdash; The Team Approach to Health Care &mdash; 23</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=9">23 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=9&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=9&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=9&amp;section=Flashcards">5 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=9">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=9">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-10">
+<summary><span class="plus">+</span> Chapter 10 &mdash; Patient Assessment &mdash; 73</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=10">73 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=10&amp;section=Case%20Study">10 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=10&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=10&amp;section=Flashcards">53 questions</a></li>
+<li><strong>Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=10&amp;section=Skill%20Sheets">2 NREMT sheets</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=10&amp;section=Skill%20Sheets&amp;part=aaos">6 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=10">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=10">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-11">
+<summary><span class="plus">+</span> Chapter 11 &mdash; Airway Management &mdash; 68</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=11">68 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=11&amp;section=Case%20Study">14 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=11&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=11&amp;section=Flashcards">44 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=11&amp;section=Skill%20Sheets">9 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=11">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=11">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-12">
+<summary><span class="plus">+</span> Chapter 12 &mdash; Principles of Pharmacology &mdash; 46</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=12">46 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=12&amp;section=Case%20Study">9 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=12&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=12&amp;section=Flashcards">27 questions</a></li>
+<li><strong>Drug Cards:</strong> <a href="nremt/ch-mainline.html?ch=12&amp;section=Drug%20Cards">9 cards</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=12">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=12">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-13">
+<summary><span class="plus">+</span> Chapter 13 &mdash; Shock &mdash; 39</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=13">39 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=13&amp;section=Case%20Study">7 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=13&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=13&amp;section=Flashcards">22 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=13">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=13">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-14">
+<summary><span class="plus">+</span> Chapter 14 &mdash; BLS Resuscitation &mdash; 35</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=14">35 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=14&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=14&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=14&amp;section=Flashcards">17 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=14&amp;section=Skill%20Sheets">6 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=14">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=14">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-15">
+<summary><span class="plus">+</span> Chapter 15 &mdash; Medical Overview &mdash; 28</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=15">28 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=15&amp;section=Case%20Study">7 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=15&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=15&amp;section=Flashcards">11 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=15">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=15">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-16">
+<summary><span class="plus">+</span> Chapter 16 &mdash; Respiratory Emergencies &mdash; 47</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=16">47 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=16&amp;section=Case%20Study">9 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=16&amp;section=Assessment%20in%20Action">11 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=16&amp;section=Flashcards">27 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=16&amp;section=Skill%20Sheets">2 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=16">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=16">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-17">
+<summary><span class="plus">+</span> Chapter 17 &mdash; Cardiovascular Emergencies &mdash; 56</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=17">56 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=17&amp;section=Case%20Study">10 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=17&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=17&amp;section=Flashcards">36 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=17&amp;section=Skill%20Sheets">3 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=17">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=17">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-18">
+<summary><span class="plus">+</span> Chapter 18 &mdash; Neurologic Emergencies &mdash; 37</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=18">37 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=18&amp;section=Case%20Study">7 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=18&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=18&amp;section=Flashcards">20 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=18">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=18">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-19">
+<summary><span class="plus">+</span> Chapter 19 &mdash; Gastrointestinal and Urologic Emergencies &mdash; 31</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=19">31 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=19&amp;section=Case%20Study">5 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=19&amp;section=Assessment%20in%20Action">9 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=19&amp;section=Flashcards">17 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=19">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=19">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-20">
+<summary><span class="plus">+</span> Chapter 20 &mdash; Endocrine and Hematologic Emergencies &mdash; 31</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=20">31 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=20&amp;section=Case%20Study">6 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=20&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=20&amp;section=Flashcards">15 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=20">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=20">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-21">
+<summary><span class="plus">+</span> Chapter 21 &mdash; Allergy and Anaphylaxis &mdash; 26</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=21">26 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=21&amp;section=Case%20Study">6 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=21&amp;section=Assessment%20in%20Action">9 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=21&amp;section=Flashcards">11 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=21&amp;section=Skill%20Sheets">1 skill</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=21">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=21">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-22">
+<summary><span class="plus">+</span> Chapter 22 &mdash; Toxicology &mdash; 32</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=22">32 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=22&amp;section=Case%20Study">10 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=22&amp;section=Assessment%20in%20Action">13 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=22&amp;section=Flashcards">9 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=22">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=22">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-23">
+<summary><span class="plus">+</span> Chapter 23 &mdash; Behavioral Health Emergencies &mdash; 31</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=23">31 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=23&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=23&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=23&amp;section=Flashcards">13 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=23&amp;section=Skill%20Sheets">1 skill</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=23">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=23">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-24">
+<summary><span class="plus">+</span> Chapter 24 &mdash; Gynecologic Emergencies &mdash; 29</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=24">29 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=24&amp;section=Case%20Study">6 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=24&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=24&amp;section=Flashcards">13 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=24">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=24">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-25">
+<summary><span class="plus">+</span> Chapter 25 &mdash; Trauma Overview &mdash; 30</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=25">30 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=25&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=25&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=25&amp;section=Flashcards">12 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=25">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=25">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-26">
+<summary><span class="plus">+</span> Chapter 26 &mdash; Bleeding &mdash; 39</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=26">39 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=26&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=26&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=26&amp;section=Flashcards">21 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=26&amp;section=Skill%20Sheets">5 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=26">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=26">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-27">
+<summary><span class="plus">+</span> Chapter 27 &mdash; Soft-Tissue Injuries &mdash; 46</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=27">46 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=27&amp;section=Case%20Study">9 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=27&amp;section=Assessment%20in%20Action">11 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=27&amp;section=Flashcards">26 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=27&amp;section=Skill%20Sheets">2 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=27">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=27">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-28">
+<summary><span class="plus">+</span> Chapter 28 &mdash; Face and Neck Injuries &mdash; 39</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=28">39 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=28&amp;section=Case%20Study">7 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=28&amp;section=Assessment%20in%20Action">8 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=28&amp;section=Flashcards">24 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=28&amp;section=Skill%20Sheets">3 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=28">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=28">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-29">
+<summary><span class="plus">+</span> Chapter 29 &mdash; Head and Spine Injuries &mdash; 40</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=29">40 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=29&amp;section=Case%20Study">12 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=29&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=29&amp;section=Flashcards">18 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=29&amp;section=Skill%20Sheets">6 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=29">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=29">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-30">
+<summary><span class="plus">+</span> Chapter 30 &mdash; Chest Injuries &mdash; 32</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=30">32 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=30&amp;section=Case%20Study">9 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=30&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=30&amp;section=Flashcards">13 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=30">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=30">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-31">
+<summary><span class="plus">+</span> Chapter 31 &mdash; Abdominal and Genitourinary Injuries &mdash; 26</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=31">26 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=31&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=31&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=31&amp;section=Flashcards">8 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=31">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=31">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-32">
+<summary><span class="plus">+</span> Chapter 32 &mdash; Orthopaedic Injuries &mdash; 46</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=32">46 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=32&amp;section=Case%20Study">9 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=32&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=32&amp;section=Flashcards">27 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=32&amp;section=Skill%20Sheets">6 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=32">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=32">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-33">
+<summary><span class="plus">+</span> Chapter 33 &mdash; Environmental Emergencies &mdash; 39</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=33">39 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=33&amp;section=Case%20Study">7 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=33&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=33&amp;section=Flashcards">22 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=33&amp;section=Skill%20Sheets">2 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=33">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=33">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-34">
+<summary><span class="plus">+</span> Chapter 34 &mdash; Obstetrics and Neonatal Care &mdash; 52</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=34">52 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=34&amp;section=Case%20Study">11 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=34&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=34&amp;section=Flashcards">31 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=34&amp;section=Skill%20Sheets">1 skill</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=34">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=34">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-35">
+<summary><span class="plus">+</span> Chapter 35 &mdash; Pediatric Emergencies &mdash; 44</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=35">44 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=35&amp;section=Case%20Study">12 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=35&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=35&amp;section=Flashcards">22 questions</a></li>
+<li><strong>Skill Drills and Skill Evaluation Sheets:</strong> <a href="nremt/ch-mainline.html?ch=35&amp;section=Skill%20Sheets">6 skills</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=35">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=35">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-36">
+<summary><span class="plus">+</span> Chapter 36 &mdash; Geriatric Emergencies &mdash; 41</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=36">41 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=36&amp;section=Case%20Study">9 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=36&amp;section=Assessment%20in%20Action">9 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=36&amp;section=Flashcards">23 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=36">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=36">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-37">
+<summary><span class="plus">+</span> Chapter 37 &mdash; Patients with Special Challenges &mdash; 33</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=37">33 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=37&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=37&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=37&amp;section=Flashcards">15 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=37">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=37">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-38">
+<summary><span class="plus">+</span> Chapter 38 &mdash; Transport Operations &mdash; 38</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=38">38 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=38&amp;section=Case%20Study">12 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=38&amp;section=Assessment%20in%20Action">11 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=38&amp;section=Flashcards">15 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=38">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=38">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-39">
+<summary><span class="plus">+</span> Chapter 39 &mdash; Vehicle Extrication and Special Rescue &mdash; 31</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=39">31 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=39&amp;section=Case%20Study">6 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=39&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=39&amp;section=Flashcards">15 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=39">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=39">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-40">
+<summary><span class="plus">+</span> Chapter 40 &mdash; Incident Management &mdash; 68</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=40">68 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=40&amp;section=Case%20Study">8 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=40&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=40&amp;section=Flashcards">50 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=40">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=40">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="chapter-41">
+<summary><span class="plus">+</span> Chapter 41 &mdash; Terrorism Response and Disaster Management &mdash; 80</summary>
+<ul>
+<li><strong>Chapter test:</strong> <a href="nremt/ch-mainline.html?ch=41">80 questions</a></li>
+<li><strong>Case Study:</strong> <a href="nremt/ch-mainline.html?ch=41&amp;section=Case%20Study">10 questions</a></li>
+<li><strong>Assessment in Action:</strong> <a href="nremt/ch-mainline.html?ch=41&amp;section=Assessment%20in%20Action">10 questions</a></li>
+<li><strong>Flashcards:</strong> <a href="nremt/ch-mainline.html?ch=41&amp;section=Flashcards">60 questions</a></li>
+<li><strong>Missed questions:</strong> <a href="nremt/ch-missed.html?ch=41">Missed questions</a></li>
+<li><strong>Correct:</strong> <a href="nremt/ch-correct.html?ch=41">Correct</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="application">
+<summary><span class="plus">+</span> Application</summary>
+<ul>
+<li><strong>Diagnostic Chapter 1:</strong> <a href="nremt/diagnostic.html">238 questions</a></li>
+<li><strong>Chapter 1 Draft 2 (empty):</strong> <a href="nremt/draft2.html">Chapter 1 Draft 2</a></li>
+<li><strong>Chapter 2 Draft 2 (empty):</strong> <a href="nremt/draft2-ch2.html">Chapter 2 Draft 2</a></li>
+</ul>
+</details>
+<details class="emt-tab" id="questions-i-missed">
+<summary><span class="plus">+</span> Questions I Missed</summary>
+<ul>
+<li><strong>Questions I Missed:</strong> <a href="nremt/missed.html">Questions I Missed</a></li>
+</ul>
+</details>
 </body>
 </html>
