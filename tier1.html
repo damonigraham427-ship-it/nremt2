@@ -99,12 +99,12 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
 <div class="sync-bar"><span id="sync-status">Sync: off &mdash; showing bullets saved on this device only</span><button id="sync-btn" type="button">Sign in to sync</button></div>
 <details class="emt-tab" open>
 <summary><span class="plus">+</span> Tier 1</summary>
-<h2>Tier 1 &mdash; All bullets</h2>
-<p class="note">Every &ldquo;Words / items to review&rdquo; bullet from every Pocket Prep section, collected in one place. Read-only: bullets stay in their original comment boxes too. Tier 1 never edits, moves, or deletes anything. Bullets entered on another device appear here once you are signed in.</p>
+<h2 id="tier1-title">Tier 1 &mdash; All bullets</h2>
+<p class="note" id="tier1-note">Every &ldquo;Words / items to review&rdquo; bullet from every Pocket Prep section, collected in one place. Read-only: bullets stay in their original comment boxes too. Tier 1 never edits, moves, or deletes anything. Bullets entered on another device appear here once you are signed in.</p>
 <p id="tier1-status">Loading bullets saved on this device&hellip;</p>
 <div id="tier1"></div>
 </details>
-<details class="emt-tab">
+<details class="emt-tab" id="tier1-exam-tab">
 <summary><span class="plus">+</span> Tier 1 exam</summary>
 <p class="note">Questions designed from Tier 1 words and phrases &mdash; 3&ndash;4 per word or phrase. Answer in place; the teaching Point appears after you answer. Answered questions move to the bottom.</p>
 <p id="exam-answered" class="exam-answered" aria-live="polite" hidden>Answered: 0 of 0</p>
@@ -132,6 +132,42 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
      so editing a question box that still holds pre-epoch lines re-dates
      the whole blob and those lines would show again with the new ones. */
   var TIER1_EPOCH = 1796948823402;
+  /* Per-section Tier 1 (Damoni, Dec 10, 2026): ?section=<slug> shows
+     only that Scene section's bullet constituents - entries keyed
+     'subtest295-<slug>-<view>:<Q>' in the Scene comments. No param =
+     global Tier 1, unchanged. Epoch filter still applies. */
+  var SCENE_SECTIONS = {
+    'scene-size-up-count-and-mechanism': '1. Scene Size-up, Patient Count, and Mechanism of Injury',
+    'violence-weapons-and-crowds': '2. Violence, Weapons, Crowds, and Difficult People',
+    'roadway-electrical-and-lightning': '3. Roadway, Electrical, and Lightning Hazards',
+    'fire-collapse-water-and-access': '4. Fire, Collapse, Water, Animals, and Difficult Access',
+    'hazmat-and-flammable-materials': '5. Hazmat Identification, Zones, and Flammable Materials',
+    'toxic-atmospheres-wmd-and-radiation': '6. Toxic Atmospheres, WMD Agents, and Radiation',
+    'infection-control-and-ppe': '7. Infection Control and PPE',
+    'mci-command-and-transport-priority': '8. MCI Command, Resources, and Transport Priority',
+    'triage-methods-and-categories': '9. Triage Methods and Categories: START, SALT, and JumpSTART',
+    'assessment-vital-signs-and-monitoring': '10. Assessment, Vital Signs, and Monitoring',
+    'medical-and-trauma-red-flags': '11. Medical and Trauma Red Flags'
+  };
+  var sectionSlug = new URLSearchParams(location.search).get('section');
+  if (!SCENE_SECTIONS.hasOwnProperty(sectionSlug)) sectionSlug = null;
+  function sectionItems(items, slug) {
+    var prefix = 'subtest295-' + slug + '-';
+    return items.filter(function (item) { return item.page.indexOf(prefix) === 0; });
+  }
+  /* Constituents come from Correct and Incorrect (Damoni, Dec 10, 2026);
+     Test-view bullets keep their own label so none are lost. */
+  function sectionSource(page) {
+    if (/-missed$/.test(page)) return 'Incorrect';
+    if (/-correct$/.test(page)) return 'Correct';
+    return 'Test';
+  }
+  if (sectionSlug) {
+    document.title = 'Tier 1 - ' + SCENE_SECTIONS[sectionSlug];
+    document.getElementById('tier1-title').textContent = 'Tier 1 \u2014 ' + SCENE_SECTIONS[sectionSlug];
+    document.getElementById('tier1-note').textContent = 'Words / items to review from this section only, grouped by Incorrect and Correct.';
+    document.getElementById('tier1-exam-tab').hidden = true;
+  }
   var SUBJECTS = [
     { name: 'Scene Size-up', groups: [
       { label: '', slug: 'scene-size-up', localKey: 'nremt2-comments-scene-size-up', cloudKey: 'nremt2:scene-size-up-comments' },
@@ -909,6 +945,43 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
      restarting at 1 in each group. Read-only display only. */
   function render() {
     container.textContent = '';
+    if (sectionSlug) {
+      var items = sectionItems(collectGroup(SUBJECTS[0].groups[0], cloudState), sectionSlug);
+      var bullets = 0;
+      if (!items.length) {
+        var empty = document.createElement('p');
+        empty.className = 'empty';
+        empty.textContent = 'No bullets yet.';
+        container.appendChild(empty);
+      } else {
+        ['Incorrect', 'Correct', 'Test'].forEach(function (source) {
+          var group = items.filter(function (item) { return sectionSource(item.page) === source; });
+          if (!group.length) return;
+          var h3 = document.createElement('h3');
+          h3.textContent = source;
+          container.appendChild(h3);
+          var ol = document.createElement('ol');
+          ol.className = 'tier1-lines';
+          group.forEach(function (item) {
+            item.lines.forEach(function (line) {
+              bullets++;
+              var li = document.createElement('li');
+              li.textContent = line + ' - Q' + item.qnumLabel;
+              ol.appendChild(li);
+            });
+          });
+          container.appendChild(ol);
+        });
+      }
+      var back = document.createElement('p');
+      var backLink = document.createElement('a');
+      backLink.href = 'scene-size-up.html';
+      backLink.textContent = '\u2190 Scene Size-up';
+      back.appendChild(backLink);
+      container.appendChild(back);
+      statusLine.textContent = bullets + (bullets === 1 ? ' bullet' : ' bullets') + (cloudLoaded ? ' from this device and the cloud.' : ' saved on this device. Sign in to sync bullets from other devices.');
+      return;
+    }
     var totalQ = 0, totalB = 0;
     SUBJECTS.forEach(function (subject) {
       var section = document.createElement('details');
