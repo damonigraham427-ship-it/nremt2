@@ -10,7 +10,10 @@ var tabs = [];
 if (EXAMS.indexOf(ch) !== -1) tabs.push(['navigate-exam', ch === 24 ? 'Emergency Pharmacology Exam — Chapter 24 gate' : 'Navigate Exam']);
 if (ch === 24) tabs.push(['navigate-quiz', 'Navigate Exam']);
 tabs.push(['assessment-in-action', 'Assessment in Action — Verbatim']);
-if (ch === 10) { tabs.push(['skill-drills', 'Skill Drills']); tabs.push(['skill-evaluations', 'Skill Evaluation Sheets']); }
+var SKILL_DRILLS = [2,8,10,14,16,17,21,23,26,27,28,29,32,33,34,35];
+var SKILL_EVALUATIONS = [2,8,10,11,14,16,17,21,23,26,27,28,29,32,33,34,35];
+if (SKILL_DRILLS.indexOf(ch) !== -1) tabs.push(['skill-drills', 'Skill Drills']);
+if (SKILL_EVALUATIONS.indexOf(ch) !== -1) tabs.push(['skill-evaluations', 'Skill Evaluation Sheets']);
 var active = params.get('doc') || tabs[0][0];
 if (!tabs.some(function (t) { return t[0] === active; })) active = tabs[0][0];
 document.title = 'Chapter ' + ch + ' — Private';
