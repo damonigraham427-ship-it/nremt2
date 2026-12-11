@@ -71,17 +71,31 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
 .comment-add-btn{padding:8px 14px;cursor:pointer;font:inherit;border:1px solid #222;border-radius:6px;background:#222;color:#fff;}
 .comment-submit-btn{padding:8px 14px;cursor:pointer;font:inherit;border:1px solid #222;border-radius:6px;background:#fff;color:#222;}
 .comment-status{margin-top:8px;font-weight:700;min-height:1.2em;}
+.page-nav{margin:1rem 0 0.5rem;text-align:center;}
+.page-nav>summary{cursor:pointer;display:inline-block;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font-weight:700;list-style:none;}
+.page-nav>summary::-webkit-details-marker{display:none;}
+.page-nav .pamphlet-nav{display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap;margin:0.6rem 0 0.5rem;}
 </style>
 </head>
 <body>
-<p><a href="page3.html">&larr; Page 3</a></p>
+<p><a href="scene-size-up.html">&larr; Scene Size-up</a></p>
 <h1>Pocket Prep</h1>
+<details class="page-nav">
+<summary>Pages &middot; Tier 1 &#9662;</summary>
 <nav class="pamphlet-nav" aria-label="Pages">
-<a class="pamphlet-tab" href="index.html">Page 1 &middot; NREMT</a>
-<a class="pamphlet-tab" href="page2.html">Page 2</a>
-<a class="pamphlet-tab" href="page3.html">Page 3</a>
-<a class="pamphlet-tab" href="page4.html">Page 4</a>
+<a class="pamphlet-tab" href="index.html">NREMT</a>
+<a class="pamphlet-tab" href="scene-size-up.html">1 Scene</a>
+<a class="pamphlet-tab" href="primary-assessment.html">2 Primary</a>
+<a class="pamphlet-tab" href="secondary-assessment.html">3 Secondary</a>
+<a class="pamphlet-tab" href="airway.html">4 Airway</a>
+<a class="pamphlet-tab" href="cardiology.html">5 Cardiology</a>
+<a class="pamphlet-tab" href="medical-emergencies.html">6 Medical</a>
+<a class="pamphlet-tab" href="trauma.html">7 Trauma</a>
+<a class="pamphlet-tab" href="obgyn-peds.html">8 OB/Peds</a>
+<a class="pamphlet-tab" href="operations.html">9 Operations</a>
+<a class="pamphlet-tab" aria-current="page" href="tier1.html">Tier 1</a>
 </nav>
+</details>
 <div class="sync-bar"><span id="sync-status">Sync: off &mdash; showing bullets saved on this device only</span><button id="sync-btn" type="button">Sign in to sync</button></div>
 <details class="emt-tab" open>
 <summary><span class="plus">+</span> Tier 1</summary>
@@ -107,6 +121,17 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
      subject tests do - they save to 'nremt2-comments-tier1' and push
      that key to Firestore under 'nremt2:tier1-comments'. The collection
      itself still never writes the subject comment keys. */
+  /* Tier 1 empty start (Damoni, Dec 10, 2026: "Remove bullets and exam
+     questions, start Tier 1 empty"). EPOCH FILTER, applied on every read:
+     a comment entry is shown only if its ts is strictly after
+     TIER1_EPOCH. Old local or synced copies therefore cannot resurface
+     when sync brings them back, and nothing has to be deleted from the
+     subject sites' storage. Entries with no ts (or a plain-string value)
+     read as ts 0 and are dropped. 1796948823402 = 2026-12-10 18:27:03
+     America/Chicago. Storage holds one text blob + one ts per question,
+     so editing a question box that still holds pre-epoch lines re-dates
+     the whole blob and those lines would show again with the new ones. */
+  var TIER1_EPOCH = 1796948823402;
   var SUBJECTS = [
     { name: 'Scene Size-up', groups: [
       { label: '', slug: 'scene-size-up', localKey: 'nremt2-comments-scene-size-up', cloudKey: 'nremt2:scene-size-up-comments' },
@@ -141,6 +166,12 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
       { label: '', slug: 'tier1', localKey: 'nremt2-comments-tier1', cloudKey: 'nremt2:tier1-comments' }
     ] }
   ];
+  /* Scene subtests (scene/build.py): bullets reuse the Scene key
+     'nremt2-comments-scene-size-up' / cloud 'nremt2:scene-size-up-comments'
+     already in the groups above, under new entry keys
+     'subtest295-<slug>-<view>:<Q>' with a fresh ts per save.
+     listFrom splits at the first colon, so these read in with no extra
+     group, and the epoch filter in collectGroup applies to them too. */
   var PAGE_LABELS = { index: 'Test', missed: 'Missed', correct: 'Correct', 'tier1-exam': 'Tier 1 exam' };
   var PAGE_ORDER = { index: 0, missed: 1, correct: 2, 'tier1-exam': 3 };
   var SKIP_PHRASES = ['BEACON TEST', 'zz test'];
@@ -228,6 +259,7 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
     Object.keys(merged).forEach(function (key) {
       var item = merged[key];
       var text = item.text || '';
+      if (!(item.ts > TIER1_EPOCH)) return; /* empty start: pre-epoch / no-ts entries never show */
       if (!text.trim()) return;
       if (isSkipped(text)) return;
       var lines = bulletLines(text);
@@ -435,9 +467,18 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
     try {
       var raw = localStorage.getItem(EXAM_COMMENT_KEY);
       var parsed = raw ? JSON.parse(raw) : null;
-      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return prunePreEpoch(parsed);
     } catch (e) {}
     return {};
+  }
+  /* Drop pre-epoch Tier 1 exam comments too, so an old comment on Q1
+     cannot attach to a future new Q1. */
+  function prunePreEpoch(map) {
+    var out = {};
+    Object.keys(map || {}).forEach(function (k) {
+      if (examCommentTs(map[k]) > TIER1_EPOCH) out[k] = map[k];
+    });
+    return out;
   }
   function getExamCommentItems(num) {
     var entry = readExamComments()[EXAM_COMMENT_PAGE + ':' + num];
@@ -505,7 +546,7 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
     var local = readExamComments();
     var remote = {};
     if (cloudState && cloudState[EXAM_COMMENTS_CLOUD_KEY] && typeof cloudState[EXAM_COMMENTS_CLOUD_KEY] === 'object' && !Array.isArray(cloudState[EXAM_COMMENTS_CLOUD_KEY])) remote = cloudState[EXAM_COMMENTS_CLOUD_KEY];
-    var merged = mergeExamComments(local, remote);
+    var merged = mergeExamComments(local, prunePreEpoch(remote));
     var changedLocal = !sameExamComments(merged, local);
     var changedRemote = !sameExamComments(merged, remote);
     if (changedLocal) {

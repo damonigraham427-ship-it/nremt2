@@ -21,17 +21,31 @@ li{margin:0.6em 0;}
 .pamphlet-tab{appearance:none;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font:inherit;cursor:pointer;text-decoration:none;color:#222;}
 .pamphlet-tab[aria-current="page"]{background:#fff;border-color:#1d4ed8;color:#1d4ed8;font-weight:700;}
 .pamphlet-tab:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px;}
+.page-nav{margin:1rem 0 0.5rem;text-align:center;}
+.page-nav>summary{cursor:pointer;display:inline-block;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font-weight:700;list-style:none;}
+.page-nav>summary::-webkit-details-marker{display:none;}
+.page-nav .pamphlet-nav{display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap;margin:0.6rem 0 0.5rem;}
 </style>
 </head>
 <body>
 <p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a></p>
 <h1>NREMT</h1>
+<details class="page-nav">
+<summary>Pages &middot; NREMT &#9662;</summary>
 <nav class="pamphlet-nav" aria-label="Pages">
-<a class="pamphlet-tab" aria-current="page" href="index.html">Page 1 &middot; NREMT</a>
-<a class="pamphlet-tab" href="page2.html">Page 2</a>
-<a class="pamphlet-tab" href="page3.html">Page 3</a>
-<a class="pamphlet-tab" href="page4.html">Page 4</a>
+<a class="pamphlet-tab" aria-current="page" href="index.html">NREMT</a>
+<a class="pamphlet-tab" href="scene-size-up.html">1 Scene</a>
+<a class="pamphlet-tab" href="primary-assessment.html">2 Primary</a>
+<a class="pamphlet-tab" href="secondary-assessment.html">3 Secondary</a>
+<a class="pamphlet-tab" href="airway.html">4 Airway</a>
+<a class="pamphlet-tab" href="cardiology.html">5 Cardiology</a>
+<a class="pamphlet-tab" href="medical-emergencies.html">6 Medical</a>
+<a class="pamphlet-tab" href="trauma.html">7 Trauma</a>
+<a class="pamphlet-tab" href="obgyn-peds.html">8 OB/Peds</a>
+<a class="pamphlet-tab" href="operations.html">9 Operations</a>
+<a class="pamphlet-tab" href="tier1.html">Tier 1</a>
 </nav>
+</details>
 <details class="emt-tab" id="chapter-1">
 <summary><span class="plus">+</span> Chapter 1 &mdash; EMS Systems &mdash; 238</summary>
 <ul>
