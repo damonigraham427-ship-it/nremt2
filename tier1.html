@@ -149,11 +149,152 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
     'assessment-vital-signs-and-monitoring': '10. Assessment, Vital Signs, and Monitoring',
     'medical-and-trauma-red-flags': '11. Medical and Trauma Red Flags'
   };
-  var sectionSlug = new URLSearchParams(location.search).get('section');
-  if (!SCENE_SECTIONS.hasOwnProperty(sectionSlug)) sectionSlug = null;
-  function sectionItems(items, slug) {
-    var prefix = 'subtest295-' + slug + '-';
+  /* Other subjects (Dec 10, 2026): ?subject=<slug>&section=<section-slug>
+     shows only that section's bullets, keyed 'subtest-<section>-<view>:<Q>'
+     in that subject's own comments group below. Scene ?section= unchanged. */
+  var SUBJECT_SECTIONS = {
+  "primary-assessment": {
+    "name": "Primary Assessment",
+    "hub": "primary-assessment.html",
+    "sections": {
+      "scene-safety-and-primary-sequence": "1. Scene Safety and the Primary Assessment Sequence",
+      "communication-history-and-responsiveness": "2. Communication, History, and Responsiveness",
+      "cardiovascular-and-body-anatomy": "3. Cardiovascular and Body Anatomy and Physiology",
+      "vital-signs-and-perfusion-checks": "4. Vital Signs and Perfusion Checks",
+      "airway-obstruction-and-clearing": "5. Airway Obstruction and Clearing the Airway",
+      "breathing-assessment-and-respiratory-anatomy": "6. Breathing Assessment and Respiratory Anatomy",
+      "respiratory-disease-and-breathlessness": "7. Respiratory Disease and Breathlessness",
+      "chest-pain-and-acute-coronary-syndrome": "8. Chest Pain and Acute Coronary Syndrome",
+      "heart-failure-rhythm-and-arrest": "9. Heart Failure, Rhythm, and Cardiac Arrest",
+      "bleeding-and-hemorrhagic-shock": "10. Bleeding and Hemorrhagic Shock",
+      "shock-types-and-anaphylaxis": "11. Shock Types, Compensation, and Anaphylaxis",
+      "neurologic-head-and-spine": "12. Neurologic, Head, and Spine Emergencies",
+      "chest-neck-and-abdominal-trauma": "13. Chest, Neck, and Abdominal Trauma",
+      "mechanism-burns-wounds-and-limbs": "14. Mechanism, Burns, Wounds, and Limb Injuries",
+      "diabetes-endocrine-and-abdomen": "15. Diabetes, Endocrine, and Abdominal Emergencies",
+      "toxicology-and-environmental": "16. Toxicology and Environmental Emergencies",
+      "obstetrics-newborns-and-children": "17. Obstetrics, Newborns, and Children"
+    }
+  },
+  "secondary-assessment": {
+    "name": "Secondary Assessment",
+    "hub": "secondary-assessment.html",
+    "sections": {
+      "secondary-assessment-process-and-trends": "1. Secondary Assessment Process, Vitals, Trends, and ECG",
+      "history-opqrst-and-sample": "2. History Taking: OPQRST and SAMPLE",
+      "communication-bystanders-and-scene-safety": "3. Communication, Bystanders, and Scene Safety",
+      "command-resources-and-transport": "4. Command, Resources, and Transport Decisions",
+      "airway-and-ventilation": "5. Airway Obstruction and Ventilation Adequacy",
+      "respiratory-failure": "6. Respiratory Failure: COPD, Asthma, Pneumonia, Altitude, and Carbon Monoxide",
+      "heart-failure-and-pulmonary-edema": "7. Heart Failure and Pulmonary Edema",
+      "chest-pain-and-cardiac-shock": "8. Chest Pain, Cardiac Deterioration, and Shock",
+      "stroke-and-seizures": "9. Stroke and Seizures",
+      "head-and-spine-trauma": "10. Head and Spine Trauma",
+      "chest-trauma": "11. Chest Trauma: Tamponade, Tension Pneumothorax, and Flail Chest",
+      "abdominal-trauma-and-internal-bleeding": "12. Abdominal Trauma and Internal Bleeding",
+      "medical-abdomen": "13. Medical Abdomen, GI Bleeding, Aneurysm, and Abruption",
+      "diabetes-hypoglycemia-and-dka": "14. Diabetes: Hypoglycemia and Ketoacidosis",
+      "limbs-burns-and-environment": "15. Limbs, Burns, Heat, Cold, Bites, and Anaphylaxis"
+    }
+  },
+  "airway": {
+    "name": "Airway",
+    "hub": "airway.html",
+    "sections": {
+      "opening-suctioning-and-obstruction": "1. Opening, Suctioning, and Airway Obstruction",
+      "airway-adjuncts-and-advanced-airways": "2. Airway Adjuncts and Advanced Airways",
+      "oxygen-devices-and-positioning": "3. Oxygen Devices, Concentrations, and Positioning",
+      "assisted-ventilation-and-cpap": "4. Assisted Ventilation, BVM Technique, and CPAP",
+      "breathing-physiology-conditions-and-medications": "5. Breathing Physiology, Conditions, and Medications"
+    }
+  },
+  "cardiology": {
+    "name": "Cardiology",
+    "hub": "cardiology.html",
+    "sections": {
+      "acs-chest-pain-and-12-lead-ecg": "1. Acute Coronary Syndrome, Chest Pain, Aspirin, and 12-Lead ECG",
+      "nitroglycerin": "2. Nitroglycerin: Action, Contraindications, and Dosing",
+      "heart-failure-shock-and-bleeding": "3. Heart Failure, Shock, Bleeding, and Trauma Perfusion",
+      "cpr-and-basic-life-support": "4. CPR Quality and Basic Life Support",
+      "aed-rhythms-and-indications": "5. AED Indications, Shockable Rhythms, and Analysis Errors",
+      "aed-application-arrest-sequence-and-rosc": "6. AED Application, Arrest Sequence, and ROSC"
+    }
+  },
+  "medical-emergencies": {
+    "name": "Medical Emergencies",
+    "hub": "medical-emergencies.html",
+    "sections": {
+      "diabetes-and-endocrine": "1. Diabetes and Endocrine Emergencies",
+      "stroke-seizures-and-mental-status": "2. Stroke, Seizures, Mental Status, and Behavior",
+      "abdomen-and-gi-bleeding": "3. Abdomen and GI Bleeding",
+      "toxicology-allergy-and-environment": "4. Toxicology, Allergy, Environment, and Medication Routes",
+      "kidney-blood-circulation-and-breathing": "5. Kidney, Blood, Circulation, and Breathing"
+    }
+  },
+  "trauma": {
+    "name": "Trauma",
+    "hub": "trauma.html",
+    "sections": {
+      "bleeding-shock-and-xabc": "1. Bleeding Control, Shock, and XABC Priorities",
+      "head-spine-and-trauma-airway": "2. Head, Spine, and the Trauma Airway",
+      "chest-abdomen-burns-and-environmental": "3. Chest, Abdomen, Burns, and Environmental Injury",
+      "fractures-splinting-and-soft-tissue": "4. Fractures, Splinting, Pelvis, and Soft-Tissue Injury"
+    }
+  },
+  "obgyn-peds": {
+    "name": "Obstetrics/Peds",
+    "hub": "obgyn-peds.html",
+    "sections": {
+      "pregnancy-and-gynecologic-emergencies": "1. Pregnancy and Gynecologic Emergencies",
+      "labor-delivery-and-postpartum": "2. Labor, Delivery Complications, and Postpartum Hemorrhage",
+      "newborn-pediatric-arrest-and-seizures": "3. Newborn Care, Pediatric Arrest, and Seizures",
+      "pediatric-respiratory-trauma-and-shock": "4. Pediatric Assessment, Respiratory Emergencies, Trauma, and Shock",
+      "geriatric-and-special-populations": "5. Geriatric, Special Populations, Abuse, and Communication"
+    }
+  },
+  "operations": {
+    "name": "Operations",
+    "hub": "operations.html",
+    "sections": {
+      "incident-command-structure": "1. Incident Command Structure, Roles, and Principles",
+      "first-arriving-mci-and-triage": "2. First-Arriving Actions, MCIs, and Triage",
+      "hazmat-identification-zones-and-decontamination": "3. Hazmat Identification, Zones, and Decontamination",
+      "wmd-blast-radiation-and-threat-scenes": "4. WMD, Blast, Radiation, and Threat or Crime Scenes",
+      "infection-control-ppe-and-cleaning": "5. Infection Control, PPE, and Cleaning",
+      "consent-refusal-dnr-and-legal-duty": "6. Consent, Refusal, DNR, and Legal Duty",
+      "communication-confidentiality-reporting-and-pcr": "7. Communication, Confidentiality, Reporting, and the PCR",
+      "medical-direction-qi-and-ems-system": "8. Medical Direction, Quality Improvement, and the EMS System",
+      "provider-wellness-crm-and-professionalism": "9. Provider Wellness, Crew Resource Management, and Professionalism",
+      "lifting-moving-rescue-and-air-medical": "10. Lifting, Moving, Rescue, and Air Medical",
+      "ambulance-readiness-equipment-and-driving": "11. Ambulance Readiness, Equipment, Driving, and Roadway Safety"
+    }
+  }
+};
+  var sectionParams = new URLSearchParams(location.search);
+  var sectionSlug = sectionParams.get('section');
+  var sectionSubject = sectionParams.get('subject');
+  var sectionTitle = null, sectionBack = 'scene-size-up.html', sectionBackLabel = 'Scene Size-up';
+  if (sectionSubject && SUBJECT_SECTIONS.hasOwnProperty(sectionSubject) &&
+      SUBJECT_SECTIONS[sectionSubject].sections.hasOwnProperty(sectionSlug)) {
+    sectionTitle = SUBJECT_SECTIONS[sectionSubject].name + ' \u2014 ' + SUBJECT_SECTIONS[sectionSubject].sections[sectionSlug];
+    sectionBack = SUBJECT_SECTIONS[sectionSubject].hub;
+    sectionBackLabel = SUBJECT_SECTIONS[sectionSubject].name;
+  } else if (!sectionSubject && SCENE_SECTIONS.hasOwnProperty(sectionSlug)) {
+    sectionSubject = null;
+    sectionTitle = SCENE_SECTIONS[sectionSlug];
+  } else { sectionSlug = null; sectionSubject = null; }
+  function sectionItems(items, slug, subject) {
+    var prefix = (subject ? 'subtest-' : 'subtest295-') + slug + '-';
     return items.filter(function (item) { return item.page.indexOf(prefix) === 0; });
+  }
+  function sectionGroup() {
+    if (!sectionSubject) return SUBJECTS[0].groups[0];
+    for (var i = 0; i < SUBJECTS.length; i++) {
+      for (var j = 0; j < SUBJECTS[i].groups.length; j++) {
+        if (SUBJECTS[i].groups[j].slug === sectionSubject) return SUBJECTS[i].groups[j];
+      }
+    }
+    return SUBJECTS[0].groups[0];
   }
   /* Constituents come from Correct and Incorrect (Damoni, Dec 10, 2026);
      Test-view bullets keep their own label so none are lost. */
@@ -163,8 +304,8 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
     return 'Test';
   }
   if (sectionSlug) {
-    document.title = 'Tier 1 - ' + SCENE_SECTIONS[sectionSlug];
-    document.getElementById('tier1-title').textContent = 'Tier 1 \u2014 ' + SCENE_SECTIONS[sectionSlug];
+    document.title = 'Tier 1 - ' + sectionTitle;
+    document.getElementById('tier1-title').textContent = 'Tier 1 \u2014 ' + sectionTitle;
     document.getElementById('tier1-note').textContent = 'Words / items to review from this section only, grouped by Incorrect and Correct.';
     document.getElementById('tier1-exam-tab').hidden = true;
   }
@@ -946,7 +1087,7 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
   function render() {
     container.textContent = '';
     if (sectionSlug) {
-      var items = sectionItems(collectGroup(SUBJECTS[0].groups[0], cloudState), sectionSlug);
+      var items = sectionItems(collectGroup(sectionGroup(), cloudState), sectionSlug, sectionSubject);
       var bullets = 0;
       if (!items.length) {
         var empty = document.createElement('p');
@@ -975,8 +1116,8 @@ details.subject>summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
       }
       var back = document.createElement('p');
       var backLink = document.createElement('a');
-      backLink.href = 'scene-size-up.html';
-      backLink.textContent = '\u2190 Scene Size-up';
+      backLink.href = sectionBack;
+      backLink.textContent = '\u2190 ' + sectionBackLabel;
       back.appendChild(backLink);
       container.appendChild(back);
       statusLine.textContent = bullets + (bullets === 1 ? ' bullet' : ' bullets') + (cloudLoaded ? ' from this device and the cloud.' : ' saved on this device. Sign in to sync bullets from other devices.');
