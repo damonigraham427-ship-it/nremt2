@@ -671,9 +671,9 @@
     if (titleEl) titleEl.textContent = name;
     document.title = name;
     var missed = document.getElementById('ml-missed-link');
-    if (missed) { missed.href = 'ch-missed.html?ch=' + ch + (onlyFlashcards?'&only=flashcards':''); missed.textContent='Incorrect'; }
+    if (missed) { missed.href = 'ch-missed.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=2':'&v=2'); missed.textContent='Incorrect'; }
     var cl = document.getElementById('ml-correct-link');
-    if (cl) cl.href = 'ch-correct.html?ch=' + ch + (onlyFlashcards?'&only=flashcards':''); var t1=document.getElementById('ml-tier1-link'); if(t1) t1.href='ch-tier1.html?ch='+ch;var back = document.getElementById('ml-back');if (back && mode !== 'main') { back.href = 'ch-mainline.html?ch=' + ch + (onlyFlashcards?'&only=flashcards':''); back.textContent = '\u2190 Chapter ' + ch; } else if (back) { back.href = (ch<=24?'../index.html':'../nremt-2.html') + '#chapter-' + ch; back.textContent = '\u2190 NREMT ' + (ch<=24?'1':'2'); }
+    if (cl) cl.href = 'ch-correct.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=2':'&v=2'); var t1=document.getElementById('ml-tier1-link'); if(t1) t1.href='ch-tier1.html?ch='+ch+'&v=2';var back = document.getElementById('ml-back');if (back && mode !== 'main') { back.href = 'ch-mainline.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=2':'&v=2'); back.textContent = '\u2190 Chapter ' + ch; } else if (back) { back.href = (ch<=24?'../index.html':'../nremt-2.html') + '#chapter-' + ch; back.textContent = '\u2190 NREMT ' + (ch<=24?'1':'2'); }
     var resetBtn = document.getElementById('ml-reset');
     var dialog = document.getElementById('ml-dialog');
     if (resetBtn && onlyFlashcards) { resetBtn.textContent = 'Reset flashcards'; var dp = dialog && dialog.querySelector('p'); if (dp) dp.textContent = 'Reset this chapter\u2019s flashcards? Their saved answers will be cleared.'; }
