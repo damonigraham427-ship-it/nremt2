@@ -36,6 +36,7 @@
   var sessionJudged = {};
   var categoryMap = null;
   var openCategory = null;
+  var pendingFlashcards = {}; /* judged in this view, NOT saved until Submit */
   // Display-only deep links from the NREMT Page 1 chapter list:
   // ?ch=N&section=<tab label> opens that tab in main mode. Question
   // sections seed activeSection (render() still falls back to the first
@@ -116,7 +117,12 @@
     '.ml-cat{margin:10px 0;border:2px solid #cbd5e1;border-radius:10px;background:#fff;}',
     '.ml-cat>summary{cursor:pointer;font-weight:700;font-size:1.05rem;padding:12px 14px;}',
     '.ml-cat[open]>summary{border-bottom:1px solid #e2e8f0;}',
-    '.ml-cat-body{padding:4px 10px 10px;}'
+    '.ml-cat-body{padding:4px 10px 10px;}',
+    '.ml-result{font-weight:700;margin:12px 0 8px;line-height:1.5;}',
+    '.ml-result.is-correct{color:#166534;}',
+    '.ml-result.is-wrong{color:#b91c1c;}',
+    '.ml-submit{padding:.6rem 1.2rem;border-radius:8px;border:2px solid #111827;background:#111827;color:#fff;font-weight:700;font-size:1rem;cursor:pointer;}',
+    '.ml-submit:disabled{opacity:.45;cursor:default;}'
   ].join('\n');
   document.head.appendChild(fmtStyle);
 
@@ -504,11 +510,15 @@
   function judgeFormat(q, picked, card) {
     var correct = configsEqual(picked, correctConfig(q));
     var entry = { p: picked, c: correct, ts: Date.now(), qt: q.question };
+    if (mode === 'main' && onlyFlashcards) {
+      pendingFlashcards[q.qid] = entry;
+      card.replaceWith(buildCard(q, entry)); /* locked green/red + Submit; saved only on Submit */
+      return;
+    }
     state.entries[q.qid] = entry;
     saveState();
     sessionJudged[q.qid] = true;
     updateProgress(allQuestions.length);
-    if (mode === 'main' && onlyFlashcards) { disappearAfterAnswer(); return; }
     card.replaceWith(buildCard(q, entry));
   }
 
@@ -540,6 +550,36 @@
   }
   function disappearAfterAnswer() {
     var y = window.scrollY || 0; suppressScroll = true; render(); window.scrollTo(0, y);
+  }
+  // Flashcard categories (Damoni, Dec 12, 2026): picking an answer only
+  // judges it on screen (green/red, right answer, explanation). Nothing
+  // is saved or sorted, and the question stays, until Submit is clicked.
+  function addFlashcardSubmit(q, entry, card) {
+    if (!card || card.querySelector('.ml-submit-wrap')) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'ml-submit-wrap';
+    var result = document.createElement('p');
+    result.className = 'ml-result ' + (entry.c ? 'is-correct' : 'is-wrong');
+    result.textContent = (entry.c ? 'Correct. ' : 'Incorrect. ') +
+      (!isFormat(q) && q.choices && q.choices[q.answer] != null
+        ? 'Right answer: ' + q.choices[q.answer]
+        : 'The right answer is shown in green.');
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'ml-submit';
+    btn.textContent = 'Submit';
+    btn.addEventListener('click', function () {
+      btn.disabled = true;
+      state.entries[q.qid] = { p: entry.p, c: entry.c, ts: Date.now(), qt: q.question };
+      delete pendingFlashcards[q.qid];
+      saveState();
+      sessionJudged[q.qid] = true;
+      updateProgress(allQuestions.length);
+      disappearAfterAnswer();
+    });
+    wrap.appendChild(result);
+    wrap.appendChild(btn);
+    card.appendChild(wrap);
   }
   function buildCard(q, lockedEntry) {
     var card = document.createElement('div');
@@ -590,22 +630,30 @@
       }
     }
     card.appendChild(expl);
+    if (mode === 'main' && onlyFlashcards && lockedEntry && pendingFlashcards[q.qid]) addFlashcardSubmit(q, pendingFlashcards[q.qid], card);
     if (mode !== 'main') card.appendChild(buildCommentBox(q));
     return card;
   }
   function judge(q, picked, choices, expl) {
     var correct = picked === q.answer;
-    state.entries[q.qid] = { p: picked, c: correct, ts: Date.now(), qt: q.question };
-    saveState();
-    sessionJudged[q.qid] = true;
-    updateProgress(allQuestions.length);
+    var entry = { p: picked, c: correct, ts: Date.now(), qt: q.question };
+    var flashMain = mode === 'main' && onlyFlashcards;
+    if (flashMain) {
+      if (pendingFlashcards[q.qid]) return;
+      pendingFlashcards[q.qid] = entry;
+    } else {
+      state.entries[q.qid] = entry;
+      saveState();
+      sessionJudged[q.qid] = true;
+      updateProgress(allQuestions.length);
+    }
     choices.querySelectorAll('button').forEach(function (btn, i) {
       btn.disabled = true;
       if (i === q.answer) btn.classList.add('correct');
       else if (i === picked) btn.classList.add('wrong');
     });
     expl.hidden = false;
-    if (mode === 'main' && onlyFlashcards) disappearAfterAnswer();
+    if (flashMain) addFlashcardSubmit(q, entry, choices.parentNode);
   }
   function sectionLabel(q){var s=(q.source||'').trim();if(!s)return 'Questions';var m=s.match(/^(.*?) \u2014 (?:Chapter \d+|Set \d+)$/);var base=m?m[1]:s;if(base==='Case Study'||base==='Case Studies')return base;if(base==='Assessment in Action')return base;if(base==='Flashcards'||base==='Flashcard Slides'||base==='Flashcard Case Studies')return base;if(base==='Navigate Exam')return base;if(base==='Quiz-Style Slides')return base;return 'Questions';} function sectionRank(l){if(l==='Case Study'||l==='Case Studies')return 0;if(l==='Assessment in Action')return 1;if(l==='Flashcards'||l==='Flashcard Slides'||l==='Flashcard Case Studies')return 2;if(l==='Navigate Exam')return 3;if(l==='Quiz-Style Slides')return 4;if(l==='Questions')return 5;return 6;} function orderedSections(list){var out=[];list.forEach(function(q){var l=sectionLabel(q);if(out.indexOf(l)===-1)out.push(l);});out.sort(function(a,b){return sectionRank(a)-sectionRank(b);});return out;} function render() {
     listEl.innerHTML = '';
@@ -625,6 +673,7 @@
       var e = state.entries[q.qid];
       var locked = null;
       if (mode === 'correct') locked = e;
+      else if (mode === 'main' && onlyFlashcards && pendingFlashcards[q.qid]) locked = pendingFlashcards[q.qid];
       else if (sessionJudged[q.qid]) locked = e;
       return buildCard(q, locked);
     }
@@ -646,7 +695,7 @@
           var rb = document.createElement('button'); rb.type = 'button'; rb.className = 'ml-mini'; rb.textContent = 'Reset category';
           rb.addEventListener('click', function () {
             if (!window.confirm('Reset ' + cat.name + '? Its saved flashcard answers will be cleared.')) return;
-            (cat.qids || []).forEach(function (id) { delete state.entries[id]; });
+            (cat.qids || []).forEach(function (id) { delete state.entries[id]; delete pendingFlashcards[id]; });
             state.presorted = true; saveState(); openCategory = cat.name; disappearAfterAnswer();
           });
           body.appendChild(rb);
@@ -671,9 +720,9 @@
     if (titleEl) titleEl.textContent = name;
     document.title = name;
     var missed = document.getElementById('ml-missed-link');
-    if (missed) { missed.href = 'ch-missed.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=2':'&v=2'); missed.textContent='Incorrect'; }
+    if (missed) { missed.href = 'ch-missed.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=3':'&v=2'); missed.textContent='Incorrect'; }
     var cl = document.getElementById('ml-correct-link');
-    if (cl) cl.href = 'ch-correct.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=2':'&v=2'); var t1=document.getElementById('ml-tier1-link'); if(t1) t1.href='ch-tier1.html?ch='+ch+'&v=2';var back = document.getElementById('ml-back');if (back && mode !== 'main') { back.href = 'ch-mainline.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=2':'&v=2'); back.textContent = '\u2190 Chapter ' + ch; } else if (back) { back.href = (ch<=24?'../index.html':'../nremt-2.html') + '#chapter-' + ch; back.textContent = '\u2190 NREMT ' + (ch<=24?'1':'2'); }
+    if (cl) cl.href = 'ch-correct.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=3':'&v=2'); var t1=document.getElementById('ml-tier1-link'); if(t1) t1.href='ch-tier1.html?ch='+ch+'&v=2';var back = document.getElementById('ml-back');if (back && mode !== 'main') { back.href = 'ch-mainline.html?ch=' + ch + (onlyFlashcards?'&only=flashcards&v=3':'&v=2'); back.textContent = '\u2190 Chapter ' + ch; } else if (back) { back.href = (ch<=24?'../index.html':'../nremt-2.html') + '#chapter-' + ch; back.textContent = '\u2190 NREMT ' + (ch<=24?'1':'2'); }
     var resetBtn = document.getElementById('ml-reset');
     var dialog = document.getElementById('ml-dialog');
     if (resetBtn && onlyFlashcards) { resetBtn.textContent = 'Reset flashcards'; var dp = dialog && dialog.querySelector('p'); if (dp) dp.textContent = 'Reset this chapter\u2019s flashcards? Their saved answers will be cleared.'; }
