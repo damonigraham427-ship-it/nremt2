@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Prep &mdash; My MCQ</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padding:0 1em;color:#222;line-height:1.6;}
+a{color:#0969da;}
+.pamphlet-nav{display:flex;gap:0.5rem;justify-content:center;margin:1rem 0 0.5rem;}
+.pamphlet-tab{appearance:none;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font:inherit;cursor:pointer;text-decoration:none;color:#222;}
+.pamphlet-tab[aria-current="page"]{background:#fff;border-color:#1d4ed8;color:#1d4ed8;font-weight:700;}
+.page-nav{margin:1rem 0 0.5rem;text-align:center;}
+.page-nav>summary{cursor:pointer;display:inline-block;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:0.45rem 0.85rem;font-weight:700;list-style:none;}
+.page-nav>summary::-webkit-details-marker{display:none;}
+.page-nav .pamphlet-nav{display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap;margin:0.6rem 0 0.5rem;}
+.q{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:0.9rem 0;}
+.opt{display:block;width:100%;text-align:left;margin:0.45rem 0;padding:0.65rem 0.8rem;border:1px solid #cbd5e1;border-radius:10px;background:#f8fafc;font:inherit;cursor:pointer;}
+.opt.right{background:#dcfce7;border-color:#16a34a;font-weight:700;}
+.opt.wrong{background:#fee2e2;border-color:#dc2626;}
+.point{display:none;margin-top:0.7rem;}
+.point.show{display:block;}
+#count{font-weight:700;font-size:1.1rem;}
+.mcq-section{border:1px solid #cbd5e1;border-radius:12px;margin:0.8rem 0;background:#f8fafc;}
+.mcq-section>summary{cursor:pointer;padding:1rem 1.1rem;font-size:1.2rem;font-weight:700;}
+.mcq-section .section-count{display:block;font-size:1rem;font-weight:400;margin-top:0.2rem;}
+.mcq-section .section-body{padding:0 0.7rem 0.7rem;}
+label{display:block;font-weight:700;margin:0.8rem 0 0.2rem;}
+input[type="text"],textarea,select{box-sizing:border-box;width:100%;padding:0.65rem 0.8rem;border:1px solid #94a3b8;border-radius:10px;font:inherit;background:#fff;}
+textarea{min-height:4.5rem;resize:vertical;}
+button{font:inherit;cursor:pointer;}
+.action{border:1px solid #94a3b8;background:#fff;border-radius:999px;padding:0.5rem 0.9rem;margin:0.3rem 0.3rem 0.3rem 0;}
+.primary{background:#1d4ed8;border-color:#1d4ed8;color:#fff;font-weight:700;}
+.danger{color:#b91c1c;}
+.tools{margin:1.2rem 0;}
+#message{font-weight:700;}
+</style>
+</head>
+<body>
+<p><a href="index.html">&larr; Pocket Prep</a></p>
+<h1>Pocket Prep</h1>
+<details class="page-nav">
+<summary>Pages &middot; My MCQ &#9662;</summary>
+<nav class="pamphlet-nav" aria-label="Pages">
+<a class="pamphlet-tab" href="index.html">NREMT</a>
+<a class="pamphlet-tab" href="skill-drills.html">Skill Drills</a>
+<a class="pamphlet-tab" href="skill-evaluation-sheets.html">Skill Evaluation Sheets</a>
+<a class="pamphlet-tab" href="skills-mcq.html">Skills MCQ</a>
+<a class="pamphlet-tab" aria-current="page" href="my-mcq.html">My MCQ</a>
+<a class="pamphlet-tab" href="scene-size-up.html">1 Scene</a>
+<a class="pamphlet-tab" href="primary-assessment.html">2 Primary</a>
+<a class="pamphlet-tab" href="secondary-assessment.html">3 Secondary</a>
+<a class="pamphlet-tab" href="airway.html">4 Airway</a>
+<a class="pamphlet-tab" href="cardiology.html">5 Cardiology</a>
+<a class="pamphlet-tab" href="medical-emergencies.html">6 Medical</a>
+<a class="pamphlet-tab" href="trauma.html">7 Trauma</a>
+<a class="pamphlet-tab" href="obgyn-peds.html">8 OB/Peds</a>
+<a class="pamphlet-tab" href="operations.html">9 Operations</a>
+<a class="pamphlet-tab" href="tier1.html">Tier 1</a>
+</nav>
+</details>
+<h2>My MCQ</h2>
+<p>Saved on this device.</p>
+<p id="count"></p>
+<p id="message" role="status"></p>
+
+<details class="mcq-section" id="editor" open>
+<summary id="editor-title">Add a question</summary>
+<div class="section-body">
+<label for="section">Section</label>
+<input type="text" id="section" list="section-names" autocomplete="off">
+<datalist id="section-names"></datalist>
+<label for="question">Question</label>
+<textarea id="question"></textarea>
+<label for="option-a">A</label>
+<input type="text" id="option-a">
+<label for="option-b">B</label>
+<input type="text" id="option-b">
+<label for="option-c">C</label>
+<input type="text" id="option-c">
+<label for="option-d">D</label>
+<input type="text" id="option-d">
+<label for="correct">Correct answer</label>
+<select id="correct">
+<option value="">Choose</option>
+<option value="0">A</option>
+<option value="1">B</option>
+<option value="2">C</option>
+<option value="3">D</option>
+</select>
+<label for="point">Point</label>
+<textarea id="point"></textarea>
+<p>
+<button class="action primary" id="save" type="button">Add question</button>
+<button class="action" id="cancel" type="button" hidden>Cancel</button>
+</p>
+</div>
+</details>
+
+<main id="questions"></main>
+
+<div class="tools">
+<button class="action" id="clear-answers" type="button">Clear my answers</button>
+<button class="action" id="backup" type="button">Backup</button>
+<button class="action" id="restore" type="button">Restore</button>
+<input type="file" id="restore-file" accept="application/json,.json" hidden>
+</div>
+<p><a href="index.html">&larr; Pocket Prep</a></p>
+<script>
+"use strict";
+const QUESTIONS_KEY="nremt2-my-mcq-questions-v1";
+const ANSWERS_KEY="nremt2-my-mcq-answers-v1";
+const LETTERS="ABCD";
+let questions=[];
+let answers={};
+let editingId=null;
+let openSection=null;
+
+function isText(value){return typeof value==="string";}
+function validQuestion(q){
+ return q&&typeof q==="object"&&isText(q.id)&&q.id.length>0&&
+  isText(q.section)&&q.section.trim().length>0&&
+  isText(q.question)&&q.question.trim().length>0&&
+  Array.isArray(q.options)&&q.options.length===4&&q.options.every(x=>isText(x)&&x.trim().length>0)&&
+  Number.isInteger(q.correct)&&q.correct>=0&&q.correct<=3&&
+  (q.point===undefined||isText(q.point));
+}
+function cleanQuestion(q){
+ return {id:q.id,section:q.section.trim(),question:q.question.trim(),
+  options:q.options.map(x=>x.trim()),correct:q.correct,point:(q.point||"").trim()};
+}
+function validData(data){
+ if(!data||typeof data!=="object"||!Array.isArray(data.questions)) return null;
+ if(!data.questions.every(validQuestion)) return null;
+ const qs=data.questions.map(cleanQuestion);
+ const ids=new Set(qs.map(q=>q.id));
+ if(ids.size!==qs.length) return null;
+ const raw=data.answers===undefined?{}:data.answers;
+ if(!raw||typeof raw!=="object"||Array.isArray(raw)) return null;
+ const cleanAnswers={};
+ for(const [id,value] of Object.entries(raw)){
+  if(!ids.has(id)||!Number.isInteger(value)||value<0||value>3) return null;
+  cleanAnswers[id]=value;
+ }
+ return {questions:qs,answers:cleanAnswers};
+}
+function load(){
+ try{
+  const qs=JSON.parse(localStorage.getItem(QUESTIONS_KEY)||"[]");
+  const as=JSON.parse(localStorage.getItem(ANSWERS_KEY)||"{}");
+  const data=validData({questions:qs,answers:as});
+  if(data){questions=data.questions;answers=data.answers;}
+ }catch(e){}
+}
+function save(){
+ localStorage.setItem(QUESTIONS_KEY,JSON.stringify(questions));
+ localStorage.setItem(ANSWERS_KEY,JSON.stringify(answers));
+}
+function newId(){
+ if(window.crypto&&crypto.randomUUID) return crypto.randomUUID();
+ return "q-"+Date.now()+"-"+Math.random().toString(36).slice(2);
+}
+function setMessage(text){document.getElementById("message").textContent=text;}
+function field(id){return document.getElementById(id);}
+function clearForm(){
+ editingId=null;
+ ["section","question","option-a","option-b","option-c","option-d","correct","point"].forEach(id=>field(id).value="");
+ field("editor-title").textContent="Add a question";
+ field("save").textContent="Add question";
+ field("cancel").hidden=true;
+}
+function sectionNames(){
+ const names=[];
+ questions.forEach(q=>{if(!names.includes(q.section)) names.push(q.section);});
+ return names;
+}
+function counts(list){
+ const answered=list.filter(q=>answers[q.id]!==undefined).length;
+ const correct=list.filter(q=>answers[q.id]===q.correct).length;
+ return {answered:answered,correct:correct};
+}
+function updateCounts(){
+ const total=counts(questions);
+ field("count").textContent="Answered: "+total.answered+" of "+questions.length+" · Correct: "+total.correct;
+ document.querySelectorAll("[data-section-count]").forEach(el=>{
+  const list=questions.filter(q=>q.section===el.dataset.sectionCount);
+  const c=counts(list);
+  el.textContent="Answered: "+c.answered+" of "+list.length+" · Correct: "+c.correct;
+ });
+ const list=field("section-names");
+ list.replaceChildren();
+ sectionNames().forEach(name=>{
+  const option=document.createElement("option");
+  option.value=name;
+  list.appendChild(option);
+ });
+}
+function startEdit(q){
+ editingId=q.id;
+ field("section").value=q.section;
+ field("question").value=q.question;
+ field("option-a").value=q.options[0];
+ field("option-b").value=q.options[1];
+ field("option-c").value=q.options[2];
+ field("option-d").value=q.options[3];
+ field("correct").value=String(q.correct);
+ field("point").value=q.point;
+ field("editor-title").textContent="Edit question";
+ field("save").textContent="Save question";
+ field("cancel").hidden=false;
+ field("editor").open=true;
+ field("editor").scrollIntoView({behavior:"smooth",block:"start"});
+ field("section").focus();
+}
+function makeQuestion(q,number){
+ const card=document.createElement("section");
+ card.className="q";
+ const heading=document.createElement("p");
+ const strong=document.createElement("strong");
+ strong.textContent=number+". ";
+ heading.appendChild(strong);
+ heading.appendChild(document.createTextNode(q.question));
+ card.appendChild(heading);
+ const point=document.createElement("p");
+ point.className="point";
+ if(q.point){
+  const label=document.createElement("strong");
+  label.textContent="Point: ";
+  point.appendChild(label);
+  point.appendChild(document.createTextNode(q.point));
+ }
+ const buttons=[];
+ function paint(){
+  const chosen=answers[q.id];
+  buttons.forEach((button,index)=>{
+   button.classList.toggle("right",chosen!==undefined&&index===q.correct);
+   button.classList.toggle("wrong",chosen===index&&index!==q.correct);
+  });
+  point.classList.toggle("show",chosen!==undefined&&q.point.length>0);
+ }
+ q.options.forEach((text,index)=>{
+  const button=document.createElement("button");
+  button.type="button";
+  button.className="opt";
+  button.textContent=LETTERS[index]+". "+text;
+  button.addEventListener("click",()=>{
+   answers[q.id]=index;
+   save();
+   paint();
+   updateCounts();
+  });
+  buttons.push(button);
+  card.appendChild(button);
+ });
+ card.appendChild(point);
+ const tools=document.createElement("p");
+ const edit=document.createElement("button");
+ edit.type="button";edit.className="action";edit.textContent="Edit";
+ edit.addEventListener("click",()=>startEdit(q));
+ const remove=document.createElement("button");
+ remove.type="button";remove.className="action danger";remove.textContent="Delete";
+ remove.addEventListener("click",()=>{
+  if(!confirm("Delete this question?")) return;
+  questions=questions.filter(item=>item.id!==q.id);
+  delete answers[q.id];
+  if(editingId===q.id) clearForm();
+  save();
+  render();
+  setMessage("Question deleted.");
+ });
+ tools.append(edit,remove);
+ card.appendChild(tools);
+ paint();
+ return card;
+}
+function render(){
+ const main=field("questions");
+ main.replaceChildren();
+ if(questions.length===0){
+  const empty=document.createElement("p");
+  empty.textContent="No questions yet.";
+  main.appendChild(empty);
+ }
+ sectionNames().forEach(name=>{
+  const list=questions.filter(q=>q.section===name);
+  const details=document.createElement("details");
+  details.className="mcq-section";
+  details.open=openSection===name;
+  const summary=document.createElement("summary");
+  summary.appendChild(document.createTextNode(name+" · "+list.length));
+  const status=document.createElement("span");
+  status.className="section-count";
+  status.dataset.sectionCount=name;
+  summary.appendChild(status);
+  details.appendChild(summary);
+  const body=document.createElement("div");
+  body.className="section-body";
+  list.forEach((q,index)=>body.appendChild(makeQuestion(q,index+1)));
+  details.appendChild(body);
+  details.addEventListener("toggle",()=>{
+   if(details.open){
+    openSection=name;
+    main.querySelectorAll(".mcq-section").forEach(other=>{if(other!==details) other.open=false;});
+   }else if(openSection===name){
+    openSection=null;
+   }
+  });
+  main.appendChild(details);
+ });
+ updateCounts();
+}
+field("save").addEventListener("click",()=>{
+ const data={
+  id:editingId||newId(),
+  section:field("section").value,
+  question:field("question").value,
+  options:[field("option-a").value,field("option-b").value,field("option-c").value,field("option-d").value],
+  correct:field("correct").value===""?NaN:Number(field("correct").value),
+  point:field("point").value
+ };
+ if(!validQuestion(data)){
+  setMessage("Fill in the section, question, A, B, C, D, and correct answer.");
+  return;
+ }
+ const clean=cleanQuestion(data);
+ if(editingId){
+  const index=questions.findIndex(q=>q.id===editingId);
+  if(index<0){clearForm();setMessage("That question is gone.");return;}
+  const old=questions[index];
+  if(old.correct!==clean.correct||old.options.some((x,i)=>x!==clean.options[i])) delete answers[clean.id];
+  questions[index]=clean;
+  setMessage("Question saved.");
+ }else{
+  questions.push(clean);
+  setMessage("Question added.");
+ }
+ openSection=clean.section;
+ save();
+ clearForm();
+ render();
+});
+field("cancel").addEventListener("click",()=>{clearForm();setMessage("");});
+field("clear-answers").addEventListener("click",()=>{
+ if(!confirm("Clear my answers? Your questions will stay.")) return;
+ answers={};
+ save();
+ render();
+ setMessage("Answers cleared.");
+});
+field("backup").addEventListener("click",()=>{
+ const data=JSON.stringify({version:1,questions:questions,answers:answers},null,2);
+ const url=URL.createObjectURL(new Blob([data],{type:"application/json"}));
+ const link=document.createElement("a");
+ link.href=url;
+ link.download="my-mcq-backup.json";
+ document.body.appendChild(link);
+ link.click();
+ link.remove();
+ URL.revokeObjectURL(url);
+});
+field("restore").addEventListener("click",()=>field("restore-file").click());
+field("restore-file").addEventListener("change",async event=>{
+ const file=event.target.files[0];
+ event.target.value="";
+ if(!file) return;
+ let data=null;
+ try{data=validData(JSON.parse(await file.text()));}catch(e){}
+ if(!data){setMessage("That backup file is not valid.");return;}
+ if(!confirm("Replace your questions and answers with this backup? "+data.questions.length+" questions.")) return;
+ questions=data.questions;
+ answers=data.answers;
+ openSection=null;
+ clearForm();
+ save();
+ render();
+ setMessage("Backup restored.");
+});
+load();
+render();
+</script>
+</body>
+</html>
