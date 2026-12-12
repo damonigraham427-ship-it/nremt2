@@ -14,7 +14,7 @@
 
 
   var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed', 'lastAttempts', 'nremt1-ch1', 'nremt1-ch2', 'nremt1-ch3', 'nremt1-ch4', 'nremt1-ch5', 'nremt1-ch6', 'nremt1-ch7', 'nremt1-ch8', 'nremt1-ch9', 'nremt1-ch10', 'nremt1-ch11', 'nremt1-ch12', 'nremt1-ch13', 'nremt1-ch14', 'nremt1-ch15', 'nremt1-ch16', 'nremt1-ch17', 'nremt1-ch18', 'nremt1-ch19', 'nremt1-ch20', 'nremt1-ch21', 'nremt1-ch22', 'nremt1-ch23', 'nremt1-ch24', 'nremt1-ch25', 'nremt1-ch26', 'nremt1-ch27', 'nremt1-ch28', 'nremt1-ch29', 'nremt1-ch30', 'nremt1-ch31', 'nremt1-ch32', 'nremt1-ch33', 'nremt1-ch34', 'nremt1-ch35', 'nremt1-ch36', 'nremt1-ch37', 'nremt1-ch38', 'nremt1-ch39', 'nremt1-ch40', 'nremt1-ch41'];
-  var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
+  var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:', 'nremt1-comments-ch'];
 
 
   // ---- sync bar UI ----
@@ -246,6 +246,7 @@
       else if (k === 'diagCh1Commented') out[k] = mergeDiagCommented(L, R);
       else if (k === 'diagCh1Viewed') out[k] = mergeDiagViewed(L, R);
       else if (k === 'nremt1-ch1' || k === 'nremt1-ch2' || k === 'nremt1-ch3' || k === 'nremt1-ch4') out[k] = mergeChapterState(L, R);
+      else if (/^nremt1-comments-ch\d+$/.test(k)) { out[k] = {}; Object.keys(R||{}).forEach(function(e){out[k][e]=R[e];}); Object.keys(L||{}).forEach(function(e){ if(!out[k][e] || (L[e]&&L[e].ts||0) >= (out[k][e]&&out[k][e].ts||0)) out[k][e]=L[e]; }); }
       else out[k] = mergeGeneric(L, R);
     });
     return out;

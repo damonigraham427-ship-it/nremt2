@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tier 1</title>
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+<main>
+<p><a href="../index.html" id="t1-back">&larr; NREMT 1</a></p>
+<h1 id="t1-title">Tier 1</h1>
+<p id="t1-status" class="check-note"></p>
+<div id="t1-list"></div>
+</main>
+<script>
+(function(){
+'use strict';
+var ch=parseInt(new URLSearchParams(location.search).get('ch')||'1',10);
+if(!(ch>=1&&ch<=41))ch=1;
+var back=document.getElementById('t1-back');
+back.href=(ch<=24?'../index.html':'../nremt-2.html')+'#chapter-'+ch;
+back.textContent='\u2190 NREMT '+(ch<=24?'1':'2');
+document.getElementById('t1-title').textContent='Chapter '+ch+' \u2014 Tier 1';
+document.title='Chapter '+ch+' \u2014 Tier 1';
+function render(){
+ var all={};try{all=JSON.parse(localStorage.getItem('nremt1-comments-ch'+ch)||'{}')||{};}catch(e){}
+ var groups={Incorrect:[],Correct:[]},total=0;
+ Object.keys(all).sort().forEach(function(k){
+  var e=all[k];if(!e||!e.text)return;
+  var g=/-missed:/.test(k)?'Incorrect':/-correct:/.test(k)?'Correct':null;if(!g)return;
+  e.text.split(/\r?\n/).map(function(x){return x.trim();}).filter(Boolean).forEach(function(line){
+   groups[g].push(line+(e.label?' - '+e.label:''));total++;
+  });
+ });
+ var list=document.getElementById('t1-list');list.textContent='';
+ document.getElementById('t1-status').textContent=total?total+' bullets':'No bullets yet. Add bullets in Incorrect or Correct.';
+ ['Incorrect','Correct'].forEach(function(g){
+  if(!groups[g].length)return;
+  var h=document.createElement('h2');h.textContent=g;list.appendChild(h);
+  var ol=document.createElement('ol');
+  groups[g].forEach(function(line){var li=document.createElement('li');li.textContent=line;ol.appendChild(li);});
+  list.appendChild(ol);
+ });
+}
+render();
+/* sync.js pull has no re-render hook; refresh once after it can land */
+setTimeout(render,3500);
+})();
+</script>
+<script src="sync.js?v=14"></script>
+</body>
+</html>

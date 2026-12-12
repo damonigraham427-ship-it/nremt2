@@ -365,6 +365,398 @@
    "source": "Assessment in Action — Chapter 5",
    "topic": "abbreviations",
    "topic_n": 5
+  },
+  {
+   "question": "You document a scrape that only involves the outer layer of skin on a patient's forearm, with no deeper tissue involved. Which directional term best fits that wound?",
+   "choices": [
+    "Deep",
+    "Superficial",
+    "Proximal",
+    "Medial"
+   ],
+   "answer": 1,
+   "explanation": "A superficial structure lies near the surface of the body. A scrape limited to the outer skin is near the surface, not far beneath it.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A patient holds out a hand with the palm facing you, and you see a cut on that palm-side surface. How should you describe the cut's location?",
+   "choices": [
+    "Plantar",
+    "Dorsal",
+    "Palmar",
+    "Lateral"
+   ],
+   "answer": 2,
+   "explanation": "Palmar refers to the palm side of the hand. Plantar is the sole of the foot, and dorsal would be the back of the hand.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "After stepping on glass, a patient has a laceration on the sole of the right foot. Which term names that surface?",
+   "choices": [
+    "Palmar",
+    "Plantar",
+    "Superior",
+    "Ventral"
+   ],
+   "answer": 1,
+   "explanation": "Plantar refers to the sole of the foot. Palmar is the corresponding palm-side surface of the hand.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "In anatomical position, the thumb sits farther from the body's midline than the little finger. Relative to the little finger, the thumb is:",
+   "choices": [
+    "Medial",
+    "Proximal",
+    "Inferior",
+    "Lateral"
+   ],
+   "answer": 3,
+   "explanation": "Lateral means farther from the midline. Medial would mean closer to the midline.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A radio report places a wound on the chest, above the level of the navel. Compared with the navel, the wound is:",
+   "choices": [
+    "Superior",
+    "Inferior",
+    "Distal",
+    "Deep"
+   ],
+   "answer": 0,
+   "explanation": "Superior means higher, or closer to the head, than the reference point. The chest wound is above the navel.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "The sternum lies closer to the body's center line than either shoulder. Compared with a shoulder, the sternum is:",
+   "choices": [
+    "Lateral",
+    "Superficial",
+    "Medial",
+    "Distal"
+   ],
+   "answer": 2,
+   "explanation": "Medial means closer to the midline of the body. The sternum is on that line, while the shoulders are off to the sides.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "You roll a patient to inspect the back and find bruising over the shoulder blades. Which surface of the body are you examining?",
+   "choices": [
+    "Anterior",
+    "Posterior",
+    "Plantar",
+    "Palmar"
+   ],
+   "answer": 1,
+   "explanation": "Posterior refers to the back side of the body. Anterior is the front.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "When you listen over the pointed lower tip of the heart, which landmark are you placing the stethoscope on?",
+   "choices": [
+    "Base",
+    "Septum",
+    "Apex",
+    "Atrium"
+   ],
+   "answer": 2,
+   "explanation": "The apex is the pointed tip of a structure, here the lower tip of the heart. The base is the broader upper portion.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A patient is placed flat on the stretcher on his back, face toward the ceiling, for CPR. What is this position called?",
+   "choices": [
+    "Prone",
+    "Fowler position",
+    "Recovery position",
+    "Supine"
+   ],
+   "answer": 3,
+   "explanation": "Supine is lying on the back, face up. Prone is face down, and Fowler has the upper body raised.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "During a range-of-motion check, a patient bends the elbow so the forearm moves toward the upper arm. That movement is:",
+   "choices": [
+    "Flexion",
+    "Extension",
+    "Abduction",
+    "Adduction"
+   ],
+   "answer": 0,
+   "explanation": "Flexion bends a joint and decreases the angle between the bones. Extension straightens it again.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "Anatomy texts pair the belly side of the trunk with the back side. Which term names the belly side in that pairing?",
+   "choices": [
+    "Dorsal",
+    "Ventral",
+    "Distal",
+    "Superior"
+   ],
+   "answer": 1,
+   "explanation": "Ventral refers to the belly, or front, side of the trunk. Dorsal is its back-side counterpart.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "To describe where abdominal pain is, you divide the abdomen with one vertical and one horizontal line through the navel. The four areas this creates are called:",
+   "choices": [
+    "Planes",
+    "Cavities",
+    "Quadrants",
+    "Landmarks"
+   ],
+   "answer": 2,
+   "explanation": "Crossing vertical and horizontal lines at the navel divides the abdomen into four quadrants, such as right upper and left lower.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "Standing with arms out to the sides, a patient brings one arm back in toward the thigh. That movement toward the body's center is:",
+   "choices": [
+    "Abduction",
+    "Flexion",
+    "Extension",
+    "Adduction"
+   ],
+   "answer": 3,
+   "explanation": "Adduction moves a limb toward the midline. Abduction moves it away.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "In the word cardiology, the letter 'o' sits between the root cardi- and the ending -logy to make the word easier to say. That letter is a:",
+   "choices": [
+    "Combining vowel",
+    "Prefix",
+    "Suffix",
+    "Word root"
+   ],
+   "answer": 0,
+   "explanation": "A combining vowel, often o, links a word root to another root or a suffix so the term can be pronounced smoothly.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "word roots",
+   "topic_n": 1
+  },
+  {
+   "question": "A puncture wound tracks well beneath the skin into the muscle of the thigh. Compared with the skin surface, the injured muscle is:",
+   "choices": [
+    "Superficial",
+    "Deep",
+    "Lateral",
+    "Superior"
+   ],
+   "answer": 1,
+   "explanation": "Deep means farther beneath the surface. Muscle under the skin and fat is deep to the skin.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A chart notes a rash on the back side of a patient's hand and forearm, opposite the palm. Which term describes that side?",
+   "choices": [
+    "Palmar",
+    "Plantar",
+    "Dorsal",
+    "Ventral"
+   ],
+   "answer": 2,
+   "explanation": "Dorsal refers to the back side, here the back of the hand opposite the palm.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "In the term tachycardia, the part tachy- comes first and tells you the heart rate is fast. A word part added at the beginning like this is a:",
+   "choices": [
+    "Suffix",
+    "Word root",
+    "Combining vowel",
+    "Prefix"
+   ],
+   "answer": 3,
+   "explanation": "A prefix is added before a word root and modifies its meaning, as tachy- adds the idea of fast.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "prefixes",
+   "topic_n": 2
+  },
+  {
+   "question": "The fingers are farther from the shoulder than the elbow is. Compared with the elbow, the fingers are:",
+   "choices": [
+    "Distal",
+    "Proximal",
+    "Medial",
+    "Superior"
+   ],
+   "answer": 0,
+   "explanation": "Distal means farther from the trunk or point of origin. The fingers are farther from the shoulder than the elbow.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A tourniquet is placed on the upper arm, closer to the shoulder than the bleeding wound at the wrist. Relative to the wound, the tourniquet is:",
+   "choices": [
+    "Distal",
+    "Proximal",
+    "Lateral",
+    "Deep"
+   ],
+   "answer": 1,
+   "explanation": "Proximal means closer to the trunk or point of origin. The upper arm is closer to the shoulder than the wrist.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "In hepatitis, the part hepat- carries the core meaning of liver, around which the rest of the term is built. That core part is the:",
+   "choices": [
+    "Prefix",
+    "Suffix",
+    "Word root",
+    "Combining vowel"
+   ],
+   "answer": 2,
+   "explanation": "The word root carries the central meaning of a medical term, here hepat- for liver. Prefixes and suffixes modify it.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "word roots",
+   "topic_n": 1
+  },
+  {
+   "question": "After bending a patient's knee during an assessment, you straighten the leg back out. That straightening movement is:",
+   "choices": [
+    "Flexion",
+    "Adduction",
+    "Abduction",
+    "Extension"
+   ],
+   "answer": 3,
+   "explanation": "Extension straightens a joint and increases the angle between the bones, the opposite of flexion.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A wound on the shin sits below the level of the knee. Compared with the knee, the wound is:",
+   "choices": [
+    "Inferior",
+    "Superior",
+    "Proximal",
+    "Medial"
+   ],
+   "answer": 0,
+   "explanation": "Inferior means lower, or farther from the head, than the reference point. The shin is below the knee.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A patient with difficulty breathing is seated on the stretcher with the backrest raised so the upper body is inclined about 45 to 60 degrees. This is the:",
+   "choices": [
+    "Supine position",
+    "Fowler position",
+    "Prone position",
+    "Recovery position"
+   ],
+   "answer": 1,
+   "explanation": "In the Fowler position the patient sits with the upper body inclined and raised, which often eases breathing. Supine and prone are flat.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "Both of a patient's ankles are swollen to about the same degree, right and left. How is that finding best described?",
+   "choices": [
+    "Unilateral",
+    "Medial",
+    "Bilateral",
+    "Distal"
+   ],
+   "answer": 2,
+   "explanation": "Bilateral means affecting both sides of the body. Unilateral would be one side only.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "A patient is found lying flat on the stomach, face turned to one side against the floor. What position is this?",
+   "choices": [
+    "Supine",
+    "Fowler position",
+    "Sitting",
+    "Prone"
+   ],
+   "answer": 3,
+   "explanation": "Prone is lying face down on the stomach. Supine is face up on the back.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "You find tenderness on the front of the chest, over the sternum. Which surface are you palpating?",
+   "choices": [
+    "Anterior",
+    "Posterior",
+    "Plantar",
+    "Lateral"
+   ],
+   "answer": 0,
+   "explanation": "Anterior refers to the front of the body. Posterior is the back.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "During a stroke screen, a patient raises one arm out away from the side of the body. That movement away from the center is:",
+   "choices": [
+    "Adduction",
+    "Abduction",
+    "Flexion",
+    "Extension"
+   ],
+   "answer": 1,
+   "explanation": "Abduction moves a limb away from the midline. Adduction brings it back toward the body.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "positions and directional terms",
+   "topic_n": 4
+  },
+  {
+   "question": "In gastritis, the ending -itis comes last and tells you the stomach is inflamed. A word part added at the end like this is a:",
+   "choices": [
+    "Prefix",
+    "Word root",
+    "Suffix",
+    "Combining vowel"
+   ],
+   "answer": 2,
+   "explanation": "A suffix is added after a word root and modifies its meaning, as -itis adds the idea of inflammation.",
+   "source": "Flashcards — Chapter 5",
+   "topic": "suffixes",
+   "topic_n": 3
   }
  ]
 }
