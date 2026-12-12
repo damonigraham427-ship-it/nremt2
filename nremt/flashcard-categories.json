@@ -1,0 +1,2060 @@
+{
+ "1": [
+  {
+   "name": "EMS History, System & Access",
+   "qids": [
+    "nremt-ch1-set6.json|26",
+    "nremt-ch1-set6.json|27",
+    "nremt-ch1-set3.json|33",
+    "nremt-ch1-set3.json|34",
+    "nremt-ch1-set2.json|26",
+    "nremt-ch1-set2.json|27",
+    "nremt-ch1-set4.json|32",
+    "nremt-ch1-set4.json|33",
+    "nremt-ch1-set3.json|29",
+    "nremt-ch1-set3.json|30"
+   ]
+  },
+  {
+   "name": "Provider Levels: EMR to Paramedic & ALS",
+   "qids": [
+    "nremt-ch1-set4.json|29",
+    "nremt-ch1-set4.json|30",
+    "nremt-ch1-set3.json|23",
+    "nremt-ch1-set3.json|24",
+    "nremt-ch1-set3.json|19",
+    "nremt-ch1-set3.json|20",
+    "nremt-ch1-set5.json|32",
+    "nremt-ch1-set5.json|33",
+    "nremt-ch1-set3.json|26",
+    "nremt-ch1-set3.json|27"
+   ]
+  },
+  {
+   "name": "Certification, Licensure, Credentialing & Scope",
+   "qids": [
+    "nremt-ch1-set2.json|22",
+    "nremt-ch1-set2.json|23",
+    "nremt-ch1-set2.json|30",
+    "nremt-ch1-set2.json|31",
+    "nremt-ch1-set2.json|41",
+    "nremt-ch1-set2.json|42",
+    "nremt-ch1-set6.json|30",
+    "nremt-ch1-set6.json|31",
+    "nremt-ch1-set5.json|22",
+    "nremt-ch1-set5.json|23",
+    "nremt-ch1-set6.json|32",
+    "nremt-ch1-set6.json|33"
+   ]
+  },
+  {
+   "name": "Medical Direction, Quality & Evidence",
+   "qids": [
+    "nremt-ch1-set1.json|38",
+    "nremt-ch1-set1.json|39",
+    "nremt-ch1-set5.json|29",
+    "nremt-ch1-set5.json|30",
+    "nremt-ch1-set1.json|28",
+    "nremt-ch1-set1.json|29",
+    "nremt-ch1-set4.json|25",
+    "nremt-ch1-set4.json|26",
+    "nremt-ch1-set6.json|28",
+    "nremt-ch1-set6.json|29"
+   ]
+  },
+  {
+   "name": "Public Health, Prevention & Community Care",
+   "qids": [
+    "nremt-ch1-set2.json|34",
+    "nremt-ch1-set2.json|35",
+    "nremt-ch1-set5.json|19",
+    "nremt-ch1-set5.json|20",
+    "nremt-ch1-set4.json|21",
+    "nremt-ch1-set4.json|22",
+    "nremt-ch1-set2.json|38",
+    "nremt-ch1-set2.json|39",
+    "nremt-ch1-set4.json|17",
+    "nremt-ch1-set4.json|18"
+   ]
+  },
+  {
+   "name": "Career & Workplace: HR, Continuing Education & ADA",
+   "qids": [
+    "nremt-ch1-set6.json|22",
+    "nremt-ch1-set6.json|23",
+    "nremt-ch1-set6.json|24",
+    "nremt-ch1-set6.json|25",
+    "nremt-ch1-set5.json|25",
+    "nremt-ch1-set5.json|26"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "name": "Stress & Stress Reactions",
+   "qids": [
+    "nremt-ch2-set3.json|22",
+    "nremt-ch2-set3.json|23",
+    "nremt-ch2-set1.json|26",
+    "nremt-ch2-set1.json|27",
+    "nremt-ch2-set5.json|38",
+    "nremt-ch2-set5.json|39",
+    "nremt-ch2-set5.json|30",
+    "nremt-ch2-set5.json|31",
+    "nremt-ch2-set4.json|26",
+    "nremt-ch2-set4.json|27",
+    "nremt-ch2-set2.json|38",
+    "nremt-ch2-set2.json|39",
+    "nremt-ch2-set1.json|18",
+    "nremt-ch2-set1.json|19"
+   ]
+  },
+  {
+   "name": "Burnout, Wellness, Resilience & Critical-Incident Support",
+   "qids": [
+    "nremt-ch2-set1.json|22",
+    "nremt-ch2-set1.json|23",
+    "nremt-ch2-set7.json|17",
+    "nremt-ch2-set7.json|18",
+    "nremt-ch2-set1.json|38",
+    "nremt-ch2-set1.json|39",
+    "nremt-ch2-set6.json|19",
+    "nremt-ch2-set6.json|20",
+    "nremt-ch2-set6.json|23",
+    "nremt-ch2-set6.json|24",
+    "nremt-ch2-set8.json|18",
+    "nremt-ch2-set8.json|19"
+   ]
+  },
+  {
+   "name": "Infection Basics: Pathogens, Hosts & Immunity",
+   "qids": [
+    "nremt-ch2-set2.json|22",
+    "nremt-ch2-set2.json|23",
+    "nremt-ch2-set3.json|38",
+    "nremt-ch2-set3.json|18",
+    "nremt-ch2-set3.json|19",
+    "nremt-ch2-set7.json|13",
+    "nremt-ch2-set7.json|14",
+    "nremt-ch2-set5.json|26",
+    "nremt-ch2-set5.json|27",
+    "nremt-ch2-set4.json|22",
+    "nremt-ch2-set4.json|23",
+    "nremt-ch2-set3.json|26",
+    "nremt-ch2-set3.json|27"
+   ]
+  },
+  {
+   "name": "How Disease Spreads: Transmission Routes",
+   "qids": [
+    "nremt-ch2-set4.json|18",
+    "nremt-ch2-set4.json|19",
+    "nremt-ch2-set2.json|26",
+    "nremt-ch2-set2.json|27",
+    "nremt-ch2-set5.json|34",
+    "nremt-ch2-set5.json|35",
+    "nremt-ch2-set5.json|22",
+    "nremt-ch2-set5.json|23",
+    "nremt-ch2-set1.json|34",
+    "nremt-ch2-set1.json|35",
+    "nremt-ch2-set7.json|9",
+    "nremt-ch2-set7.json|10",
+    "nremt-ch2-set4.json|34",
+    "nremt-ch2-set4.json|35"
+   ]
+  },
+  {
+   "name": "Diseases to Know: Bloodborne, TB & Syphilis",
+   "qids": [
+    "nremt-ch2-set3.json|34",
+    "nremt-ch2-set3.json|35",
+    "nremt-ch2-set2.json|18",
+    "nremt-ch2-set2.json|19",
+    "nremt-ch2-set6.json|15",
+    "nremt-ch2-set6.json|16",
+    "nremt-ch2-set8.json|22",
+    "nremt-ch2-set8.json|23",
+    "nremt-ch2-set9.json|34",
+    "nremt-ch2-set9.json|35"
+   ]
+  },
+  {
+   "name": "Infection Control, Exposure, OSHA & CDC",
+   "qids": [
+    "nremt-ch2-set4.json|38",
+    "nremt-ch2-set4.json|39",
+    "nremt-ch2-set2.json|34",
+    "nremt-ch2-set2.json|35",
+    "nremt-ch2-set3.json|30",
+    "nremt-ch2-set3.json|31",
+    "nremt-ch2-set8.json|30",
+    "nremt-ch2-set8.json|31",
+    "nremt-ch2-set9.json|22",
+    "nremt-ch2-set9.json|23",
+    "nremt-ch2-set9.json|26",
+    "nremt-ch2-set9.json|27",
+    "nremt-ch2-set9.json|30",
+    "nremt-ch2-set9.json|31",
+    "nremt-ch2-set2.json|30",
+    "nremt-ch2-set2.json|31",
+    "nremt-ch2-set1.json|30",
+    "nremt-ch2-set1.json|31",
+    "nremt-ch2-set6.json|27",
+    "nremt-ch2-set6.json|28",
+    "nremt-ch2-set6.json|31",
+    "nremt-ch2-set6.json|32"
+   ]
+  },
+  {
+   "name": "Scene & Workplace Safety",
+   "qids": [
+    "nremt-ch2-set4.json|30",
+    "nremt-ch2-set4.json|31",
+    "nremt-ch2-set5.json|18",
+    "nremt-ch2-set5.json|19",
+    "nremt-ch2-set8.json|26",
+    "nremt-ch2-set8.json|27",
+    "nremt-ch2-set9.json|38",
+    "nremt-ch2-set9.json|39",
+    "nremt-ch2-set8.json|38",
+    "nremt-ch2-set8.json|39",
+    "nremt-ch2-set9.json|18",
+    "nremt-ch2-set9.json|19",
+    "nremt-ch2-set8.json|34",
+    "nremt-ch2-set8.json|35"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "name": "Ethics and Morality",
+   "qids": [
+    "nremt-ch3-set3.json|26",
+    "nremt-ch3-set3.json|27",
+    "nremt-ch3-set4.json|22",
+    "nremt-ch3-set4.json|23",
+    "nremt-ch3-set5.json|18",
+    "nremt-ch3-set5.json|19",
+    "nremt-ch3-set8.json|23",
+    "nremt-ch3-set8.json|24"
+   ]
+  },
+  {
+   "name": "Consent, Capacity, and Refusal",
+   "qids": [
+    "nremt-ch3-set1.json|30",
+    "nremt-ch3-set1.json|31",
+    "nremt-ch3-set9.json|31",
+    "nremt-ch3-set9.json|32",
+    "nremt-ch3-set9.json|23",
+    "nremt-ch3-set9.json|24",
+    "nremt-ch3-set3.json|18",
+    "nremt-ch3-set3.json|19",
+    "nremt-ch3-set5.json|30",
+    "nremt-ch3-set5.json|31",
+    "nremt-ch3-set3.json|22",
+    "nremt-ch3-set3.json|23",
+    "nremt-ch3-set4.json|26",
+    "nremt-ch3-set4.json|27",
+    "nremt-ch3-set10.json|19",
+    "nremt-ch3-set10.json|20",
+    "nremt-ch3-set3.json|30",
+    "nremt-ch3-set3.json|31",
+    "nremt-ch3-set3.json|34",
+    "nremt-ch3-set3.json|35"
+   ]
+  },
+  {
+   "name": "Advance Directives, DNR, and Signs of Death",
+   "qids": [
+    "nremt-ch3-set1.json|18",
+    "nremt-ch3-set1.json|19",
+    "nremt-ch3-set9.json|19",
+    "nremt-ch3-set9.json|20",
+    "nremt-ch3-set1.json|34",
+    "nremt-ch3-set1.json|35",
+    "nremt-ch3-set10.json|27",
+    "nremt-ch3-set10.json|28",
+    "nremt-ch3-set7.json|15",
+    "nremt-ch3-set7.json|16",
+    "nremt-ch3-set7.json|31",
+    "nremt-ch3-set7.json|32",
+    "nremt-ch3-set9.json|27",
+    "nremt-ch3-set9.json|28",
+    "nremt-ch3-set10.json|23",
+    "nremt-ch3-set10.json|24",
+    "nremt-ch3-set4.json|18",
+    "nremt-ch3-set4.json|19"
+   ]
+  },
+  {
+   "name": "Duty, Standard of Care, and Negligence",
+   "qids": [
+    "nremt-ch3-set5.json|22",
+    "nremt-ch3-set5.json|23",
+    "nremt-ch3-set4.json|34",
+    "nremt-ch3-set4.json|35",
+    "nremt-ch3-set3.json|38",
+    "nremt-ch3-set3.json|39",
+    "nremt-ch3-set7.json|27",
+    "nremt-ch3-set7.json|28",
+    "nremt-ch3-set10.json|15",
+    "nremt-ch3-set10.json|16",
+    "nremt-ch3-set2.json|34",
+    "nremt-ch3-set2.json|35",
+    "nremt-ch3-set6.json|31",
+    "nremt-ch3-set6.json|32",
+    "nremt-ch3-set5.json|26",
+    "nremt-ch3-set5.json|27",
+    "nremt-ch3-set8.json|15",
+    "nremt-ch3-set8.json|16",
+    "nremt-ch3-set6.json|15",
+    "nremt-ch3-set6.json|16",
+    "nremt-ch3-set1.json|38",
+    "nremt-ch3-set1.json|39"
+   ]
+  },
+  {
+   "name": "Intentional Torts, Restraint, and Defamation",
+   "qids": [
+    "nremt-ch3-set1.json|22",
+    "nremt-ch3-set1.json|23",
+    "nremt-ch3-set2.json|26",
+    "nremt-ch3-set2.json|27",
+    "nremt-ch3-set4.json|30",
+    "nremt-ch3-set4.json|31",
+    "nremt-ch3-set4.json|38",
+    "nremt-ch3-set4.json|39",
+    "nremt-ch3-set6.json|27",
+    "nremt-ch3-set6.json|28",
+    "nremt-ch3-set2.json|38",
+    "nremt-ch3-set2.json|39",
+    "nremt-ch3-set5.json|38",
+    "nremt-ch3-set5.json|39",
+    "nremt-ch3-set2.json|22",
+    "nremt-ch3-set2.json|23",
+    "nremt-ch3-set9.json|15",
+    "nremt-ch3-set9.json|16"
+   ]
+  },
+  {
+   "name": "Civil Lawsuits, Damages, and Legal Protections",
+   "qids": [
+    "nremt-ch3-set1.json|26",
+    "nremt-ch3-set1.json|27",
+    "nremt-ch3-set5.json|34",
+    "nremt-ch3-set5.json|35",
+    "nremt-ch3-set2.json|30",
+    "nremt-ch3-set2.json|31",
+    "nremt-ch3-set8.json|19",
+    "nremt-ch3-set8.json|20",
+    "nremt-ch3-set6.json|19",
+    "nremt-ch3-set6.json|20",
+    "nremt-ch3-set6.json|23",
+    "nremt-ch3-set6.json|24",
+    "nremt-ch3-set8.json|27",
+    "nremt-ch3-set8.json|28",
+    "nremt-ch3-set2.json|18",
+    "nremt-ch3-set2.json|19",
+    "nremt-ch3-set10.json|31",
+    "nremt-ch3-set10.json|32"
+   ]
+  },
+  {
+   "name": "Privacy, Reporting, Evidence, and Documentation",
+   "qids": [
+    "nremt-ch3-set8.json|31",
+    "nremt-ch3-set8.json|32",
+    "nremt-ch3-set11.json|12",
+    "nremt-ch3-set11.json|13",
+    "nremt-ch3-set7.json|23",
+    "nremt-ch3-set7.json|24",
+    "nremt-ch3-set7.json|19",
+    "nremt-ch3-set7.json|20",
+    "nremt-ch3-set11.json|16",
+    "nremt-ch3-set11.json|17",
+    "nremt-ch3-set11.json|20",
+    "nremt-ch3-set11.json|21",
+    "nremt-ch3-set11.json|24",
+    "nremt-ch3-set11.json|25"
+   ]
+  }
+ ],
+ "4": [
+  {
+   "name": "Talking with Patients: Rapport, Questions, and Culture",
+   "qids": [
+    "nremt-ch4-set5.json|10",
+    "nremt-ch4-set5.json|11",
+    "nremt-ch4-set1.json|2",
+    "nremt-ch4-set1.json|3",
+    "nremt-ch4-set2.json|6",
+    "nremt-ch4-set2.json|7",
+    "nremt-ch4-set3.json|4",
+    "nremt-ch4-set3.json|5",
+    "nremt-ch4-set4.json|4",
+    "nremt-ch4-set4.json|5",
+    "nremt-ch4-set6.json|6",
+    "nremt-ch4-set6.json|7",
+    "nremt-ch4-set5.json|0",
+    "nremt-ch4-set5.json|1",
+    "nremt-ch4-set4.json|8",
+    "nremt-ch4-set4.json|9",
+    "nremt-ch4-set5.json|8",
+    "nremt-ch4-set5.json|9",
+    "nremt-ch4-set6.json|8",
+    "nremt-ch4-set6.json|9"
+   ]
+  },
+  {
+   "name": "Chief Complaint, Handover, Orders, and Documentation",
+   "qids": [
+    "nremt-ch4-set5.json|6",
+    "nremt-ch4-set5.json|7",
+    "nremt-ch4-set4.json|6",
+    "nremt-ch4-set4.json|7",
+    "nremt-ch4-set4.json|2",
+    "nremt-ch4-set4.json|3",
+    "nremt-ch4-set4.json|0",
+    "nremt-ch4-set4.json|1",
+    "nremt-ch4-set2.json|2",
+    "nremt-ch4-set2.json|3",
+    "nremt-ch4-set3.json|8",
+    "nremt-ch4-set3.json|9"
+   ]
+  },
+  {
+   "name": "Radio Frequencies, Channels, and Regulation",
+   "qids": [
+    "nremt-ch4-set1.json|0",
+    "nremt-ch4-set1.json|1",
+    "nremt-ch4-set2.json|8",
+    "nremt-ch4-set2.json|9",
+    "nremt-ch4-set2.json|10",
+    "nremt-ch4-set2.json|11",
+    "nremt-ch4-set6.json|2",
+    "nremt-ch4-set6.json|3",
+    "nremt-ch4-set6.json|10",
+    "nremt-ch4-set6.json|11"
+   ]
+  },
+  {
+   "name": "Transmission Modes and Radio System Infrastructure",
+   "qids": [
+    "nremt-ch4-set2.json|4",
+    "nremt-ch4-set2.json|5",
+    "nremt-ch4-set1.json|6",
+    "nremt-ch4-set1.json|7",
+    "nremt-ch4-set1.json|4",
+    "nremt-ch4-set1.json|5",
+    "nremt-ch4-set1.json|8",
+    "nremt-ch4-set1.json|9",
+    "nremt-ch4-set3.json|10",
+    "nremt-ch4-set3.json|11",
+    "nremt-ch4-set6.json|4",
+    "nremt-ch4-set6.json|5",
+    "nremt-ch4-set3.json|0",
+    "nremt-ch4-set3.json|1",
+    "nremt-ch4-set5.json|4",
+    "nremt-ch4-set5.json|5",
+    "nremt-ch4-set3.json|2",
+    "nremt-ch4-set3.json|3",
+    "nremt-ch4-set6.json|0",
+    "nremt-ch4-set6.json|1"
+   ]
+  },
+  {
+   "name": "Alerting, Dispatch, and Data Systems",
+   "qids": [
+    "nremt-ch4-set1.json|10",
+    "nremt-ch4-set1.json|11",
+    "nremt-ch4-set2.json|0",
+    "nremt-ch4-set2.json|1",
+    "nremt-ch4-set4.json|10",
+    "nremt-ch4-set4.json|11",
+    "nremt-ch4-set5.json|2",
+    "nremt-ch4-set5.json|3",
+    "nremt-ch4-set3.json|6",
+    "nremt-ch4-set3.json|7"
+   ]
+  }
+ ],
+ "5": [
+  {
+   "name": "Word parts: roots, prefixes, and suffixes",
+   "qids": [
+    "nremt-ch5-cases.json|34",
+    "nremt-ch5-cases.json|37",
+    "nremt-ch5-cases.json|40",
+    "nremt-ch5-cases.json|48"
+   ]
+  },
+  {
+   "name": "Directional and anatomical terms",
+   "qids": [
+    "nremt-ch5-cases.json|21",
+    "nremt-ch5-cases.json|22",
+    "nremt-ch5-cases.json|23",
+    "nremt-ch5-cases.json|24",
+    "nremt-ch5-cases.json|25",
+    "nremt-ch5-cases.json|26",
+    "nremt-ch5-cases.json|27",
+    "nremt-ch5-cases.json|28",
+    "nremt-ch5-cases.json|31",
+    "nremt-ch5-cases.json|32",
+    "nremt-ch5-cases.json|35",
+    "nremt-ch5-cases.json|36",
+    "nremt-ch5-cases.json|38",
+    "nremt-ch5-cases.json|39",
+    "nremt-ch5-cases.json|42",
+    "nremt-ch5-cases.json|44",
+    "nremt-ch5-cases.json|46"
+   ]
+  },
+  {
+   "name": "Body positions and movements",
+   "qids": [
+    "nremt-ch5-cases.json|29",
+    "nremt-ch5-cases.json|30",
+    "nremt-ch5-cases.json|33",
+    "nremt-ch5-cases.json|41",
+    "nremt-ch5-cases.json|43",
+    "nremt-ch5-cases.json|45",
+    "nremt-ch5-cases.json|47"
+   ]
+  }
+ ],
+ "6": [
+  {
+   "name": "Planes and assessment landmarks",
+   "qids": [
+    "nremt-ch6-cases.json|19",
+    "nremt-ch6-cases.json|20",
+    "nremt-ch6-cases.json|21",
+    "nremt-ch6-cases.json|22",
+    "nremt-ch6-cases.json|23",
+    "nremt-ch6-cases.json|118"
+   ]
+  },
+  {
+   "name": "Skeletal system",
+   "qids": [
+    "nremt-ch6-cases.json|24",
+    "nremt-ch6-cases.json|25",
+    "nremt-ch6-cases.json|26",
+    "nremt-ch6-cases.json|27",
+    "nremt-ch6-cases.json|28",
+    "nremt-ch6-cases.json|29",
+    "nremt-ch6-cases.json|30",
+    "nremt-ch6-cases.json|31",
+    "nremt-ch6-cases.json|32",
+    "nremt-ch6-cases.json|33",
+    "nremt-ch6-cases.json|34",
+    "nremt-ch6-cases.json|35",
+    "nremt-ch6-cases.json|36",
+    "nremt-ch6-cases.json|37",
+    "nremt-ch6-cases.json|38",
+    "nremt-ch6-cases.json|39",
+    "nremt-ch6-cases.json|40",
+    "nremt-ch6-cases.json|41",
+    "nremt-ch6-cases.json|42",
+    "nremt-ch6-cases.json|43",
+    "nremt-ch6-cases.json|119"
+   ]
+  },
+  {
+   "name": "Cardiovascular system and blood",
+   "qids": [
+    "nremt-ch6-cases.json|74",
+    "nremt-ch6-cases.json|75",
+    "nremt-ch6-cases.json|76",
+    "nremt-ch6-cases.json|77",
+    "nremt-ch6-cases.json|78",
+    "nremt-ch6-cases.json|79",
+    "nremt-ch6-cases.json|80",
+    "nremt-ch6-cases.json|81",
+    "nremt-ch6-cases.json|82",
+    "nremt-ch6-cases.json|83",
+    "nremt-ch6-cases.json|84",
+    "nremt-ch6-cases.json|85",
+    "nremt-ch6-cases.json|86",
+    "nremt-ch6-cases.json|87",
+    "nremt-ch6-cases.json|88",
+    "nremt-ch6-cases.json|89",
+    "nremt-ch6-cases.json|90",
+    "nremt-ch6-cases.json|91",
+    "nremt-ch6-cases.json|92",
+    "nremt-ch6-cases.json|93",
+    "nremt-ch6-cases.json|94",
+    "nremt-ch6-cases.json|117"
+   ]
+  },
+  {
+   "name": "Airway and respiratory anatomy",
+   "qids": [
+    "nremt-ch6-cases.json|95",
+    "nremt-ch6-cases.json|96",
+    "nremt-ch6-cases.json|97",
+    "nremt-ch6-cases.json|98",
+    "nremt-ch6-cases.json|99",
+    "nremt-ch6-cases.json|100",
+    "nremt-ch6-cases.json|101",
+    "nremt-ch6-cases.json|102",
+    "nremt-ch6-cases.json|121"
+   ]
+  },
+  {
+   "name": "Respiratory compromise and metabolism",
+   "qids": [
+    "nremt-ch6-cases.json|44",
+    "nremt-ch6-cases.json|45",
+    "nremt-ch6-cases.json|46",
+    "nremt-ch6-cases.json|47",
+    "nremt-ch6-cases.json|48",
+    "nremt-ch6-cases.json|49",
+    "nremt-ch6-cases.json|50",
+    "nremt-ch6-cases.json|51",
+    "nremt-ch6-cases.json|52",
+    "nremt-ch6-cases.json|53",
+    "nremt-ch6-cases.json|54",
+    "nremt-ch6-cases.json|55",
+    "nremt-ch6-cases.json|56",
+    "nremt-ch6-cases.json|57",
+    "nremt-ch6-cases.json|58",
+    "nremt-ch6-cases.json|59"
+   ]
+  },
+  {
+   "name": "Brain and nervous system control",
+   "qids": [
+    "nremt-ch6-cases.json|60",
+    "nremt-ch6-cases.json|61",
+    "nremt-ch6-cases.json|62",
+    "nremt-ch6-cases.json|63",
+    "nremt-ch6-cases.json|64",
+    "nremt-ch6-cases.json|65",
+    "nremt-ch6-cases.json|66",
+    "nremt-ch6-cases.json|67",
+    "nremt-ch6-cases.json|68",
+    "nremt-ch6-cases.json|69",
+    "nremt-ch6-cases.json|70",
+    "nremt-ch6-cases.json|71"
+   ]
+  },
+  {
+   "name": "Digestive system",
+   "qids": [
+    "nremt-ch6-cases.json|103",
+    "nremt-ch6-cases.json|104",
+    "nremt-ch6-cases.json|105",
+    "nremt-ch6-cases.json|106",
+    "nremt-ch6-cases.json|107",
+    "nremt-ch6-cases.json|108",
+    "nremt-ch6-cases.json|120"
+   ]
+  },
+  {
+   "name": "Skin, endocrine, urinary, and reproductive systems",
+   "qids": [
+    "nremt-ch6-cases.json|72",
+    "nremt-ch6-cases.json|73",
+    "nremt-ch6-cases.json|109",
+    "nremt-ch6-cases.json|110",
+    "nremt-ch6-cases.json|111",
+    "nremt-ch6-cases.json|112",
+    "nremt-ch6-cases.json|113",
+    "nremt-ch6-cases.json|114",
+    "nremt-ch6-cases.json|115",
+    "nremt-ch6-cases.json|116"
+   ]
+  }
+ ],
+ "7": [
+  {
+   "name": "Life span stages and development",
+   "qids": [
+    "nremt-ch7-cases.json|21",
+    "nremt-ch7-cases.json|22",
+    "nremt-ch7-cases.json|23",
+    "nremt-ch7-cases.json|24"
+   ]
+  },
+  {
+   "name": "Infant assessment",
+   "qids": [
+    "nremt-ch7-cases.json|18",
+    "nremt-ch7-cases.json|19",
+    "nremt-ch7-cases.json|20"
+   ]
+  },
+  {
+   "name": "Body systems and injury terms",
+   "qids": [
+    "nremt-ch7-cases.json|25",
+    "nremt-ch7-cases.json|26",
+    "nremt-ch7-cases.json|27"
+   ]
+  }
+ ],
+ "8": [
+  {
+   "name": "Emergency moves, lifts, carries, and body mechanics",
+   "qids": [
+    "nremt-ch8-cases.json|1",
+    "nremt-ch8-cases.json|7",
+    "nremt-ch8-cases.json|8",
+    "nremt-ch8-cases.json|9"
+   ]
+  },
+  {
+   "name": "Stretchers, boards, devices, and bariatrics",
+   "qids": [
+    "nremt-ch8-cases.json|20",
+    "nremt-ch8-cases.json|21",
+    "nremt-ch8-cases.json|22",
+    "nremt-ch8-cases.json|23",
+    "nremt-ch8-cases.json|24",
+    "nremt-ch8-cases.json|25",
+    "nremt-ch8-cases.json|26"
+   ]
+  }
+ ],
+ "9": [
+  {
+   "name": "Team concepts and community health care models",
+   "qids": [
+    "nremt-ch9-cases.json|18",
+    "nremt-ch9-cases.json|19",
+    "nremt-ch9-cases.json|20",
+    "nremt-ch9-cases.json|21",
+    "nremt-ch9-cases.json|22"
+   ]
+  }
+ ],
+ "10": [
+  {
+   "name": "Scene size-up, safety, and primary assessment",
+   "qids": [
+    "nremt-ch10-cases.json|3",
+    "nremt-ch10-cases.json|4",
+    "nremt-ch10-cases.json|9",
+    "nremt-ch10-cases.json|10"
+   ]
+  },
+  {
+   "name": "History taking, secondary assessment, and reassessment",
+   "qids": [
+    "nremt-ch10-cases.json|15",
+    "nremt-ch10-cases.json|16",
+    "nremt-ch10-cases.json|17",
+    "nremt-ch10-cases.json|18",
+    "nremt-ch10-cases.json|25",
+    "nremt-ch10-cases.json|26"
+   ]
+  },
+  {
+   "name": "Vital signs and perfusion",
+   "qids": [
+    "nremt-ch10-cases.json|28",
+    "nremt-ch10-cases.json|29",
+    "nremt-ch10-cases.json|30",
+    "nremt-ch10-cases.json|31",
+    "nremt-ch10-cases.json|32",
+    "nremt-ch10-cases.json|33",
+    "nremt-ch10-cases.json|34",
+    "nremt-ch10-cases.json|35",
+    "nremt-ch10-cases.json|36",
+    "nremt-ch10-cases.json|37",
+    "nremt-ch10-cases.json|38"
+   ]
+  },
+  {
+   "name": "Breathing and airway findings",
+   "qids": [
+    "nremt-ch10-cases.json|39",
+    "nremt-ch10-cases.json|40",
+    "nremt-ch10-cases.json|41",
+    "nremt-ch10-cases.json|42",
+    "nremt-ch10-cases.json|43",
+    "nremt-ch10-cases.json|44",
+    "nremt-ch10-cases.json|45",
+    "nremt-ch10-cases.json|46",
+    "nremt-ch10-cases.json|47",
+    "nremt-ch10-cases.json|48",
+    "nremt-ch10-cases.json|49",
+    "nremt-ch10-cases.json|50",
+    "nremt-ch10-cases.json|51"
+   ]
+  },
+  {
+   "name": "Exam findings and assessment terms",
+   "qids": [
+    "nremt-ch10-cases.json|54",
+    "nremt-ch10-cases.json|55",
+    "nremt-ch10-cases.json|56",
+    "nremt-ch10-cases.json|57",
+    "nremt-ch10-cases.json|58",
+    "nremt-ch10-cases.json|59",
+    "nremt-ch10-cases.json|60",
+    "nremt-ch10-cases.json|61",
+    "nremt-ch10-cases.json|62",
+    "nremt-ch10-cases.json|63",
+    "nremt-ch10-cases.json|64",
+    "nremt-ch10-cases.json|65",
+    "nremt-ch10-cases.json|66",
+    "nremt-ch10-cases.json|67",
+    "nremt-ch10-cases.json|68",
+    "nremt-ch10-cases.json|69",
+    "nremt-ch10-cases.json|70",
+    "nremt-ch10-cases.json|71",
+    "nremt-ch10-cases.json|72"
+   ]
+  }
+ ],
+ "11": [
+  {
+   "name": "Airway anatomy",
+   "qids": [
+    "nremt-ch11-cases.json|24",
+    "nremt-ch11-cases.json|25",
+    "nremt-ch11-cases.json|26",
+    "nremt-ch11-cases.json|27",
+    "nremt-ch11-cases.json|28",
+    "nremt-ch11-cases.json|29",
+    "nremt-ch11-cases.json|30"
+   ]
+  },
+  {
+   "name": "Physiology of breathing",
+   "qids": [
+    "nremt-ch11-cases.json|31",
+    "nremt-ch11-cases.json|32",
+    "nremt-ch11-cases.json|33",
+    "nremt-ch11-cases.json|34",
+    "nremt-ch11-cases.json|35",
+    "nremt-ch11-cases.json|36",
+    "nremt-ch11-cases.json|37",
+    "nremt-ch11-cases.json|38"
+   ]
+  },
+  {
+   "name": "Oxygenation, ventilation, and monitoring",
+   "qids": [
+    "nremt-ch11-cases.json|39",
+    "nremt-ch11-cases.json|40",
+    "nremt-ch11-cases.json|41"
+   ]
+  },
+  {
+   "name": "Assessing airway and breathing",
+   "qids": [
+    "nremt-ch11-cases.json|42",
+    "nremt-ch11-cases.json|43",
+    "nremt-ch11-cases.json|44",
+    "nremt-ch11-cases.json|45",
+    "nremt-ch11-cases.json|46",
+    "nremt-ch11-cases.json|47",
+    "nremt-ch11-cases.json|48"
+   ]
+  },
+  {
+   "name": "Opening and clearing the airway",
+   "qids": [
+    "nremt-ch11-cases.json|49",
+    "nremt-ch11-cases.json|50",
+    "nremt-ch11-cases.json|51",
+    "nremt-ch11-cases.json|52",
+    "nremt-ch11-cases.json|53"
+   ]
+  },
+  {
+   "name": "Oxygen therapy and CPAP",
+   "qids": [
+    "nremt-ch11-cases.json|54",
+    "nremt-ch11-cases.json|55",
+    "nremt-ch11-cases.json|56",
+    "nremt-ch11-cases.json|57",
+    "nremt-ch11-cases.json|58",
+    "nremt-ch11-cases.json|59"
+   ]
+  },
+  {
+   "name": "Ventilation support and advanced airway",
+   "qids": [
+    "nremt-ch11-cases.json|60",
+    "nremt-ch11-cases.json|61",
+    "nremt-ch11-cases.json|62",
+    "nremt-ch11-cases.json|63",
+    "nremt-ch11-cases.json|64",
+    "nremt-ch11-cases.json|65",
+    "nremt-ch11-cases.json|66",
+    "nremt-ch11-cases.json|67"
+   ]
+  }
+ ],
+ "12": [
+  {
+   "name": "Indications, contraindications, and medication effects",
+   "qids": [
+    "nremt-ch12-cases.json|5",
+    "nremt-ch12-cases.json|6",
+    "nremt-ch12-cases.json|7"
+   ]
+  },
+  {
+   "name": "How the body handles medications",
+   "qids": [
+    "nremt-ch12-cases.json|8",
+    "nremt-ch12-cases.json|9",
+    "nremt-ch12-cases.json|10",
+    "nremt-ch12-cases.json|11",
+    "nremt-ch12-cases.json|12"
+   ]
+  },
+  {
+   "name": "Medication forms and routes of administration",
+   "qids": [
+    "nremt-ch12-cases.json|2",
+    "nremt-ch12-cases.json|16",
+    "nremt-ch12-cases.json|17",
+    "nremt-ch12-cases.json|18",
+    "nremt-ch12-cases.json|19",
+    "nremt-ch12-cases.json|20",
+    "nremt-ch12-cases.json|21",
+    "nremt-ch12-cases.json|22",
+    "nremt-ch12-cases.json|23",
+    "nremt-ch12-cases.json|24",
+    "nremt-ch12-cases.json|25"
+   ]
+  },
+  {
+   "name": "Who gives the medication and medication safety",
+   "qids": [
+    "nremt-ch12-cases.json|27",
+    "nremt-ch12-cases.json|28",
+    "nremt-ch12-cases.json|29",
+    "nremt-ch12-cases.json|30"
+   ]
+  },
+  {
+   "name": "Key medications and the chest pain case",
+   "qids": [
+    "nremt-ch12-cases.json|42",
+    "nremt-ch12-cases.json|43",
+    "nremt-ch12-cases.json|44",
+    "nremt-ch12-cases.json|45"
+   ]
+  }
+ ],
+ "13": [
+  {
+   "name": "Shock and perfusion basics, stages, and deterioration",
+   "qids": [
+    "nremt-ch13-cases.json|3",
+    "nremt-ch13-cases.json|4",
+    "nremt-ch13-cases.json|15",
+    "nremt-ch13-cases.json|16",
+    "nremt-ch13-cases.json|24"
+   ]
+  },
+  {
+   "name": "Types of shock",
+   "qids": [
+    "nremt-ch13-cases.json|25",
+    "nremt-ch13-cases.json|26",
+    "nremt-ch13-cases.json|27",
+    "nremt-ch13-cases.json|28",
+    "nremt-ch13-cases.json|29",
+    "nremt-ch13-cases.json|30",
+    "nremt-ch13-cases.json|31"
+   ]
+  },
+  {
+   "name": "Cardiogenic shock and the failing pump",
+   "qids": [
+    "nremt-ch13-cases.json|7",
+    "nremt-ch13-cases.json|8",
+    "nremt-ch13-cases.json|9"
+   ]
+  },
+  {
+   "name": "Obstructive and related conditions",
+   "qids": [
+    "nremt-ch13-cases.json|32",
+    "nremt-ch13-cases.json|33",
+    "nremt-ch13-cases.json|34",
+    "nremt-ch13-cases.json|35",
+    "nremt-ch13-cases.json|36",
+    "nremt-ch13-cases.json|37",
+    "nremt-ch13-cases.json|38"
+   ]
+  }
+ ],
+ "14": [
+  {
+   "name": "Recognizing cardiac arrest and chest compression quality",
+   "qids": [
+    "nremt-ch14-cases.json|4",
+    "nremt-ch14-cases.json|5",
+    "nremt-ch14-cases.json|10"
+   ]
+  },
+  {
+   "name": "Airway maneuvers, positioning, and foreign body obstruction",
+   "qids": [
+    "nremt-ch14-cases.json|17",
+    "nremt-ch14-cases.json|18",
+    "nremt-ch14-cases.json|19",
+    "nremt-ch14-cases.json|20",
+    "nremt-ch14-cases.json|28"
+   ]
+  },
+  {
+   "name": "Ventilation and post-resuscitation care",
+   "qids": [
+    "nremt-ch14-cases.json|24",
+    "nremt-ch14-cases.json|25",
+    "nremt-ch14-cases.json|26"
+   ]
+  },
+  {
+   "name": "CPR devices and levels of care",
+   "qids": [
+    "nremt-ch14-cases.json|29",
+    "nremt-ch14-cases.json|30",
+    "nremt-ch14-cases.json|31",
+    "nremt-ch14-cases.json|32",
+    "nremt-ch14-cases.json|33",
+    "nremt-ch14-cases.json|34"
+   ]
+  }
+ ],
+ "15": [
+  {
+   "name": "Infectious disease terms and pathogens",
+   "qids": [
+    "nremt-ch15-cases.json|17",
+    "nremt-ch15-cases.json|18",
+    "nremt-ch15-cases.json|19",
+    "nremt-ch15-cases.json|20",
+    "nremt-ch15-cases.json|21",
+    "nremt-ch15-cases.json|22",
+    "nremt-ch15-cases.json|23"
+   ]
+  },
+  {
+   "name": "Classifying emergencies and outbreaks",
+   "qids": [
+    "nremt-ch15-cases.json|24",
+    "nremt-ch15-cases.json|25",
+    "nremt-ch15-cases.json|26",
+    "nremt-ch15-cases.json|27"
+   ]
+  }
+ ],
+ "16": [
+  {
+   "name": "Respiratory distress, oxygen, and ventilation support",
+   "qids": [
+    "nremt-ch16-cases.json|6",
+    "nremt-ch16-cases.json|16",
+    "nremt-ch16-cases.json|17",
+    "nremt-ch16-cases.json|18",
+    "nremt-ch16-cases.json|22"
+   ]
+  },
+  {
+   "name": "Breath sounds and lung and pleural findings",
+   "qids": [
+    "nremt-ch16-cases.json|23",
+    "nremt-ch16-cases.json|24",
+    "nremt-ch16-cases.json|25",
+    "nremt-ch16-cases.json|26",
+    "nremt-ch16-cases.json|27",
+    "nremt-ch16-cases.json|28",
+    "nremt-ch16-cases.json|29",
+    "nremt-ch16-cases.json|30",
+    "nremt-ch16-cases.json|31"
+   ]
+  },
+  {
+   "name": "Infectious, allergic, and other airway conditions",
+   "qids": [
+    "nremt-ch16-cases.json|34",
+    "nremt-ch16-cases.json|35",
+    "nremt-ch16-cases.json|36",
+    "nremt-ch16-cases.json|37",
+    "nremt-ch16-cases.json|38",
+    "nremt-ch16-cases.json|39",
+    "nremt-ch16-cases.json|40",
+    "nremt-ch16-cases.json|41",
+    "nremt-ch16-cases.json|42",
+    "nremt-ch16-cases.json|43",
+    "nremt-ch16-cases.json|44",
+    "nremt-ch16-cases.json|45",
+    "nremt-ch16-cases.json|46"
+   ]
+  }
+ ],
+ "17": [
+  {
+   "name": "Blood flow and heart structures",
+   "qids": [
+    "nremt-ch17-cases.json|36",
+    "nremt-ch17-cases.json|37",
+    "nremt-ch17-cases.json|38",
+    "nremt-ch17-cases.json|39",
+    "nremt-ch17-cases.json|40"
+   ]
+  },
+  {
+   "name": "Blood vessel disease and blood pressure",
+   "qids": [
+    "nremt-ch17-cases.json|41",
+    "nremt-ch17-cases.json|42",
+    "nremt-ch17-cases.json|43",
+    "nremt-ch17-cases.json|44",
+    "nremt-ch17-cases.json|45",
+    "nremt-ch17-cases.json|46",
+    "nremt-ch17-cases.json|47",
+    "nremt-ch17-cases.json|48",
+    "nremt-ch17-cases.json|49",
+    "nremt-ch17-cases.json|50",
+    "nremt-ch17-cases.json|51",
+    "nremt-ch17-cases.json|52",
+    "nremt-ch17-cases.json|53",
+    "nremt-ch17-cases.json|54",
+    "nremt-ch17-cases.json|55"
+   ]
+  },
+  {
+   "name": "Heart attack, heart failure, and cardiogenic shock",
+   "qids": [
+    "nremt-ch17-cases.json|4",
+    "nremt-ch17-cases.json|5",
+    "nremt-ch17-cases.json|10",
+    "nremt-ch17-cases.json|11",
+    "nremt-ch17-cases.json|12",
+    "nremt-ch17-cases.json|13"
+   ]
+  },
+  {
+   "name": "Cardiac arrest and heart rhythms",
+   "qids": [
+    "nremt-ch17-cases.json|25",
+    "nremt-ch17-cases.json|26",
+    "nremt-ch17-cases.json|27",
+    "nremt-ch17-cases.json|28",
+    "nremt-ch17-cases.json|29",
+    "nremt-ch17-cases.json|30",
+    "nremt-ch17-cases.json|31",
+    "nremt-ch17-cases.json|32",
+    "nremt-ch17-cases.json|33",
+    "nremt-ch17-cases.json|34"
+   ]
+  }
+ ],
+ "18": [
+  {
+   "name": "Stroke and blood flow problems in the brain",
+   "qids": [
+    "nremt-ch18-cases.json|12",
+    "nremt-ch18-cases.json|29",
+    "nremt-ch18-cases.json|30",
+    "nremt-ch18-cases.json|31",
+    "nremt-ch18-cases.json|32",
+    "nremt-ch18-cases.json|33"
+   ]
+  },
+  {
+   "name": "Stroke mimics and deficits",
+   "qids": [
+    "nremt-ch18-cases.json|16",
+    "nremt-ch18-cases.json|17",
+    "nremt-ch18-cases.json|18",
+    "nremt-ch18-cases.json|19"
+   ]
+  },
+  {
+   "name": "Seizures and the postictal state",
+   "qids": [
+    "nremt-ch18-cases.json|22",
+    "nremt-ch18-cases.json|23",
+    "nremt-ch18-cases.json|24",
+    "nremt-ch18-cases.json|25",
+    "nremt-ch18-cases.json|26",
+    "nremt-ch18-cases.json|27",
+    "nremt-ch18-cases.json|28"
+   ]
+  },
+  {
+   "name": "Altered mental status",
+   "qids": [
+    "nremt-ch18-cases.json|34",
+    "nremt-ch18-cases.json|35",
+    "nremt-ch18-cases.json|36"
+   ]
+  }
+ ],
+ "19": [
+  {
+   "name": "GI conditions, bleeding, and abdominal terms",
+   "qids": [
+    "nremt-ch19-cases.json|6",
+    "nremt-ch19-cases.json|15",
+    "nremt-ch19-cases.json|16",
+    "nremt-ch19-cases.json|17",
+    "nremt-ch19-cases.json|18",
+    "nremt-ch19-cases.json|19",
+    "nremt-ch19-cases.json|20",
+    "nremt-ch19-cases.json|21",
+    "nremt-ch19-cases.json|22",
+    "nremt-ch19-cases.json|23",
+    "nremt-ch19-cases.json|24",
+    "nremt-ch19-cases.json|25",
+    "nremt-ch19-cases.json|26"
+   ]
+  },
+  {
+   "name": "Urinary and kidney conditions",
+   "qids": [
+    "nremt-ch19-cases.json|27",
+    "nremt-ch19-cases.json|28",
+    "nremt-ch19-cases.json|29",
+    "nremt-ch19-cases.json|30"
+   ]
+  }
+ ],
+ "20": [
+  {
+   "name": "Diabetes basics and the endocrine system",
+   "qids": [
+    "nremt-ch20-cases.json|2",
+    "nremt-ch20-cases.json|3",
+    "nremt-ch20-cases.json|4",
+    "nremt-ch20-cases.json|5"
+   ]
+  },
+  {
+   "name": "Hypoglycemia, hyperglycemia, and ketoacidosis",
+   "qids": [
+    "nremt-ch20-cases.json|14",
+    "nremt-ch20-cases.json|21",
+    "nremt-ch20-cases.json|22",
+    "nremt-ch20-cases.json|23",
+    "nremt-ch20-cases.json|24"
+   ]
+  },
+  {
+   "name": "Blood and clotting disorders",
+   "qids": [
+    "nremt-ch20-cases.json|25",
+    "nremt-ch20-cases.json|26",
+    "nremt-ch20-cases.json|27",
+    "nremt-ch20-cases.json|28",
+    "nremt-ch20-cases.json|29",
+    "nremt-ch20-cases.json|30"
+   ]
+  }
+ ],
+ "21": [
+  {
+   "name": "Immune system and chemical mediators",
+   "qids": [
+    "nremt-ch21-cases.json|16",
+    "nremt-ch21-cases.json|17",
+    "nremt-ch21-cases.json|18",
+    "nremt-ch21-cases.json|19",
+    "nremt-ch21-cases.json|20"
+   ]
+  },
+  {
+   "name": "Allergy terms and airway findings in the field",
+   "qids": [
+    "nremt-ch21-cases.json|14",
+    "nremt-ch21-cases.json|21",
+    "nremt-ch21-cases.json|22",
+    "nremt-ch21-cases.json|23",
+    "nremt-ch21-cases.json|24",
+    "nremt-ch21-cases.json|25"
+   ]
+  }
+ ],
+ "22": [
+  {
+   "name": "Toxicology terms and drug classes",
+   "qids": [
+    "nremt-ch22-cases.json|23",
+    "nremt-ch22-cases.json|24",
+    "nremt-ch22-cases.json|25",
+    "nremt-ch22-cases.json|26",
+    "nremt-ch22-cases.json|27",
+    "nremt-ch22-cases.json|28",
+    "nremt-ch22-cases.json|29",
+    "nremt-ch22-cases.json|30",
+    "nremt-ch22-cases.json|31"
+   ]
+  }
+ ],
+ "23": [
+  {
+   "name": "Behavioral health terms and conditions",
+   "qids": [
+    "nremt-ch23-cases.json|18",
+    "nremt-ch23-cases.json|19",
+    "nremt-ch23-cases.json|20",
+    "nremt-ch23-cases.json|21",
+    "nremt-ch23-cases.json|22",
+    "nremt-ch23-cases.json|23",
+    "nremt-ch23-cases.json|24",
+    "nremt-ch23-cases.json|25",
+    "nremt-ch23-cases.json|26",
+    "nremt-ch23-cases.json|27",
+    "nremt-ch23-cases.json|28",
+    "nremt-ch23-cases.json|29",
+    "nremt-ch23-cases.json|30"
+   ]
+  }
+ ],
+ "24": [
+  {
+   "name": "Female reproductive anatomy",
+   "qids": [
+    "nremt-ch24-cases.json|16",
+    "nremt-ch24-cases.json|17",
+    "nremt-ch24-cases.json|18",
+    "nremt-ch24-cases.json|19",
+    "nremt-ch24-cases.json|20",
+    "nremt-ch24-cases.json|21",
+    "nremt-ch24-cases.json|22",
+    "nremt-ch24-cases.json|23",
+    "nremt-ch24-cases.json|24"
+   ]
+  },
+  {
+   "name": "Gynecologic infections and sexual assault",
+   "qids": [
+    "nremt-ch24-cases.json|25",
+    "nremt-ch24-cases.json|26",
+    "nremt-ch24-cases.json|27",
+    "nremt-ch24-cases.json|28"
+   ]
+  }
+ ],
+ "25": [
+  {
+   "name": "Energy, mechanism of injury, and severity scores",
+   "qids": [
+    "nremt-ch25-cases.json|2",
+    "nremt-ch25-cases.json|3",
+    "nremt-ch25-cases.json|4",
+    "nremt-ch25-cases.json|16"
+   ]
+  },
+  {
+   "name": "Ballistics and blast injury terms",
+   "qids": [
+    "nremt-ch25-cases.json|22",
+    "nremt-ch25-cases.json|23",
+    "nremt-ch25-cases.json|24",
+    "nremt-ch25-cases.json|25",
+    "nremt-ch25-cases.json|26",
+    "nremt-ch25-cases.json|27",
+    "nremt-ch25-cases.json|28",
+    "nremt-ch25-cases.json|29"
+   ]
+  }
+ ],
+ "26": [
+  {
+   "name": "Blood vessels",
+   "qids": [
+    "nremt-ch26-cases.json|25",
+    "nremt-ch26-cases.json|26",
+    "nremt-ch26-cases.json|27",
+    "nremt-ch26-cases.json|28",
+    "nremt-ch26-cases.json|29",
+    "nremt-ch26-cases.json|30",
+    "nremt-ch26-cases.json|31"
+   ]
+  },
+  {
+   "name": "Bleeding terms and controlling external bleeding",
+   "qids": [
+    "nremt-ch26-cases.json|13",
+    "nremt-ch26-cases.json|14",
+    "nremt-ch26-cases.json|20",
+    "nremt-ch26-cases.json|21",
+    "nremt-ch26-cases.json|22",
+    "nremt-ch26-cases.json|23",
+    "nremt-ch26-cases.json|24"
+   ]
+  },
+  {
+   "name": "Clotting, tissue injury, and pelvic bleeding",
+   "qids": [
+    "nremt-ch26-cases.json|32",
+    "nremt-ch26-cases.json|33",
+    "nremt-ch26-cases.json|34",
+    "nremt-ch26-cases.json|35",
+    "nremt-ch26-cases.json|36",
+    "nremt-ch26-cases.json|37",
+    "nremt-ch26-cases.json|38"
+   ]
+  }
+ ],
+ "27": [
+  {
+   "name": "Skin layers and related terms",
+   "qids": [
+    "nremt-ch27-cases.json|41",
+    "nremt-ch27-cases.json|42",
+    "nremt-ch27-cases.json|43",
+    "nremt-ch27-cases.json|44",
+    "nremt-ch27-cases.json|45"
+   ]
+  },
+  {
+   "name": "Wound types and wound care",
+   "qids": [
+    "nremt-ch27-cases.json|12",
+    "nremt-ch27-cases.json|13",
+    "nremt-ch27-cases.json|14",
+    "nremt-ch27-cases.json|15",
+    "nremt-ch27-cases.json|16",
+    "nremt-ch27-cases.json|17",
+    "nremt-ch27-cases.json|18",
+    "nremt-ch27-cases.json|19",
+    "nremt-ch27-cases.json|20",
+    "nremt-ch27-cases.json|30",
+    "nremt-ch27-cases.json|31"
+   ]
+  },
+  {
+   "name": "Closed injuries and crush complications",
+   "qids": [
+    "nremt-ch27-cases.json|23",
+    "nremt-ch27-cases.json|24",
+    "nremt-ch27-cases.json|25",
+    "nremt-ch27-cases.json|26"
+   ]
+  },
+  {
+   "name": "Burns: cause, depth, and severity",
+   "qids": [
+    "nremt-ch27-cases.json|5",
+    "nremt-ch27-cases.json|7",
+    "nremt-ch27-cases.json|8",
+    "nremt-ch27-cases.json|9",
+    "nremt-ch27-cases.json|10",
+    "nremt-ch27-cases.json|11"
+   ]
+  }
+ ],
+ "28": [
+  {
+   "name": "Eye anatomy and orbital injury signs",
+   "qids": [
+    "nremt-ch28-cases.json|5",
+    "nremt-ch28-cases.json|6",
+    "nremt-ch28-cases.json|18",
+    "nremt-ch28-cases.json|19",
+    "nremt-ch28-cases.json|20",
+    "nremt-ch28-cases.json|21",
+    "nremt-ch28-cases.json|22",
+    "nremt-ch28-cases.json|23",
+    "nremt-ch28-cases.json|24",
+    "nremt-ch28-cases.json|25",
+    "nremt-ch28-cases.json|26",
+    "nremt-ch28-cases.json|27",
+    "nremt-ch28-cases.json|28",
+    "nremt-ch28-cases.json|29"
+   ]
+  },
+  {
+   "name": "Ear, nose, and neck anatomy and injury",
+   "qids": [
+    "nremt-ch28-cases.json|9",
+    "nremt-ch28-cases.json|30",
+    "nremt-ch28-cases.json|31",
+    "nremt-ch28-cases.json|32",
+    "nremt-ch28-cases.json|33",
+    "nremt-ch28-cases.json|34",
+    "nremt-ch28-cases.json|35",
+    "nremt-ch28-cases.json|36",
+    "nremt-ch28-cases.json|37",
+    "nremt-ch28-cases.json|38"
+   ]
+  }
+ ],
+ "29": [
+  {
+   "name": "Recognizing a head injury",
+   "qids": [
+    "nremt-ch29-cases.json|12",
+    "nremt-ch29-cases.json|13",
+    "nremt-ch29-cases.json|14",
+    "nremt-ch29-cases.json|15",
+    "nremt-ch29-cases.json|16"
+   ]
+  },
+  {
+   "name": "Skull fractures and types of head injury",
+   "qids": [
+    "nremt-ch29-cases.json|17",
+    "nremt-ch29-cases.json|18",
+    "nremt-ch29-cases.json|19",
+    "nremt-ch29-cases.json|20",
+    "nremt-ch29-cases.json|21"
+   ]
+  },
+  {
+   "name": "Bleeding and pressure injuries inside the skull",
+   "qids": [
+    "nremt-ch29-cases.json|3",
+    "nremt-ch29-cases.json|4",
+    "nremt-ch29-cases.json|8",
+    "nremt-ch29-cases.json|9"
+   ]
+  },
+  {
+   "name": "Spine anatomy and movement",
+   "qids": [
+    "nremt-ch29-cases.json|36",
+    "nremt-ch29-cases.json|37",
+    "nremt-ch29-cases.json|38",
+    "nremt-ch29-cases.json|39"
+   ]
+  }
+ ],
+ "30": [
+  {
+   "name": "Chest injury conditions and terms",
+   "qids": [
+    "nremt-ch30-cases.json|14",
+    "nremt-ch30-cases.json|16",
+    "nremt-ch30-cases.json|21",
+    "nremt-ch30-cases.json|22",
+    "nremt-ch30-cases.json|23",
+    "nremt-ch30-cases.json|24",
+    "nremt-ch30-cases.json|25",
+    "nremt-ch30-cases.json|26",
+    "nremt-ch30-cases.json|27",
+    "nremt-ch30-cases.json|28",
+    "nremt-ch30-cases.json|29",
+    "nremt-ch30-cases.json|30",
+    "nremt-ch30-cases.json|31"
+   ]
+  }
+ ],
+ "31": [
+  {
+   "name": "Solid and hollow organs; open and closed injuries",
+   "qids": [
+    "nremt-ch31-cases.json|20",
+    "nremt-ch31-cases.json|21",
+    "nremt-ch31-cases.json|22"
+   ]
+  },
+  {
+   "name": "Peritonitis, signs, and abdominal terms",
+   "qids": [
+    "nremt-ch31-cases.json|11",
+    "nremt-ch31-cases.json|12",
+    "nremt-ch31-cases.json|13",
+    "nremt-ch31-cases.json|24",
+    "nremt-ch31-cases.json|25"
+   ]
+  }
+ ],
+ "32": [
+  {
+   "name": "Bones, joints, and anatomy terms",
+   "qids": [
+    "nremt-ch32-cases.json|35",
+    "nremt-ch32-cases.json|36",
+    "nremt-ch32-cases.json|37",
+    "nremt-ch32-cases.json|38",
+    "nremt-ch32-cases.json|39",
+    "nremt-ch32-cases.json|40",
+    "nremt-ch32-cases.json|41",
+    "nremt-ch32-cases.json|42",
+    "nremt-ch32-cases.json|43",
+    "nremt-ch32-cases.json|44",
+    "nremt-ch32-cases.json|45"
+   ]
+  },
+  {
+   "name": "Fractures, soft-tissue terms, and complications",
+   "qids": [
+    "nremt-ch32-cases.json|12",
+    "nremt-ch32-cases.json|26",
+    "nremt-ch32-cases.json|27",
+    "nremt-ch32-cases.json|28",
+    "nremt-ch32-cases.json|29",
+    "nremt-ch32-cases.json|30",
+    "nremt-ch32-cases.json|31",
+    "nremt-ch32-cases.json|32",
+    "nremt-ch32-cases.json|33",
+    "nremt-ch32-cases.json|34"
+   ]
+  },
+  {
+   "name": "Splinting and immobilization",
+   "qids": [
+    "nremt-ch32-cases.json|17",
+    "nremt-ch32-cases.json|18",
+    "nremt-ch32-cases.json|19",
+    "nremt-ch32-cases.json|20",
+    "nremt-ch32-cases.json|21",
+    "nremt-ch32-cases.json|22"
+   ]
+  }
+ ],
+ "33": [
+  {
+   "name": "Heat transfer and body temperature basics",
+   "qids": [
+    "nremt-ch33-cases.json|21",
+    "nremt-ch33-cases.json|22",
+    "nremt-ch33-cases.json|23",
+    "nremt-ch33-cases.json|24",
+    "nremt-ch33-cases.json|25",
+    "nremt-ch33-cases.json|26",
+    "nremt-ch33-cases.json|27"
+   ]
+  },
+  {
+   "name": "Heat emergencies: recognition and treatment",
+   "qids": [
+    "nremt-ch33-cases.json|13",
+    "nremt-ch33-cases.json|14",
+    "nremt-ch33-cases.json|15",
+    "nremt-ch33-cases.json|20"
+   ]
+  },
+  {
+   "name": "Cold injury, diving, and other environmental emergencies",
+   "qids": [
+    "nremt-ch33-cases.json|28",
+    "nremt-ch33-cases.json|29",
+    "nremt-ch33-cases.json|30",
+    "nremt-ch33-cases.json|31",
+    "nremt-ch33-cases.json|32",
+    "nremt-ch33-cases.json|33",
+    "nremt-ch33-cases.json|34",
+    "nremt-ch33-cases.json|35",
+    "nremt-ch33-cases.json|36",
+    "nremt-ch33-cases.json|37",
+    "nremt-ch33-cases.json|38"
+   ]
+  }
+ ],
+ "34": [
+  {
+   "name": "Anatomy of pregnancy",
+   "qids": [
+    "nremt-ch34-cases.json|36",
+    "nremt-ch34-cases.json|37",
+    "nremt-ch34-cases.json|38",
+    "nremt-ch34-cases.json|39",
+    "nremt-ch34-cases.json|40",
+    "nremt-ch34-cases.json|41",
+    "nremt-ch34-cases.json|42",
+    "nremt-ch34-cases.json|43"
+   ]
+  },
+  {
+   "name": "Obstetric terminology",
+   "qids": [
+    "nremt-ch34-cases.json|44",
+    "nremt-ch34-cases.json|45",
+    "nremt-ch34-cases.json|46",
+    "nremt-ch34-cases.json|47",
+    "nremt-ch34-cases.json|48",
+    "nremt-ch34-cases.json|49",
+    "nremt-ch34-cases.json|50",
+    "nremt-ch34-cases.json|51"
+   ]
+  },
+  {
+   "name": "Pregnancy complications",
+   "qids": [
+    "nremt-ch34-cases.json|11",
+    "nremt-ch34-cases.json|12",
+    "nremt-ch34-cases.json|13",
+    "nremt-ch34-cases.json|14",
+    "nremt-ch34-cases.json|15",
+    "nremt-ch34-cases.json|16",
+    "nremt-ch34-cases.json|17",
+    "nremt-ch34-cases.json|18",
+    "nremt-ch34-cases.json|19"
+   ]
+  },
+  {
+   "name": "Delivery, cord emergencies, and the newborn",
+   "qids": [
+    "nremt-ch34-cases.json|23",
+    "nremt-ch34-cases.json|24",
+    "nremt-ch34-cases.json|25",
+    "nremt-ch34-cases.json|26",
+    "nremt-ch34-cases.json|27",
+    "nremt-ch34-cases.json|35"
+   ]
+  }
+ ],
+ "35": [
+  {
+   "name": "Age groups and special situations",
+   "qids": [
+    "nremt-ch35-cases.json|37",
+    "nremt-ch35-cases.json|38",
+    "nremt-ch35-cases.json|39",
+    "nremt-ch35-cases.json|40",
+    "nremt-ch35-cases.json|41",
+    "nremt-ch35-cases.json|42",
+    "nremt-ch35-cases.json|43"
+   ]
+  },
+  {
+   "name": "Pediatric assessment, anatomy, and shock recognition",
+   "qids": [
+    "nremt-ch35-cases.json|3",
+    "nremt-ch35-cases.json|15",
+    "nremt-ch35-cases.json|24",
+    "nremt-ch35-cases.json|25"
+   ]
+  },
+  {
+   "name": "Pediatric airway and infectious emergencies",
+   "qids": [
+    "nremt-ch35-cases.json|26",
+    "nremt-ch35-cases.json|27",
+    "nremt-ch35-cases.json|28",
+    "nremt-ch35-cases.json|29",
+    "nremt-ch35-cases.json|30",
+    "nremt-ch35-cases.json|31",
+    "nremt-ch35-cases.json|32",
+    "nremt-ch35-cases.json|33",
+    "nremt-ch35-cases.json|34",
+    "nremt-ch35-cases.json|35",
+    "nremt-ch35-cases.json|36"
+   ]
+  }
+ ],
+ "36": [
+  {
+   "name": "Aging changes and other geriatric terms",
+   "qids": [
+    "nremt-ch36-cases.json|31",
+    "nremt-ch36-cases.json|32",
+    "nremt-ch36-cases.json|33",
+    "nremt-ch36-cases.json|34",
+    "nremt-ch36-cases.json|35",
+    "nremt-ch36-cases.json|36",
+    "nremt-ch36-cases.json|37",
+    "nremt-ch36-cases.json|38",
+    "nremt-ch36-cases.json|39",
+    "nremt-ch36-cases.json|40"
+   ]
+  },
+  {
+   "name": "Breathing and cardiac problems in older adults",
+   "qids": [
+    "nremt-ch36-cases.json|13",
+    "nremt-ch36-cases.json|14",
+    "nremt-ch36-cases.json|15"
+   ]
+  },
+  {
+   "name": "Vascular and blood conditions",
+   "qids": [
+    "nremt-ch36-cases.json|24",
+    "nremt-ch36-cases.json|25",
+    "nremt-ch36-cases.json|26",
+    "nremt-ch36-cases.json|27",
+    "nremt-ch36-cases.json|28",
+    "nremt-ch36-cases.json|29",
+    "nremt-ch36-cases.json|30"
+   ]
+  },
+  {
+   "name": "Altered mental status, neglect, and reporting",
+   "qids": [
+    "nremt-ch36-cases.json|21",
+    "nremt-ch36-cases.json|22",
+    "nremt-ch36-cases.json|23"
+   ]
+  }
+ ],
+ "37": [
+  {
+   "name": "Developmental and movement disorders",
+   "qids": [
+    "nremt-ch37-cases.json|18",
+    "nremt-ch37-cases.json|19",
+    "nremt-ch37-cases.json|20",
+    "nremt-ch37-cases.json|21",
+    "nremt-ch37-cases.json|22"
+   ]
+  },
+  {
+   "name": "Hearing loss types and obesity",
+   "qids": [
+    "nremt-ch37-cases.json|30",
+    "nremt-ch37-cases.json|31",
+    "nremt-ch37-cases.json|32"
+   ]
+  },
+  {
+   "name": "Stomas, tracheostomies, and shunts",
+   "qids": [
+    "nremt-ch37-cases.json|23",
+    "nremt-ch37-cases.json|24",
+    "nremt-ch37-cases.json|25",
+    "nremt-ch37-cases.json|26",
+    "nremt-ch37-cases.json|27",
+    "nremt-ch37-cases.json|28",
+    "nremt-ch37-cases.json|29"
+   ]
+  }
+ ],
+ "38": [
+  {
+   "name": "Ambulance readiness and equipment",
+   "qids": [
+    "nremt-ch38-cases.json|5",
+    "nremt-ch38-cases.json|6",
+    "nremt-ch38-cases.json|7",
+    "nremt-ch38-cases.json|8",
+    "nremt-ch38-cases.json|9"
+   ]
+  },
+  {
+   "name": "Emergency driving and air medical transport",
+   "qids": [
+    "nremt-ch38-cases.json|16",
+    "nremt-ch38-cases.json|17",
+    "nremt-ch38-cases.json|18",
+    "nremt-ch38-cases.json|31",
+    "nremt-ch38-cases.json|32"
+   ]
+  },
+  {
+   "name": "Cleaning, disinfection, and decontamination",
+   "qids": [
+    "nremt-ch38-cases.json|33",
+    "nremt-ch38-cases.json|34",
+    "nremt-ch38-cases.json|35",
+    "nremt-ch38-cases.json|36",
+    "nremt-ch38-cases.json|37"
+   ]
+  }
+ ],
+ "39": [
+  {
+   "name": "Scene safety, hazards, and PPE",
+   "qids": [
+    "nremt-ch39-cases.json|6",
+    "nremt-ch39-cases.json|7",
+    "nremt-ch39-cases.json|27",
+    "nremt-ch39-cases.json|28",
+    "nremt-ch39-cases.json|29",
+    "nremt-ch39-cases.json|30"
+   ]
+  },
+  {
+   "name": "Access and extrication",
+   "qids": [
+    "nremt-ch39-cases.json|10",
+    "nremt-ch39-cases.json|11",
+    "nremt-ch39-cases.json|12",
+    "nremt-ch39-cases.json|13"
+   ]
+  },
+  {
+   "name": "Command, resources, and rescue organization",
+   "qids": [
+    "nremt-ch39-cases.json|20",
+    "nremt-ch39-cases.json|21",
+    "nremt-ch39-cases.json|22",
+    "nremt-ch39-cases.json|23",
+    "nremt-ch39-cases.json|24"
+   ]
+  }
+ ],
+ "40": [
+  {
+   "name": "Incident command structure",
+   "qids": [
+    "nremt-ch40-cases.json|21",
+    "nremt-ch40-cases.json|22",
+    "nremt-ch40-cases.json|23",
+    "nremt-ch40-cases.json|24",
+    "nremt-ch40-cases.json|25",
+    "nremt-ch40-cases.json|26",
+    "nremt-ch40-cases.json|27",
+    "nremt-ch40-cases.json|28",
+    "nremt-ch40-cases.json|29",
+    "nremt-ch40-cases.json|30",
+    "nremt-ch40-cases.json|31",
+    "nremt-ch40-cases.json|32",
+    "nremt-ch40-cases.json|33"
+   ]
+  },
+  {
+   "name": "Incident command roles",
+   "qids": [
+    "nremt-ch40-cases.json|34",
+    "nremt-ch40-cases.json|35",
+    "nremt-ch40-cases.json|36",
+    "nremt-ch40-cases.json|37",
+    "nremt-ch40-cases.json|38",
+    "nremt-ch40-cases.json|39",
+    "nremt-ch40-cases.json|40",
+    "nremt-ch40-cases.json|41",
+    "nremt-ch40-cases.json|42",
+    "nremt-ch40-cases.json|43",
+    "nremt-ch40-cases.json|44"
+   ]
+  },
+  {
+   "name": "MCI concepts and scene management",
+   "qids": [
+    "nremt-ch40-cases.json|62",
+    "nremt-ch40-cases.json|63",
+    "nremt-ch40-cases.json|64",
+    "nremt-ch40-cases.json|65",
+    "nremt-ch40-cases.json|66",
+    "nremt-ch40-cases.json|67"
+   ]
+  },
+  {
+   "name": "Triage systems and categories",
+   "qids": [
+    "nremt-ch40-cases.json|56",
+    "nremt-ch40-cases.json|57",
+    "nremt-ch40-cases.json|58",
+    "nremt-ch40-cases.json|59"
+   ]
+  },
+  {
+   "name": "MCI areas and facilities",
+   "qids": [
+    "nremt-ch40-cases.json|45",
+    "nremt-ch40-cases.json|46",
+    "nremt-ch40-cases.json|47",
+    "nremt-ch40-cases.json|48",
+    "nremt-ch40-cases.json|49",
+    "nremt-ch40-cases.json|50"
+   ]
+  },
+  {
+   "name": "Hazmat containers and identification",
+   "qids": [
+    "nremt-ch40-cases.json|5",
+    "nremt-ch40-cases.json|6",
+    "nremt-ch40-cases.json|7",
+    "nremt-ch40-cases.json|8",
+    "nremt-ch40-cases.json|9",
+    "nremt-ch40-cases.json|10",
+    "nremt-ch40-cases.json|11"
+   ]
+  },
+  {
+   "name": "Hazmat zones, toxicity, and the EMT's role",
+   "qids": [
+    "nremt-ch40-cases.json|18",
+    "nremt-ch40-cases.json|19",
+    "nremt-ch40-cases.json|20"
+   ]
+  }
+ ],
+ "41": [
+  {
+   "name": "Terrorism, WMD concepts, and blast injuries",
+   "qids": [
+    "nremt-ch41-cases.json|13",
+    "nremt-ch41-cases.json|62",
+    "nremt-ch41-cases.json|63",
+    "nremt-ch41-cases.json|64",
+    "nremt-ch41-cases.json|65",
+    "nremt-ch41-cases.json|66",
+    "nremt-ch41-cases.json|67",
+    "nremt-ch41-cases.json|68",
+    "nremt-ch41-cases.json|69",
+    "nremt-ch41-cases.json|70",
+    "nremt-ch41-cases.json|71",
+    "nremt-ch41-cases.json|72",
+    "nremt-ch41-cases.json|73",
+    "nremt-ch41-cases.json|74",
+    "nremt-ch41-cases.json|75",
+    "nremt-ch41-cases.json|76",
+    "nremt-ch41-cases.json|77",
+    "nremt-ch41-cases.json|78",
+    "nremt-ch41-cases.json|79"
+   ]
+  },
+  {
+   "name": "Nerve agents and chemical agent care",
+   "qids": [
+    "nremt-ch41-cases.json|20",
+    "nremt-ch41-cases.json|21",
+    "nremt-ch41-cases.json|22",
+    "nremt-ch41-cases.json|23",
+    "nremt-ch41-cases.json|24",
+    "nremt-ch41-cases.json|25",
+    "nremt-ch41-cases.json|26",
+    "nremt-ch41-cases.json|27"
+   ]
+  },
+  {
+   "name": "Pulmonary, blister, and metabolic chemical agents",
+   "qids": [
+    "nremt-ch41-cases.json|29",
+    "nremt-ch41-cases.json|30",
+    "nremt-ch41-cases.json|31",
+    "nremt-ch41-cases.json|32",
+    "nremt-ch41-cases.json|33"
+   ]
+  },
+  {
+   "name": "Biologic agents and diseases",
+   "qids": [
+    "nremt-ch41-cases.json|34",
+    "nremt-ch41-cases.json|35",
+    "nremt-ch41-cases.json|36",
+    "nremt-ch41-cases.json|37",
+    "nremt-ch41-cases.json|38",
+    "nremt-ch41-cases.json|39",
+    "nremt-ch41-cases.json|40",
+    "nremt-ch41-cases.json|41",
+    "nremt-ch41-cases.json|42",
+    "nremt-ch41-cases.json|43",
+    "nremt-ch41-cases.json|44",
+    "nremt-ch41-cases.json|45",
+    "nremt-ch41-cases.json|46",
+    "nremt-ch41-cases.json|47",
+    "nremt-ch41-cases.json|48",
+    "nremt-ch41-cases.json|49",
+    "nremt-ch41-cases.json|50",
+    "nremt-ch41-cases.json|51"
+   ]
+  },
+  {
+   "name": "Radiation and nuclear devices",
+   "qids": [
+    "nremt-ch41-cases.json|52",
+    "nremt-ch41-cases.json|53",
+    "nremt-ch41-cases.json|54",
+    "nremt-ch41-cases.json|55",
+    "nremt-ch41-cases.json|56",
+    "nremt-ch41-cases.json|57",
+    "nremt-ch41-cases.json|58",
+    "nremt-ch41-cases.json|59",
+    "nremt-ch41-cases.json|60",
+    "nremt-ch41-cases.json|61"
+   ]
+  }
+ ]
+}
