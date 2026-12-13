@@ -181,7 +181,9 @@ function home() {
   actions.append(control("Start quiz",()=>{chapter=Number(sel.value);start(bank[chapter].questions);}));
   app.append(label,sel,actions);
 }
+let checkedAnswers=new Set();
 function start(questions) {
+  checkedAnswers=new Set();
   list=questions; pos=0; chosen={}; attempt=true; render();
 }
 function answered(q) {
@@ -198,6 +200,20 @@ function render() {
   const update=()=>{const n=list.filter(answered).length;counter.textContent="Question "+(pos+1)+" of "+list.length+" · "+n+" answered";prog.value=n;};
   update(); app.append(counter,prog);
   const field=el("fieldset");field.append(el("legend",q.n+". "+q.prompt));
+  const instant=enabled&&q.score;
+  const feedback=el("p",null,{role:"status","aria-live":"polite"});
+  const check=control("Check answer",()=>{checkedAnswers.add(q.n);refreshFeedback();feedback.focus();},"secondary");
+  feedback.tabIndex=-1;
+  function refreshFeedback(){
+    const locked=instant&&checkedAnswers.has(q.n);
+    check.disabled=!answered(q);
+    check.hidden=locked;
+    if(!locked)return;
+    for(const input of field.querySelectorAll("input,select"))input.disabled=true;
+    const right=correct(q);
+    feedback.textContent=(right?"Correct.":"Incorrect. Correct answer: "+q.key);
+    feedback.style.cssText="font-weight:650;padding:.7rem;border-radius:8px;color:"+(right?"#14532d;background:#dcfce7":"#881337;background:#ffe4e6");
+  }
   if(q.kind==="multi")field.append(el("p","Select all that apply.",{class:"muted"}));
   if(q.note)field.append(el("p","Ungraded. "+q.note,{class:"muted"}));
   if(q.kind==="match") {
@@ -208,7 +224,7 @@ function render() {
       select.append(el("option","Choose a device",{value:""}));
       for(const k of order)select.append(el("option",q.options[k],{value:k}));
       select.value=(chosen[q.n]||[])[i]??"";
-      select.addEventListener("change",()=>{(chosen[q.n]??=[])[i]=select.value===""?-1:Number(select.value);update();});
+      select.addEventListener("change",()=>{(chosen[q.n]??=[])[i]=select.value===""?-1:Number(select.value);update();refreshFeedback();});
       wrapper.append(select);field.append(wrapper);
     });
   } else q.options.forEach((o,i)=>{
@@ -218,10 +234,13 @@ function render() {
     input.addEventListener("change",()=>{
       chosen[q.n]=q.kind==="multi"?Array.from(field.querySelectorAll("input:checked"),x=>Number(x.value)):[i];
       update();
+      if(instant&&q.kind!=="multi")checkedAnswers.add(q.n);
+      refreshFeedback();
     });
     l.append(input,el("span",o));field.append(l);
   });
   app.append(field);
+  if(instant){if(q.kind==="multi"||q.kind==="match")app.append(check);app.append(feedback);refreshFeedback();}
   const row=el("div",null,{class:"actions"});
   const back=control("Previous",()=>{pos--;render();},"secondary");back.disabled=pos===0;
   row.append(back);
