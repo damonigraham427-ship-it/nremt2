@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Prep | NREMT 4</title>
+<style>
+body{font:1rem/1.6 Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padding:0 1em;color:#222}a{color:#0969da}.page-nav{text-align:center;margin:1rem 0}.page-nav>summary,.pamphlet-tab{border:1px solid #cbd5e1;border-radius:999px;background:#f8fafc;padding:.45rem .85rem;color:#222;text-decoration:none}.page-nav>summary{cursor:pointer;display:inline-block;font-weight:700;list-style:none}.page-nav>summary::-webkit-details-marker{display:none}.pamphlet-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:.6rem 0}.pamphlet-tab[aria-current=page]{color:#1d4ed8;border-color:#1d4ed8;background:white;font-weight:700}.quiz{display:block;width:100%;height:680px;border:0;border-radius:12px;background:#f2f6fc}
+</style>
+</head>
+<body>
+<p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a></p>
+<h1>Pocket Prep</h1>
+<details class="page-nav"><summary>Pages &middot; NREMT 4 &#9662;</summary>
+<nav class="pamphlet-nav" aria-label="Pages">
+<a class="pamphlet-tab" href="index.html">NREMT 1</a>
+<a class="pamphlet-tab" href="nremt-2.html">NREMT 2</a>
+<a class="pamphlet-tab" href="nremt-3.html">NREMT 3</a>
+<a class="pamphlet-tab" aria-current="page" href="nremt-4.html">NREMT 4</a>
+<a class="pamphlet-tab" href="skill-drills.html">Skill Drills</a>
+<a class="pamphlet-tab" href="skill-evaluation-sheets.html">Skill Evaluation Sheets</a>
+<a class="pamphlet-tab" href="skills-mcq.html">Skills MCQ</a>
+<a class="pamphlet-tab" href="my-mcq.html">My MCQ</a>
+<a class="pamphlet-tab" href="scene-size-up.html">1 Scene</a>
+<a class="pamphlet-tab" href="primary-assessment.html">2 Primary</a>
+<a class="pamphlet-tab" href="secondary-assessment.html">3 Secondary</a>
+<a class="pamphlet-tab" href="airway.html">4 Airway</a>
+<a class="pamphlet-tab" href="cardiology.html">5 Cardiology</a>
+<a class="pamphlet-tab" href="medical-emergencies.html">6 Medical</a>
+<a class="pamphlet-tab" href="trauma.html">7 Trauma</a>
+<a class="pamphlet-tab" href="obgyn-peds.html">8 OB/Peds</a>
+<a class="pamphlet-tab" href="operations.html">9 Operations</a>
+<a class="pamphlet-tab" href="tier1.html">Tier 1</a>
+</nav></details>
+<main aria-label="NREMT 4 chapter quizzes">
+<iframe class="quiz" id="chapter-quiz" src="nremt-chapter-quiz.html" title="NREMT Chapter Quizzes"></iframe>
+<p><a href="nremt-chapter-quiz.html">Open the quiz on its own</a></p>
+</main>
+<script>
+const frame=document.getElementById('chapter-quiz');
+let observer;
+function resizeQuiz(){
+  const main=frame.contentDocument?.querySelector('main');
+  if(!main)return;
+  observer?.disconnect();
+  const fit=()=>{frame.style.height=Math.ceil(main.getBoundingClientRect().height+4)+'px';};
+  observer=new ResizeObserver(fit);
+  observer.observe(main);
+  fit();
+}
+frame.addEventListener('load',resizeQuiz);
+resizeQuiz();
+</script>
+</body></html>
