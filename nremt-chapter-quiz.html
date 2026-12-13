@@ -26,6 +26,12 @@ fieldset{min-width:0;border:0;margin:0;padding:0}legend{font-size:1.16rem;font-w
 #jump{width:auto;max-width:100%}.jump-row{margin-top:1rem}
 .review{border-top:1px solid var(--border);padding:.85rem 0}.review summary{cursor:pointer;font-weight:600}
 footer{font-size:.89rem;margin-top:1.2rem}
+
+.review-nav{margin:.8rem 0 1rem}.review-nav [aria-current=true]{background:var(--blue);color:white}
+.notes-box{margin:.7rem 0;padding:.75rem;background:var(--bg);border-radius:8px}.notes-box .actions{margin-top:.4rem}
+.notes-box input{flex:1 1 12rem;min-width:0;width:100%;min-height:44px;padding:.5rem;color:var(--ink);border:1px solid var(--border);border-radius:8px}
+.notes-box ul:empty,.notes-box [role=status]:empty{display:none}.notes-box li{overflow-wrap:anywhere;margin:.25rem 0}
+.notes-box li button{min-height:34px;padding:.16rem .65rem}#app ol li{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -78,6 +84,94 @@ function control(label, run, style="") {
 function heading(title) {
   const h=el("h2",title,{tabindex:"-1"}); app.append(h); if(attempt)h.focus(); return h;
 }
+
+const params=new URLSearchParams(location.search);
+const requested=params.get("chapter");
+const enabled=requested!==null && /^\d+$/.test(requested) && Number(requested)<bank.length;
+let activeView="quiz", retryFromReview=false;
+function stateKey(){return "nremt4-review-v1:"+bank[chapter].title;}
+function readReview(){
+  try { const d=JSON.parse(localStorage.getItem(stateKey())); if(d&&d.answers&&d.notes)return d; } catch(e){}
+  return {answers:{},notes:{incorrect:{},correct:{}}};
+}
+function writeReview(update){
+  try { const s=readReview();update(s);localStorage.setItem(stateKey(),JSON.stringify(s));return true; } catch(e){return false;}
+}
+function reviewNav(){
+  const nav=el("nav",null,{class:"actions review-nav","aria-label":"Chapter sections"});
+  for(const [view,label] of [["quiz","Quiz"],["incorrect","Incorrect"],["correct","Correct"],["tier1","Tier 1"]]){
+    const b=control(label,()=>{
+      if(view==="quiz"){
+        if(activeView!=="quiz"){activeView="quiz";if(attempt&&!retryFromReview)render();else{retryFromReview=false;start(bank[chapter].questions);}}
+      } else showReview(view);
+    },"secondary");
+    if(view===activeView)b.setAttribute("aria-current","true");
+    nav.append(b);
+  }
+  app.append(nav);
+}
+function notesBox(q,view){
+  const box=el("div",null,{class:"notes-box"});
+  const items=el("ul");
+  const row=el("div",null,{class:"actions"});
+  const input=el("input",null,{id:"study-note-"+q.n,type:"text",placeholder:"Type a word or item you don't know",maxlength:500});
+  const status=el("p",null,{role:"status",class:"muted"});
+  const label=el("label","Words / items to review:",{for:input.id});
+  const get=()=>readReview().notes[view][q.n]||[];
+  const update=arr=>writeReview(s=>{if(arr.length)s.notes[view][q.n]=arr;else delete s.notes[view][q.n];});
+  function renderItems(){
+    items.replaceChildren();
+    get().forEach((item,i)=>{
+      const li=el("li",item+" ");
+      const remove=control("×",()=>{
+        const arr=get().slice();arr.splice(i,1);
+        if(update(arr)){renderItems();input.focus();status.textContent="Removed.";}
+        else status.textContent="Couldn’t save in this browser.";
+      },"secondary");
+      remove.setAttribute("aria-label","Remove "+item);
+      li.append(remove);items.append(li);
+    });
+  }
+  function add(){
+    const word=input.value.trim();
+    if(!word)return false;
+    if(!update([...get(),word])){status.textContent="Couldn’t save in this browser.";return false;}
+    input.value="";renderItems();status.textContent="Added to Tier 1.";return true;
+  }
+  row.append(input,control("Add",add,"secondary"),control("Submit",()=>{
+    if(input.value.trim()&&!add())return;
+    status.textContent=get().length?"Saved in Tier 1.":"Add a bullet first.";
+  }));
+  input.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();add();}});
+  box.append(label,items,row,status);renderItems();return box;
+}
+function showReview(view){
+  activeView=view;app.replaceChildren();
+  const labels={incorrect:"Incorrect",correct:"Correct",tier1:"Tier 1"};
+  heading(bank[chapter].title+" — "+labels[view]);reviewNav();
+  const s=readReview();
+  const qs=bank[chapter].questions;
+  if(view==="tier1"){
+    const total=Object.values(s.notes).flatMap(g=>Object.values(g)).reduce((n,a)=>n+a.length,0);
+    app.append(el("p",total?total+" "+(total===1?"bullet":"bullets"):"No bullets yet. Add bullets in Incorrect or Correct."));
+    for(const group of ["incorrect","correct"]){
+      const ol=el("ol");
+      for(const q of qs)for(const note of s.notes[group][q.n]||[])ol.append(el("li",note+" - Q"+q.n));
+      if(ol.children.length)app.append(el("h3",labels[group]),ol);
+    }
+    return;
+  }
+  const questions=qs.filter(q=>q.score&&s.answers[q.n]?.correct===(view==="correct"));
+  app.append(el("p",questions.length?questions.length+" "+(questions.length===1?"question":"questions")+" · latest submitted answer":view==="incorrect"?"No incorrect answers yet.":"No correct answers yet."));
+  for(const q of questions){
+    const d=el("details",null,{class:"review"});
+    const choices=s.answers[q.n].picked.map(i=>q.options[i]||"").filter(Boolean);
+    d.append(el("summary",q.n+". "+q.prompt),el("p","Your answer: "+(choices.join(" / ")||"Unanswered")),el("p","Study key: "+q.key),notesBox(q,view));
+    if(view==="incorrect")d.append(control("Retry question",()=>{activeView="quiz";retryFromReview=true;start([q]);},"secondary"));
+    app.append(d);
+  }
+}
+
 function home() {
   app.replaceChildren(); heading("Choose a question set");
   const sel=el("select",null,{id:"chapter"}); const label=el("label","Chapter",{for:"chapter"});
@@ -98,7 +192,7 @@ function correct(q) {
   const a=chosen[q.n]||[]; return a.length===q.keys.length && q.keys.every(k=>a.includes(k));
 }
 function render() {
-  app.replaceChildren(); heading(bank[chapter].title);
+  app.replaceChildren(); heading(bank[chapter].title); if(enabled)reviewNav();
   const q=list[pos], counter=el("p",null,{class:"tag","aria-live":"polite"});
   const prog=el("progress",null,{max:list.length,"aria-label":"Questions answered"});
   const update=()=>{const n=list.filter(answered).length;counter.textContent="Question "+(pos+1)+" of "+list.length+" · "+n+" answered";prog.value=n;};
@@ -151,12 +245,14 @@ function finish() {
 function results() {
   app.replaceChildren();
   const graded=list.filter(q=>q.score), passed=graded.filter(correct), missed=graded.filter(q=>!correct(q));
+  const saved=!enabled||writeReview(s=>{for(const q of graded){if(answered(q))s.answers[q.n]={correct:correct(q),picked:chosen[q.n]};}});
   heading("Score: "+passed.length+" / "+graded.length+" ("+Math.round(passed.length/graded.length*100)+"%)");
+  if(enabled){reviewNav();if(!saved)app.append(el("p","Review progress couldn’t be saved in this browser.",{role:"status"}));}
   const unscored=list.length-graded.length;
   if(unscored)app.append(el("p",unscored+" "+(unscored===1?"question was":"questions were")+" not scored.",{class:"muted"}));
   const row=el("div",null,{class:"actions"});
   if(missed.length)row.append(control("Retry missed questions",()=>start(missed)));
-  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),control("Choose another chapter",home,"secondary"));app.append(row);
+  row.append(control("Restart chapter",()=>start(bank[chapter].questions),"secondary"),enabled?control("Back to NREMT 4",()=>{location.href="nremt-4.html";},"secondary"):control("Choose another chapter",home,"secondary"));app.append(row);
   const h=el("h3","Review answers");h.style.marginTop="1.3rem";app.append(h);
   for(const q of list) {
     const d=el("details",null,{class:"review"}); const status=!q.score?"Ungraded":correct(q)?"Correct":answered(q)?"Incorrect":"Unanswered";
@@ -164,7 +260,12 @@ function results() {
     d.append(el("summary",q.n+". "+q.prompt+" · "+status),el("p","Your answer: "+(choices.join(" / ")||"Unanswered")),el("p","Study key: "+q.key));app.append(d);
   }
 }
-home();
+if(enabled){
+  chapter=Number(requested);
+  const requestedView=params.get("view");
+  if(["incorrect","correct","tier1"].includes(requestedView))showReview(requestedView);
+  else start(bank[chapter].questions);
+}else home();
 </script>
 </body>
 </html>
