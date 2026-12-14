@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Prep | NREMT 7 Vocabulary</title>
+<style>
+body{font:1rem/1.6 Arial,Helvetica,sans-serif;max-width:640px;margin:2em auto;padding:0 1em;color:#222}a{color:#0969da}.page-nav{text-align:center;margin:1rem 0}.page-nav>summary,.pamphlet-tab{border:1px solid #cbd5e1;border-radius:999px;background:#f8fafc;padding:.45rem .85rem;color:#222;text-decoration:none}.page-nav>summary{cursor:pointer;display:inline-block;font-weight:700;list-style:none}.page-nav>summary::-webkit-details-marker{display:none}.pamphlet-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:.6rem 0}.pamphlet-tab[aria-current=page]{color:#1d4ed8;border-color:#1d4ed8;background:white;font-weight:700}
+.emt-tab{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(15,23,42,.15);padding:1rem 1.1rem;margin:.9rem 0}.emt-tab>summary{cursor:pointer;font-weight:700;list-style:none}.emt-tab>summary::-webkit-details-marker{display:none}.emt-tab>summary .plus{display:inline-block;width:1.25rem;font-weight:700}.emt-tab ul{list-style:none;padding:0;margin:.5rem 0 .25rem}.emt-tab li{margin:.25rem 0}
+.quiz-choice{display:block;width:100%;text-align:left;margin:.5rem 0;font:inherit;padding:.55rem .75rem;border:1px solid #cbd5e1;border-radius:.55rem;background:#f8fafc;color:#222}.quiz-choice:enabled{cursor:pointer}.quiz-choice:disabled{opacity:1}.quiz-choice.right{border-color:#15803d;background:#dcfce7}.quiz-choice.wrong{border-color:#b91c1c;background:#fee2e2}.controls button{font:inherit;margin:.35rem .5rem .35rem 0;padding:.35rem .65rem;cursor:pointer}.controls textarea{display:block;box-sizing:border-box;width:100%;min-height:6rem;font:inherit}#feedback{font-weight:700}.review-item{border-top:1px solid #dbe3ec;padding:.8rem 0}.study-muted{color:#475569}
+</style>
+</head>
+<body>
+<p><a href="https://damonigraham427-ship-it.github.io/exams/exams.html">&larr; Exams</a></p>
+<h1>Pocket Prep</h1>
+<details class="page-nav"><summary>Pages &middot; NREMT 7 &#9662;</summary>
+<nav class="pamphlet-nav" aria-label="Pages">
+<a class="pamphlet-tab" href="index.html">NREMT 1</a>
+<a class="pamphlet-tab" href="nremt-2.html">NREMT 2</a>
+<a class="pamphlet-tab" href="nremt-3.html">NREMT 3</a>
+<a class="pamphlet-tab" href="nremt-4.html">NREMT 4</a>
+<a class="pamphlet-tab" aria-current="page" href="nremt-7.html">NREMT 7 Vocabulary</a>
+<a class="pamphlet-tab" href="skill-drills.html">Skill Drills</a>
+<a class="pamphlet-tab" href="skill-evaluation-sheets.html">Skill Evaluation Sheets</a>
+<a class="pamphlet-tab" href="skills-mcq.html">Skills MCQ</a>
+<a class="pamphlet-tab" href="my-mcq.html">My MCQ</a>
+<a class="pamphlet-tab" href="scene-size-up.html">1 Scene</a>
+<a class="pamphlet-tab" href="primary-assessment.html">2 Primary</a>
+<a class="pamphlet-tab" href="secondary-assessment.html">3 Secondary</a>
+<a class="pamphlet-tab" href="airway.html">4 Airway</a>
+<a class="pamphlet-tab" href="cardiology.html">5 Cardiology</a>
+<a class="pamphlet-tab" href="medical-emergencies.html">6 Medical</a>
+<a class="pamphlet-tab" href="trauma.html">7 Trauma</a>
+<a class="pamphlet-tab" href="obgyn-peds.html">8 OB/Peds</a>
+<a class="pamphlet-tab" href="operations.html">9 Operations</a>
+<a class="pamphlet-tab" href="tier1.html">Tier 1</a>
+</nav></details>
+<main aria-label="NREMT 7 vocabulary quizzes">
+<h2>Page 7 &middot; Vocabulary</h2>
+<p>Practice each term through its meaning, how it differs from similar terms, and how it applies in context.</p>
+<div id="study-panel">
+<details class="emt-tab" open>
+<summary><span class="plus" aria-hidden="true">+</span> Vocabulary modules &mdash; 0 available</summary>
+<p>No quizzes have been loaded yet. One card per term will appear here after the vocabulary PDF is added.</p>
+<ul><li><strong>Multiple-choice quiz:</strong> Instant answer feedback</li>
+<li><strong>Incorrect:</strong> Review missed questions</li>
+<li><strong>Correct:</strong> Review correct answers</li>
+<li><strong>Tier 1:</strong> Save notes for each term</li></ul>
+</details>
+</div>
+</main>
+<script type="application/json" id="vocabulary-bank">[]</script>
+<script>
+"use strict";
+// Bank format: [{id, term, questions:[{id, perspective, prompt, choices, answer, explanation}]}].
+// IDs must be stable within their scope; answer is the zero-based choice index.
+const bank=JSON.parse(document.getElementById("vocabulary-bank").textContent);
+const panel=document.getElementById("study-panel");
+const placeholder=panel.firstElementChild.cloneNode(true);
+const storageKey="nremt.page7.vocabulary.v1";
+let state={};
+try { state=JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
+let attempt;
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));return true;}catch{return false;}}
+function node(tag,txt){const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;return el;}
+function href(mod,view){return "#term="+encodeURIComponent(mod.id)+"&view="+view;}
+function link(label,url){const el=node("a",label);el.href=url;return el;}
+function list(){
+  attempt=null;
+  if(!bank.length){panel.replaceChildren(placeholder.cloneNode(true));return;}
+  panel.replaceChildren();
+  for(const mod of bank){
+    const card=node("details");card.className="emt-tab";
+    const label=node("summary");const plus=node("span","+");plus.className="plus";plus.setAttribute("aria-hidden","true");
+    label.append(plus,document.createTextNode(mod.term+" — "+mod.questions.length));card.append(label);
+    const ul=node("ul");
+    for(const [title,view,word] of [["Multiple-choice quiz","quiz","Start quiz"],["Incorrect","incorrect","Incorrect"],["Correct","correct","Correct"],["Tier 1","tier1","Tier 1"]]){
+      const li=node("li");li.append(node("strong",title+": "),link(word,href(mod,view)));ul.append(li);
+    }
+    card.append(ul);panel.append(card);
+  }
+}
+function button(label,fn){const el=node("button",label);el.type="button";el.addEventListener("click",fn);return el;}
+function record(mod){
+  if(!Object.hasOwn(state,mod.id))state[mod.id]={answers:{},notes:{}};
+  return state[mod.id];
+}
+function frame(mod,label){
+  panel.replaceChildren();
+  const nav=node("p");nav.append(link("← Vocabulary modules","#modules"));panel.append(nav);
+  const card=node("section");card.className="emt-tab";
+  const heading=node("h3",mod.term+" · "+label);heading.tabIndex=-1;card.append(heading);panel.append(card);
+  heading.focus();
+  return card;
+}
+function reviewLinks(mod,parent){const p=node("p");p.append(link("Correct",href(mod,"correct")),document.createTextNode(" · "),link("Incorrect",href(mod,"incorrect")),document.createTextNode(" · "),link("Tier 1",href(mod,"tier1")));parent.append(p);}
+function quiz(mod){
+  if(!attempt||attempt.mod!==mod.id)attempt={mod:mod.id,at:0,answers:{}};
+  const card=frame(mod,"Quiz"), r=record(mod);
+  if(!mod.questions.length){card.append(node("p","This term does not have any questions yet."));return;}
+  if(attempt.at>=mod.questions.length){
+    const correct=mod.questions.filter(q=>attempt.answers[q.id]===q.answer).length;
+    r.answers={...attempt.answers};
+    const persisted=save();
+    card.append(node("p","Score: "+correct+" / "+mod.questions.length));
+    if(!persisted)card.append(node("p","This browser could not save your results after you close this page."));
+    reviewLinks(mod,card);
+    card.append(button("Retake quiz",()=>{attempt=null;quiz(mod);}));
+    return;
+  }
+  const q=mod.questions[attempt.at];
+  const counter=node("p","Question "+(attempt.at+1)+" of "+mod.questions.length+(q.perspective?" · "+q.perspective:""));
+  counter.className="study-muted";card.append(counter,node("h4",q.prompt));
+  const feedback=node("p");feedback.id="feedback";feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");
+  const btns=q.choices.map((choice,i)=>{const b=button(choice,()=>choose(i));b.className="quiz-choice";return b;});
+  for(const b of btns)card.append(b);
+  const actions=node("div");actions.className="controls";
+  const next=button(attempt.at+1===mod.questions.length?"Finish quiz":"Next question",()=>{attempt.at++;quiz(mod);});
+  next.disabled=true;actions.append(next);card.append(feedback,actions);
+  function show(i){
+    btns.forEach((b,j)=>{b.disabled=true;if(j===q.answer)b.classList.add("right");else if(j===i)b.classList.add("wrong");});
+    feedback.textContent=(i===q.answer?"Correct. ":"Incorrect. Correct answer: "+q.choices[q.answer]+". ")+(q.explanation||"");
+    next.disabled=false;
+  }
+  function choose(i){if(Object.hasOwn(attempt.answers,q.id))return;attempt.answers[q.id]=i;show(i);next.focus();}
+  if(Object.hasOwn(attempt.answers,q.id))show(attempt.answers[q.id]);
+}
+function review(mod,mode){
+  const isCorrect=mode==="correct",card=frame(mod,isCorrect?"Correct":"Incorrect"),r=record(mod);
+  const entries=mod.questions.filter(q=>Object.hasOwn(r.answers,q.id)&&((r.answers[q.id]===q.answer)===isCorrect));
+  if(!entries.length)card.append(node("p",Object.keys(r.answers).length?"No "+mode+" answers on the last completed quiz.":"Complete a quiz to see answers here."));
+  for(const q of entries){
+    const item=node("article");item.className="review-item";
+    item.append(node("h4",q.prompt),node("p","Your answer: "+q.choices[r.answers[q.id]]),node("p","Correct answer: "+q.choices[q.answer]));
+    if(q.explanation)item.append(node("p",q.explanation));card.append(item);
+  }
+  reviewLinks(mod,card);
+}
+function tier(mod){
+  const card=frame(mod,"Tier 1"),r=record(mod),controls=node("div");controls.className="controls";
+  const label=node("label","Study notes for this term");label.htmlFor="term-notes";
+  const field=node("textarea");field.id="term-notes";field.value=r.notes.text||"";
+  const status=node("p");status.setAttribute("role","status");
+  controls.append(label,field,button("Save notes",()=>{r.notes.text=field.value;status.textContent=save()?"Notes saved on this browser.":"Notes could not be saved on this browser.";}),status);
+  card.append(node("p","Add definitions, distinctions, or reminders you want to revisit."),controls);reviewLinks(mod,card);
+}
+function render(){
+  const params=new URLSearchParams(location.hash.slice(1)),mod=bank.find(m=>m.id===params.get("term")),view=params.get("view");
+  if(!mod||!["quiz","correct","incorrect","tier1"].includes(view)){list();return;}
+  if(view==="quiz"){quiz(mod);return;}
+  attempt=null;
+  if(view==="tier1")tier(mod);else review(mod,view);
+}
+window.addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>
